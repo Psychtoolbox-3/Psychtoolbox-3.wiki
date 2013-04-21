@@ -2,33 +2,39 @@ FAQ be here
 
 *skeleton for now*
 
--   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
--   [Is PTB-3 backwards compatible with PTB-2 (Mac or Win)?](FaqBackwardsCompatible)
--   [Does the PTB-3 run on the new Intel-based Macintosh computers?](IntelMacCurrentState)
--   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
--   [How do I make the initial screen black instead of white?](FaqInitialScreen)
--   [Why does it take 40 s to open my first window?](FaqScreenOpenWindow)
--   [When opening an onscreen window, Psychtoolbox shows a blue or white screen and then nothing happens?!?](FaqBlueScreen)
+-   [How do I get PTB-3?](#downloading-psychtoolbox)
+
+-   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
+-   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
+-   [Windows: Why does my virus checker complain about the PTB-3 distribution?](#virus)
+
 -   [What's the difference between a texture, a window, and a screen?](FaqTextureWindow)
--   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
--   [How to perform keyboard check for multiple keyboards (Mac OS/X Only)?](MultipleKbcheck)
--   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
--   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
--   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FaqVirusWin)
 -   [What do the timestamps returned by Screen('Flip') mean?](FaqFlipTimestamps)
--   [Is it possible to get 10-bit DAC resolution with PTB-3 under WinXP or OS/X?](Faq10BitDACs)
+
+-   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
+-   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
+-   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
+-   [How do I make the initial screen black instead of white?](FaqInitialScreen)
+-   [How can I take a screenshot of my stimuli?](FaqScreenShots)
 -   [How to display images with transparent backgrounds?](FaqImageTransparency)
+-   [How to perform keyboard check for multiple keyboards (Mac OS/X Only)?](MultipleKbcheck)
+-   [How can I update Matlab figures during the experiment?](FaqMatlabFigureUpdate)
+-   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FaqAnimationAndResponse)
+
+-   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
+-   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
+-   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
+
 -   [How can I try to improve timing and performance of PTB-3 code?](FaqPerformanceTuning1)
--   [When trying to play movies with Quicktime, Matlab crashes or gives Bus errors! What can i do?](FaqQuickTimeTrouble)
--   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
--   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
+-   [Is it possible to get 10-bit DAC resolution with PTB-3](Faq10BitDACs)
+-   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
 -   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FaqTTLTrigger)
 -   [Are there known issues with Windows Vista and how to resolve them?](FaqVista)
--   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FaqAnimationAndResponse)
--   [How can I take a screenshot of my stimuli?](FaqScreenShots)
--   [How can I update Matlab figures during the experiment?](FaqMatlabFigureUpdate)
--   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](Faq64BitSupport)
--   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
+
+-   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
+-   [When trying to play movies with Quicktime, Matlab crashes! What can i do?](FaqQuickTimeTrouble)
+-   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
+
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
 
 ---
@@ -36,16 +42,86 @@ FAQ be here
 ##### Downloading Psychtoolbox
 
 **Q:** How do I get Psychtoolbox?
+
 **A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
 
 ---
 
+##### Backwards Compatibility
+
+**Q:** Is PTB-3 backwards compatible with PTB-2 (Mac or Win)?
+
+**A:** Not really. In developing PTB-3, it unfortunately turned out that the
+imaging model of PTB-2 too tied in with Apple's QuickDraw to make it work
+with OpenGL.
+
+For example, in OpenGL a fundamental concept is buffer switching.  The contents
+of a 'front' buffer are displayed while you issue commands to affect the
+contents of a 'back' buffer. A single command then flips the role of the two,
+allowing for quick updating of the entire display.  This concept was not part
+of the PTB-2 imaging model. A consequence of this change is that if you don't
+insert the flip command `(Screen('Flip', ...)` after your drawing operations, you
+won't see the result. This change can take a little while to get used to, if
+you've been programming in PTB-2.
+
+However, if you must use old code written for PTB-2, you can switch
+PTB-3 into a kind of compatibility mode by adding the following
+command at the very top of your script:
+
+```matlab
+% Enable compatibility mode to old PTB-2:
+Screen('Preference', 'EmulateOldPTB', 1);
+```
+
+This will emulate the drawing model of PTB-2
+
+-   All drawing commands will be directed to the visible screen
+    immediately, without need for the `Screen('Flip', ...)` command.
+-   The `Screen('WaitBlanking', ...)` command gets re-enabled to allow
+    synchronization of Matlab to the vertical retrace.
+
+This allows to run many old PTB-2 scripts without further modifications.
+However, there may be subtle differences between drawing commands
+on PTB-2 and PTB-3, so this approach does not guarantee backwards
+compatibility.
+
+Although PTB-3 is not backwards compatible, there are many similarities
+between it and earlier versions. It is not too hard to convert old
+programs, and the ever-growing set of new demos provides examples.
+
+Some of the comments and help text in PTB-3 explain differences between it and
+older versions, but at this point we are trying to streamline these in the
+interests of clarity.
+
+---
 ##### Psychtoolbox 64-Bit support
 
 **Q:** Does Psychtoolbox work with 64-Bit versions of Matlab or Octave?
 
 **A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
 with 64-Bit Octave on Linux and OS X, as of September 2012.
+
+---
+
+##### Virus?
+
+**Q:** Why does my virus checker complain about the PTB-3 distribution on Windows?
+
+I'm getting complaints about
+
+	""Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base\nc.exe""
+	""Psychtoolbox\PsychContributed\.svn\text-base\nc.exe.svn-base""
+	""Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base""
+	""Psychtoolbox\PsychContributed\nc111nt.zip\nc.exe""
+	""Psychtoolbox\PsychContributed\nc111nt.zip""
+
+**A:** If you see this then you use an outdated version of Psychtoolbox and
+should upgrade to the latest beta release.
+
+We used to ship the `netcat` tool (a normal utility that some scanners were
+allergic to) to submit registration data with the `PsychtoolboxRegistration`
+function. This feature that helps us in finding funding is now implemented
+using pnet.mex.
 
 ---
 
