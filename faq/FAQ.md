@@ -2,14 +2,6 @@ FAQ be here
 
 *skeleton for now*
 
----
-
-##### Downloading Psychtoolbox
-
-**Q:** How do I get Psychtoolbox?
-
-**A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
-
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
 -   [Is PTB-3 backwards compatible with PTB-2 (Mac or Win)?](FaqBackwardsCompatible)
 -   [Does the PTB-3 run on the new Intel-based Macintosh computers?](IntelMacCurrentState)
@@ -38,6 +30,13 @@ FAQ be here
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](Faq64BitSupport)
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
+
+---
+
+##### Downloading Psychtoolbox
+
+**Q:** How do I get Psychtoolbox?
+**A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
 
 ---
 
@@ -85,8 +84,8 @@ RT = secs - targetStimOnset;
 or white and nothing happens anymore. What's wrong?
 
 **A:** A blue screen used to be the normal behaviour, nowadays it means you use
-an outdated copy of PTB. You should get a graphical splash screen, or a black
-screen if visual debugging was disabled
+an outdated copy of PTB. Nowadays you should get a graphical splash screen, or
+a black screen if visual debugging was disabled.
 
 ---
 
@@ -229,15 +228,11 @@ interface to link the PTB and Plexon Omniplex via a LabJack U3, using both
 single TTL triggers and 12-bit strobed words for communication. Please contact
 him if this would be of help. See the LabJack page for more details.
 
----
-
 ###### USB to Serial Adapters
 
 FTDI make USB to Serial adapters with cross-platform drivers that are known to
 work well with `IOPort` in PTB. The fastest way to toggle a single line is to set
 DTR high / low, and works quickly and reliably under OS X at least.
-
----
 
 ###### BitWhacker
 
@@ -255,8 +250,6 @@ briefly but didn't achieve reliable timing, but this needs retesting).
 Matlab interface to the Arduino is found here:
 
 <http://www.mathworks.com/academia/arduino-software/arduino-matlab.html>
-
----
 
 ###### Measurement Devices
 
