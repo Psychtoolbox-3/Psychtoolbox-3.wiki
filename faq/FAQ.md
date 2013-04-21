@@ -2,6 +2,8 @@ FAQ be here
 
 *skeleton for now*
 
+[[_TOC_]]
+
 -   [How do I get PTB-3?](#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
