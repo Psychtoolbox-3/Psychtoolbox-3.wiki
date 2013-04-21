@@ -2,7 +2,7 @@ FAQ be here
 
 *skeleton for now*
 
-## Downloading Psychtoolbox
+##### Downloading Psychtoolbox
 
 **Q:** How do I get Psychtoolbox?
 
@@ -40,29 +40,14 @@ FAQ be here
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
 
-## Psychtoolbox 64-Bit support
+##### Psychtoolbox 64-Bit support
 
 **Q:** Does Psychtoolbox work with 64-Bit versions of Matlab or Octave?
 
 **A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
 with 64-Bit Octave on Linux and OS X, as of September 2012.
 
-## Add to the FAQ
-
-**Q:** How do I add a FAQ & answer to this list?
-
-**A:** It's pretty easy. Just follow the steps below.
-
--   First you need to create a free GitHub account and log in to edit
--   Next, go to the [[FAQ]] page (you are already here probably) and click the
-    **Edit** button
-
--   You can type short entries that keep coming up directly on the FAQ page.
--   Longer explanations and example scripts should go on a new page and get
-    linked from the [[Cookbook]]
-
--   You can choose your preferred markup syntax, but Markdown is preferred.
-## How to collect responses during rapid drawing
+##### How to collect responses during rapid drawing
 
 **Q:** How can I collect responses while repeatedly presenting/updating visual stimuli?
 
@@ -89,7 +74,7 @@ end
 RT = secs - targetStimOnset;
 ```
 
-## Blue Screen
+##### Blue Screen
 
 **Q:** When I call `Screen('OpenWindow')` my screen turns blue
 or white and nothing happens anymore. What's wrong?
@@ -98,7 +83,7 @@ or white and nothing happens anymore. What's wrong?
 an outdated copy of PTB. You should get a graphical splash screen, or a black
 screen if visual debugging was disabled
 
-## Duplicate Offscreen Window
+##### Duplicate Offscreen Window
 
 **Q:** How do you create a duplicate of an offscreen window?
 
@@ -114,7 +99,7 @@ Screen('CopyWindow', origWin, duplicateWin);
 # duplicateWin is a copy of origWin.
 ```
 
-## Image Transparency
+##### Image Transparency
 
 **Q:** How to display images with transparent backgrounds?
 
@@ -137,7 +122,7 @@ backgrounds. It requires your image to have an alpha channel.
     Screen('BlendFunction', win, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
     ```
 
-## How do I make the initial PTB window black instead of white?
+##### How do I make the initial PTB window black instead of white?
 
 **Q:** How do I make the initial screen black instead of white?
 
@@ -152,7 +137,7 @@ beginning of your main experiment code:
 Screen('Preference', 'VisualDebugLevel', 1);
 ```
 
-## How can I during the experiment update Matlab figures
+##### How can I during the experiment update Matlab figures
 
 **Q:** How can I update Matlab figures during the experiment?
 
@@ -162,7 +147,7 @@ it’s figure windows. This forces Matlab to redraw the handle graphics.
 It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
 stimulus presentation is performed).
 
-## Multiple Offscreen Buffers
+##### Multiple Offscreen Buffers
 
 **Q:** Can offscreen windows (created with `OpenOffScreenWindow`) have
 multiple buffers?
@@ -172,7 +157,7 @@ refers to what is currently being shown on the display. Offscreen windows are
 not shown on the display but rather hold data that may be moved to a buffer of
 a display window.
 
-## How to resolve `QuickTime` problems:
+##### How to resolve `QuickTime` problems:
 
 **Q:** When trying to play movies with Quicktime, Matlab crashes or gives Bus
 errors! What can I do?
@@ -191,17 +176,7 @@ and Quicktime.
     video format proved pretty robust and reliable, efficient as well. MPEG-1
     (.mpg) and MPEG-2 can cause problems. Try to transcode to another codec.
 
-## Long Wait for `Screen('OpenWindow')`
-
-Q: Why does it take 40s to open my first window on Mac OS/X with Power
-PC Macintosh computers?
-
-A: `Screen('OpenWindow',0)` normally takes only a few seconds (white
-startup screen), but can take 40s or so (black screen) on some systems
-to open the first window if the OS-9 Classic environment is running in
-the background. Turn off Classic. We don't yet know why Classic matters,
-and we hope to eliminate this effect in the future.
-## Global Setting of `TextSize`
+##### Global Setting of `TextSize`
 
 **Q:** Is there any simple way to set `TextSize` (or other such parameters) for
 all windows/screens?
@@ -210,7 +185,7 @@ all windows/screens?
 ...)` command. But that's not much work, given that most people have at most
 two windows.
 
-## TTL triggers for OS X or Linux machines
+##### TTL triggers for OS X or Linux machines
 
 There are several options to send TTL triggers
 
@@ -256,3 +231,20 @@ Matlab interface to the Arduino is found here:
 
 USB-1208 and 1608 has HID support and thus is usable under OS X at
 least: <http://docs.psychtoolbox.org/Daq>
+
+##### Add to the FAQ
+
+**Q:** How do I add a FAQ & answer to this list?
+
+**A:** It's pretty easy. Just follow the steps below.
+
+-   First you need to create a free GitHub account and log in to edit
+-   Next, go to the [[FAQ]] page (you are already here probably) and click the
+    **Edit** button
+
+-   You can type short entries that keep coming up directly on the FAQ page.
+-   Longer explanations and example scripts should go on a new page and get
+    linked from the [[Cookbook]]
+
+-   You can choose your preferred markup syntax, but Markdown is preferred.
+
