@@ -4,6 +4,22 @@ FAQ be here
 
 [[_TOC_]]
 
+
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
+
+Inline math:
+
+\2^2\
+
+Display math:
+
+$$2^2$$
+
+\2^2\
+
 -   [How do I get PTB-3?](#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
