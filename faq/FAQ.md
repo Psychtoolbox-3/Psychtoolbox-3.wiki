@@ -2,15 +2,14 @@ FAQ be here
 
 *skeleton for now*
 
+---
+
 ##### Downloading Psychtoolbox
 
 **Q:** How do I get Psychtoolbox?
 
 **A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
 
--   [How do I close a screen window and return to the command line?](FAQ: Exit a Crashed Screen)
--   [[FAQ:-Exit-a-Crashed-Screen How do I close a screen window and return to the command line?]]
--   [["FAQ: Exit a Crashed Screen" "How do I close a screen window and return to the command line?"]]
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
 -   [Is PTB-3 backwards compatible with PTB-2 (Mac or Win)?](FaqBackwardsCompatible)
 -   [Does the PTB-3 run on the new Intel-based Macintosh computers?](IntelMacCurrentState)
@@ -40,12 +39,16 @@ FAQ be here
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
 
+---
+
 ##### Psychtoolbox 64-Bit support
 
 **Q:** Does Psychtoolbox work with 64-Bit versions of Matlab or Octave?
 
 **A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
 with 64-Bit Octave on Linux and OS X, as of September 2012.
+
+---
 
 ##### How to collect responses during rapid drawing
 
@@ -74,6 +77,8 @@ end
 RT = secs - targetStimOnset;
 ```
 
+---
+
 ##### Blue Screen
 
 **Q:** When I call `Screen('OpenWindow')` my screen turns blue
@@ -82,6 +87,8 @@ or white and nothing happens anymore. What's wrong?
 **A:** A blue screen used to be the normal behaviour, nowadays it means you use
 an outdated copy of PTB. You should get a graphical splash screen, or a black
 screen if visual debugging was disabled
+
+---
 
 ##### Duplicate Offscreen Window
 
@@ -98,6 +105,8 @@ duplicateWin = Screen('OpenOffscreenWindow', origWin);
 Screen('CopyWindow', origWin, duplicateWin);
 # duplicateWin is a copy of origWin.
 ```
+
+---
 
 ##### Image Transparency
 
@@ -122,6 +131,8 @@ backgrounds. It requires your image to have an alpha channel.
     Screen('BlendFunction', win, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
     ```
 
+---
+
 ##### How do I make the initial PTB window black instead of white?
 
 **Q:** How do I make the initial screen black instead of white?
@@ -137,6 +148,8 @@ beginning of your main experiment code:
 Screen('Preference', 'VisualDebugLevel', 1);
 ```
 
+---
+
 ##### How can I during the experiment update Matlab figures
 
 **Q:** How can I update Matlab figures during the experiment?
@@ -147,6 +160,8 @@ it’s figure windows. This forces Matlab to redraw the handle graphics.
 It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
 stimulus presentation is performed).
 
+---
+
 ##### Multiple Offscreen Buffers
 
 **Q:** Can offscreen windows (created with `OpenOffScreenWindow`) have
@@ -156,6 +171,8 @@ multiple buffers?
 refers to what is currently being shown on the display. Offscreen windows are
 not shown on the display but rather hold data that may be moved to a buffer of
 a display window.
+
+---
 
 ##### How to resolve `QuickTime` problems:
 
@@ -176,6 +193,8 @@ and Quicktime.
     video format proved pretty robust and reliable, efficient as well. MPEG-1
     (.mpg) and MPEG-2 can cause problems. Try to transcode to another codec.
 
+---
+
 ##### Global Setting of `TextSize`
 
 **Q:** Is there any simple way to set `TextSize` (or other such parameters) for
@@ -185,15 +204,21 @@ all windows/screens?
 ...)` command. But that's not much work, given that most people have at most
 two windows.
 
+---
+
 ##### TTL triggers for OS X or Linux machines
 
 There are several options to send TTL triggers
+
+---
 
 ###### Parallel Port (Linux only)
 
 Parallel ports are cheap and fast. 
 -   [method 1](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972)
 -   [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961)
+
+---
 
 ###### [[LabJack]] USB Cross-platform DAQ
 
@@ -204,11 +229,15 @@ interface to link the PTB and Plexon Omniplex via a LabJack U3, using both
 single TTL triggers and 12-bit strobed words for communication. Please contact
 him if this would be of help. See the LabJack page for more details.
 
+---
+
 ###### USB to Serial Adapters
 
 FTDI make USB to Serial adapters with cross-platform drivers that are known to
 work well with `IOPort` in PTB. The fastest way to toggle a single line is to set
 DTR high / low, and works quickly and reliably under OS X at least.
+
+---
 
 ###### BitWhacker
 
@@ -227,10 +256,14 @@ Matlab interface to the Arduino is found here:
 
 <http://www.mathworks.com/academia/arduino-software/arduino-matlab.html>
 
+---
+
 ###### Measurement Devices
 
 USB-1208 and 1608 has HID support and thus is usable under OS X at
 least: <http://docs.psychtoolbox.org/Daq>
+
+---
 
 ##### Add to the FAQ
 
