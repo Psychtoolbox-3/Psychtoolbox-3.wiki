@@ -3,14 +3,11 @@ FAQ be here
 *skeleton for now*
 
 -   [How do I get PTB-3?](#downloading-psychtoolbox)
-
 -   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](#virus)
-
 -   [What's the difference between a texture, a window, and a screen?](FaqTextureWindow)
 -   [What do the timestamps returned by Screen('Flip') mean?](FaqFlipTimestamps)
-
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
 -   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
 -   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
@@ -20,21 +17,17 @@ FAQ be here
 -   [How to perform keyboard check for multiple keyboards (Mac OS/X Only)?](MultipleKbcheck)
 -   [How can I update Matlab figures during the experiment?](FaqMatlabFigureUpdate)
 -   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FaqAnimationAndResponse)
-
 -   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
 -   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
-
 -   [How can I try to improve timing and performance of PTB-3 code?](FaqPerformanceTuning1)
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](Faq10BitDACs)
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
 -   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FaqTTLTrigger)
 -   [Are there known issues with Windows Vista and how to resolve them?](FaqVista)
-
 -   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
 -   [When trying to play movies with Quicktime, Matlab crashes! What can i do?](FaqQuickTimeTrouble)
 -   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
-
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
 
 ---
