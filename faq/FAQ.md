@@ -8,7 +8,8 @@ FAQ be here
 
 **A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
 
--   [How do I close a screen window and return to the command line?](FaqHowDoIExitScreen)
+-   [How do I close a screen window and return to the command line?](FAQ: Exit a Crashed Screen)
+-   [[FAQ:-Exit-a-Crashed-Screen How do I close a screen window and return to the command line?]]
 -   [Is PTB-3 backwards compatible with PTB-2 (Mac or Win)?](FaqBackwardsCompatible)
 -   [Does the PTB-3 run on the new Intel-based Macintosh computers?](IntelMacCurrentState)
 -   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
