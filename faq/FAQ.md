@@ -1,7 +1,8 @@
 FAQ be here
 
-*skeleton for now*
+*skeleton for now* 
 
+<small>the fecking toc doesn’t work because Github borkage</small>
 
 -   [How do I get PTB-3?](#downloading-psychtoolbox)
 -   [[How do I get PTB-3?|#downloading-psychtoolbox]]
