@@ -4,6 +4,7 @@ FAQ be here
 
 
 -   [How do I get PTB-3?](#downloading-psychtoolbox)
+-   [[How do I get PTB-3?|#downloading-psychtoolbox]]
 -   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](#virus)
@@ -103,11 +104,11 @@ with 64-Bit Octave on Linux and OS X, as of September 2012.
 
 I'm getting complaints about
 
-	""Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base\nc.exe""
-	""Psychtoolbox\PsychContributed\.svn\text-base\nc.exe.svn-base""
-	""Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base""
-	""Psychtoolbox\PsychContributed\nc111nt.zip\nc.exe""
-	""Psychtoolbox\PsychContributed\nc111nt.zip""
+	Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base\nc.exe
+	Psychtoolbox\PsychContributed\.svn\text-base\nc.exe.svn-base
+	Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base
+	Psychtoolbox\PsychContributed\nc111nt.zip\nc.exe
+	Psychtoolbox\PsychContributed\nc111nt.zip
 
 **A:** If you see this then you use an outdated version of Psychtoolbox and
 should upgrade to the latest beta release.
@@ -116,6 +117,12 @@ We used to ship the `netcat` tool (a normal utility that some scanners were
 allergic to) to submit registration data with the `PsychtoolboxRegistration`
 function. This feature that helps us in finding funding is now implemented
 using pnet.mex.
+
+---
+
+**A:** What's the difference between a texture, a window, and a screen?
+
+See the article [[FAQ: Textures Windows Screens]]
 
 ---
 
