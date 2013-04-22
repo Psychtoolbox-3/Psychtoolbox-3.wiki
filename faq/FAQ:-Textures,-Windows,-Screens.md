@@ -48,7 +48,7 @@ image matrix or automatically by the movie playback engine or the
 video capture engine. Creating them is very fast and efficient. They are also
 optimized for fastest possible drawing.  Offscreen windows are created by the
 call
-[`Screen('OpenOffscreenWindow')`](http://docs.psychtoolbox.org/OpenOffscreenWindow);
+[`Screen('OpenOffscreenWindow')`](http://docs.psychtoolbox.org/OpenOffscreenWindow).
 
 They are initialized with a selectable size, color depth and initial
 uniform color, not with image content. They are optimized for fast
@@ -131,13 +131,12 @@ by a routine that is optimized for that.
 -   Filling them with Matlab image matrices via the slow 'PutImage'
     would be drastically slower than using 'MakeTexture'.
 
-**Textures created/injected via `Screen('SetOpenGLTexture')` or
-`Screen('SetOpenGLTextureFromMempointer')`:** No conversion or optimization,
-PTB assumes the user of these functions to be an expert, wrong usage
-will lead to error or crash.   So when only drawing into a texture,
-start off with an offscreen window, when only drawing it, start with
-maketexture, when you need to do both, try both alternatives, depends on
-the gfx-hardware and cpu which method is faster for your case.
+**`Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`:**
+No conversion or optimization, PTB assumes the user of these functions to be an
+expert, wrong usage will lead to error or crash.   So when only drawing into a
+texture, start off with an offscreen window, when only drawing it, start with
+`MakeTexture`, when you need to do both, try both alternatives, depends on the
+gfx-hardware and cpu which method is faster for your case.
 
 By the way, "expensive" on modern graphics hardware means something like 1 - 5
 msecs, not 20-100 msecs, so expensive is a pretty relative term.

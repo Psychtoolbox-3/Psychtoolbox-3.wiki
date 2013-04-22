@@ -120,9 +120,11 @@ using pnet.mex.
 
 ---
 
+##### Textures, Windows, Screens
+
 **A:** What's the difference between a texture, a window, and a screen?
 
-See the article [[FAQ: Textures Windows Screens]]
+See the article [[FAQ: Textures, Windows, Screens]]
 
 ---
 
