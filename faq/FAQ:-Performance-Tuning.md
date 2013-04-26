@@ -297,8 +297,8 @@ doesn't cache textures in VRAM anymore but only keeps them in system memory.
     thereby minimizing changes of settings.
 
 -   `Screen('PutImage')`: This is a slow command. Use the combo of
-    `Screen('MakeTexture') and Screen('DrawTexture')` instead if possible. See
-    `DriftDemo.m` for a simple example.
+    `Screen('MakeTexture')` and `Screen('DrawTexture')` instead if possible.
+    See `DriftDemo.m` for a simple example.
 
 -   `Screen('DrawTexture')`: If you draw textures without any scaling,
     subpixel scrolling or subpixel shifts (`srcRect` and `dstRect`
