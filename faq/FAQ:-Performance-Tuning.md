@@ -113,14 +113,14 @@ possible issues with your setup or code!
 
 Settings for the `level` parameter and their meaning:
 
-0.  0. No output at all.
-1.  1. Only severe error messages.
-2.  2. Errors and warnings.
-3.  3. Additional information, e.g., startup output when opening an
-       onscreen window.
-4.  4. Even more information and hints.
-5.  5. Very verbose output, mostly useful for debugging PTB itself.
-       Usually not what you want.
+-  `0` -  No output at all.
+-  `1` -  Only severe error messages.
+-  `2` -  Errors and warnings.
+-  `3` -  Additional information, e.g., startup output when opening an
+          onscreen window.
+-  `4` -  Very verbose output, mostly useful for debugging PTB itself.
+-  `5` -  Even more information and hints.
+        Usually not what you want.
 
 ###### Preloading of functions
 

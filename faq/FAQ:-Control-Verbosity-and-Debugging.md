@@ -32,13 +32,13 @@ oldLevel = Screen('Preference', 'Verbosity', [newLevel]);
 
 `newLevel` can be any of:
 
-0.   Disable all output - Same as using the `SuppressAllWarnings` flag.
-1.   Only output critical errors.
-2.   Output warnings as well.
-3.   Output startup information and a bit of additional information. This is the default.
-4.   Be pretty verbose about information and hints to optimize your code and system.
-5.   Levels 5 and higher enable very verbose debugging output, mostly useful for
-     debugging PTB itself, not generally useful for end-users.
+- `0` -  Disable all output - Same as using the `SuppressAllWarnings` flag.
+- `1` -  Only output critical errors.
+- `2` -  Output warnings as well.
+- `3` -  Output startup information and a bit of additional information. This is the default.
+- `4` -  Be pretty verbose about information and hints to optimize your code and system.
+- `5` -  Levels 5 and higher enable very verbose debugging output, mostly useful for
+          debugging PTB itself, not generally useful for end-users.
 
 At the end of your code, it is a good idea to restore the old level.
 
