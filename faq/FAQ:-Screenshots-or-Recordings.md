@@ -4,7 +4,7 @@
 
 **Q:** How do I take a screen shot of my stimuli?
 
-**A:** Via the PTB-3 function `GetImage`
+**A:** Via the PTB-3 function `Screen('GetImage', ...)`
 
 PTB-3 is based around a dual buffer system; you send draw commands to a
 back buffer (offscreen) then *'flip'* that back buffer to the front, where
