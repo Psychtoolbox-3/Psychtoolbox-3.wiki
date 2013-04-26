@@ -29,11 +29,11 @@ flaw in their TSC in combination with power saving features. "SpeedStep" and
 "PowerNow" save power by throttling down the CPU clock, reducing the speed at
 which the processor is executing instructions if the demand for computational
 power is low, e.g., if your system is rather idle. This reduces power
-consumption and heat production -- good for battery life of laptops, your
+consumption and heat production – good for battery life of laptops, your
 nerves and the environment.
 
 On some processors, the TSC's rate is not invariant (constant) to such changes
-of clock rate, but the TSC's rate is altered as well -- the clock is not
+of clock rate, but the TSC's rate is altered as well – the clock is not
 running at constant speed! Sometimes, the processor gets halted for some
 periods of time to save even more power - and thereby the clock stops! On
 multi-core CPUs, each core has its own clock, which can tick (or stand still)
@@ -92,7 +92,7 @@ BTW: On two out of two tested Pentium-M Laptops that should be affected by this
 problem, we could not detect any problems wrt. timekeeping. It looks as if many
 systems are misconfigured wrt. their power management settings and other
 software. The downside is bad power saving behaviour and short battery life,
-but the upside is that the timers don't malfunction that easily -- a nice
+but the upside is that the timers don't malfunction that easily – a nice
 side-effect. So don't panic, just run the tests and stay informed.
 
 Likely Unaffected systems
@@ -109,7 +109,7 @@ The first pane of the dialog box shows you fields with `family`,`model`, and
 to see how your system fares. If the displayed `core clock` value (Mhz) stays
 constant, regardless if your system is busy, e.g., playing DVDs etc., or idle,
 e.g., just sitting there, then that's an indication that power management may
-be disabled on your system -- which is not good for the environment, but for
+be disabled on your system – which is not good for the environment, but for
 timing ;-)
 
 What can be done about this?

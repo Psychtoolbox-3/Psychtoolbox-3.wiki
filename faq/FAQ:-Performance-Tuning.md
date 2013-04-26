@@ -46,12 +46,12 @@ Matlab
     and crashes and hangs related to Quicktime movie playback with some movie
     formats (caused by bugs in Matlab’s Java and Apples Quicktime or bad
     interactions between them). This doesn't apply if you need `GetChar` and
-    friends -- they depend on Java, at least on OS X.
+    friends – they depend on Java, at least on OS X.
 
 -   If you can't or don't want to run in `matlab -nojvm` mode, try to minimize
     Matlab’s user interface processing: Close unnecessary Matlab windows and
     views. E.g., the view window for the contents of your current working
-    directory gets updated every couple of seconds when shown -- expensive, can
+    directory gets updated every couple of seconds when shown – expensive, can
     lead to additional periodic timing jitter! Clsoing the Workspace Viewer
     might help as well. If you run the profiler on a function you can see that
     `workspacefunc` appears prominently with constant background activity. 

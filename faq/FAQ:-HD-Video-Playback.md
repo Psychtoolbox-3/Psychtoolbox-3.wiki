@@ -69,7 +69,7 @@ this step takes.
 
 Here are some other comments on this issue from Mario:
 
-Try `PlayGaplessMoviesDemo2` -- GStreamer only, but "even more gapless" gapless
+Try `PlayGaplessMoviesDemo2` – GStreamer only, but "even more gapless" gapless
 playback than the classic gapless demo, because it can make use of GSTreamers
 builtin gapless playback support instead of needing to play tricks like with
 QT.
@@ -95,7 +95,7 @@ should be the most efficient way of doing it.
 This method does put more stress on the OS scheduler because there isn't
 any throttling of decoding to playback framerate anymore, so GStreamer
 will just get any amount of CPU time it can get to decode as fast as
-possible -- the GStreamer threads compete for CPU resources with the
+possible – the GStreamer threads compete for CPU resources with the
 main Matlab/PTB thread, so it could e.g., happen that GStreamer gets the
 CPU to decode and queue yet another frame when the main thread or
 graphics driver would need the CPU more urgently to avoid a skipped
@@ -134,7 +134,7 @@ in a good or bad direction:
 
 1.  A new optional parameter `specialFlags1` in `OpenMovie`: A setting of `2`
     disables audio-decoding, `1` tries to use YUV color encoded textures instead
-    of RGBA textures if the GPU and driver supports this -- may increase or
+    of RGBA textures if the GPU and driver supports this – may increase or
     decrease performance. A setting `2+1` gives you both.
 
 2.  There's some `Screen('Preference', 'ConserveVRAM')`
@@ -144,7 +144,7 @@ in a good or bad direction:
 
 And then you can do little micro-optimizations, e.g. using the
 `dontclear=2` flag in `Flip` to prevent clearing the framebuffer if
-you're overdrawing the video stimulus anyway -- may save up to one msec
+you're overdrawing the video stimulus anyway – may save up to one msec
 or so...
 
 Using the additional `conservevram` setting 512 aka `kPsychAvoidCPUGPUSync`
@@ -156,7 +156,7 @@ code works error-free it may save some fraction of a msec.
 Clever use of `Screen('DrawingFinished')` after the last drawing command,
 before you do other stuff like KbChecks and such may also help to increase
 parallelism between CPU and GPU. Could be that the remaining skipped frames are
-due to delays on the GPU, not CPU -- you can only time the CPU with `GetSecs`,
+due to delays on the GPU, not CPU – you can only time the CPU with `GetSecs`,
 tic/toc, the profiler etc. For the GPU there is special profiling support on
 supported GPUs, as shown in `DrawingSpeedTest` if you follow the `gpumeasure`
 flag.

@@ -37,7 +37,7 @@ interaction. Extensive reading of technical documentation and extensive testing
 leads us to believe that this is not a Psychtoolbox bug, but a design
 limitation of the new Microsoft Windows Vista / Windows-7 Direct-X graphics
 kernel subsystem which will affect any psychophysics toolkit. In other words:
-It's not our fault and we won't be able to fix it for you anytime soon -- or
+It's not our fault and we won't be able to fix it for you anytime soon – or
 not at all, so good luck if you depend on such configurations. It may help to
 assign the stimulus display monitor as *primary display device* in the Windows
 display settings panel - The *primary display* seems to be treated better than
@@ -68,7 +68,7 @@ cause of any of these problems is unknown so far:
     continue to work with the less accurate and robust standard timestamping
     mechanism. On such systems you can execute
     `Screen('Preference', 'SkipSyncTests', 2)` before any other `Screen`
-    commands to disable the mechanism in the beginning -- that way you get at
+    commands to disable the mechanism in the beginning – that way you get at
     least rid of the warnings.
 
 -   Use of special parallel port drivers may require some tricks or tweaks to
@@ -77,8 +77,8 @@ cause of any of these problems is unknown so far:
 
 -   To provide at least somewhat reliable visual stimulus onset timing and
     timestamping it is crucial to disable the *Aero desktop compositor*, aka
-    DWM -- the new feature that eats lots of system ressources for the benefit
-    of half-transparent window borders and drop shadows -- and go back to a
+    DWM – the new feature that eats lots of system ressources for the benefit
+    of half-transparent window borders and drop shadows – and go back to a
     Windows XP look while running Psychtoolbox scripts. Current versions of
     Psychtoolbox will automatically shut down the DWM as soon as the first
     onscreen window is opened. For older Psychtoolbox versions, disabling the

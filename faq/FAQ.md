@@ -429,7 +429,7 @@ over USB control to toggle I/O lines:
 
 <http://www.schmalzhaus.com/UBW32/>
 
-<http://www.paintyourdragon.com/uc/ubw32/index.html> -- details OS X / Linux
+<http://www.paintyourdragon.com/uc/ubw32/index.html> – details OS X / Linux
 support
 
 Though less powerful, the wonderful [Arduino](http://www.arduino.cc/)

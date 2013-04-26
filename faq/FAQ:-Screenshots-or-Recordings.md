@@ -3,6 +3,7 @@
 <small>This needs info on how to use `Screen('CreateMovie')`</small>
 
 **Q:** How do I take a screen shot of my stimuli?
+
 **A:** Via the PTB-3 function `GetImage`
 
 PTB-3 is based around a dual buffer system; you send draw commands to a

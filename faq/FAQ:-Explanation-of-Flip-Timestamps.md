@@ -70,7 +70,7 @@ forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331)
 > There is a script bundled with PTB, called `VBLSyncTest.m`. It performs
 > a very simple animation loop while recording all those timestamps. It
 > plots the curves at the end of execution. It has extensive help text
-> and lots of parameters to play with -- It doesn't have defaults, so
+> and lots of parameters to play with – It doesn't have defaults, so
 > you have to read its help in order to use it, otherwise it'll simply
 > crash. Play around with it to get a feeling for how your machine
 > performs.

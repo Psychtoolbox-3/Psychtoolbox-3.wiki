@@ -101,7 +101,7 @@ the mex approach described here)
     port, 'resources', 'i/o range'. The first value listed is the port's base
     hex address.
 -   Matlab's [hex2dec()][] is unreasonably slow and can lead to frame drops if
-    you poll the parallel port between every flip -- cache out the dec value.
+    you poll the parallel port between every flip – cache out the dec value.
     [bin2dec()][] and [dec2bin(.,8)][] are obviously useful and fast enough
     (tho about twice as slow as the fastest implementation). Easy mistakes: you
     can only write whole bytes, not individual bits, so if you want to leave
@@ -379,7 +379,7 @@ function value=lptread(port)
 % Arguments:
 % port - double Port address (e.g., 889 = 0x1 + 0x378 for status register of LPT1
 % on many machines, which corresponds to pins 10, 11, 12, 13, and 15 of a DB25
-% parallel port -- note pin 11 is hardware inverted!)
+% parallel port – note pin 11 is hardware inverted!)
 %
 % Examples:
 % val = lptread(1+hex2dec(0x378));

@@ -74,7 +74,7 @@ Image-matrix (frame buffer) values vs. color lookup table values
 
 10-bit values with most hardware that provides 10-bit DACs can only be obtained
 by manipulating values inside the color look-up table (LUT, also known as the
-gamma table) -- the frame buffer itself does not provide 10-bits per RGB
+gamma table) – the frame buffer itself does not provide 10-bits per RGB
 channel per pixel. To illustrate this point, suppose you want to display a
 50%-contrast grating. The wrong way to do it is to define a 50%-contrast image
 matrix in Matlab: `127.5 * (1 + 0.5 * grating)` and display that image using a
