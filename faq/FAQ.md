@@ -1,8 +1,3 @@
-FAQ be here
-
-*skeleton for now* 
-
-<small>the fecking toc doesn’t work because Github borkage</small>
 
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
@@ -10,7 +5,7 @@ FAQ be here
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
--   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
+-   [How do I close a screen window and return to the command line?](FAQ: Exit a Crashed Screen)
 -   [How can I skip the verbose checks that Screen performs when it starts up?](FAQ#verbosity-and-debug-level)
 -   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
 -   [How do I make the initial screen black instead of white?](FaqInitialScreen)
@@ -32,6 +27,7 @@ FAQ be here
 -   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
 -   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
+
 
 ---
 
@@ -57,7 +53,7 @@ of a 'front' buffer are displayed while you issue commands to affect the
 contents of a 'back' buffer. A single command then flips the role of the two,
 allowing for quick updating of the entire display.  This concept was not part
 of the PTB-2 imaging model. A consequence of this change is that if you don't
-insert the flip command `(Screen('Flip', ...)` after your drawing operations, you
+insert the flip command `Screen('Flip', ...)` after your drawing operations, you
 won't see the result. This change can take a little while to get used to, if
 you've been programming in PTB-2.
 
@@ -92,6 +88,7 @@ interests of clarity.
 
 
 ---
+
 ##### Psychtoolbox 64-Bit support
 
 **Q:** Does Psychtoolbox work with 64-Bit versions of Matlab or Octave?
@@ -191,7 +188,7 @@ See also the previous FAQ on verbosity and debugging.
 
 ---
 
-##### How do I make the initial PTB window black instead of white?
+##### Black PTB Window
 
 **Q:** How do I make the initial screen black instead of white?
 
@@ -244,7 +241,7 @@ backgrounds. It requires your image to have an alpha channel.
 
 ---
 
-##### How can I during the experiment update Matlab figures
+##### Frozen Matlab Figure Windows
 
 **Q:** How can I update Matlab figures during the experiment?
 
@@ -257,7 +254,7 @@ stimulus presentation is performed).
 
 ---
 
-##### How to collect responses during rapid drawing
+##### Collect responses while animating
 
 **Q:** How can I collect responses while repeatedly presenting/updating visual stimuli?
 
@@ -331,7 +328,7 @@ two windows.
 
 ---
 
-##### Tips for improved performance and timing
+##### Performance and Timing tips
 
 **Q:** How can I improve the drawing performance and timing of my PTB-3 code?
 
@@ -389,7 +386,7 @@ and Quicktime.
 
 ---
 
-##### TTL triggers under Windows
+##### TTL triggers on Windows Machines
 
 **Q:** How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?
 
@@ -398,7 +395,7 @@ See the article [[FAQ: TTL Triggers in Windows]]
 
 ---
 
-##### TTL triggers for OS X or Linux machines
+##### TTL triggers for OS X or Linux Machines
 
 There are several options to send TTL triggers
 
@@ -461,6 +458,9 @@ See the article [[FAQ: Vista and Windows 7]]
 What gives?
 
 See the article [[FAQ: GetSecs Test Fails]]
+
+
+---
 
 ##### Add to the FAQ
 
