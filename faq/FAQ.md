@@ -5,11 +5,9 @@ FAQ be here
 <small>the fecking toc doesn’t work because Github borkage</small>
 
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
-
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
-
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of--Screen--Flip----timestamps)
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
