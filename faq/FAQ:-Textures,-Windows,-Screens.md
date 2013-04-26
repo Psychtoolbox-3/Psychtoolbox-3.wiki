@@ -57,11 +57,24 @@ onscreen windows, but also into offscreen windows. After creation, they
 are (nearly) synonymous. 
 
 Say you have a image matrix `I` in Matlab, e.g., created via
-`I = imread('myimage.png')`. Then `tex = Screen('MakeTexture', win, I);` is the same
-as `tex = Screen('OpenOffscreenWindow', win); Screen('PutImage', tex, I);` in
-just that the former is much faster than the latter. The advantage is also that
-the Screen('DrawTexture') command permits to scale, zoom, filter and rotate
-textures while drawing.
+`I = imread('myimage.png')`.
+
+Then 
+
+```matlab
+tex = Screen('MakeTexture', win, I);
+```
+
+is the same as 
+
+```matlab
+tex = Screen('OpenOffscreenWindow', win);
+Screen('PutImage', tex, I);
+``` 
+
+In just that the former is much faster than the latter. The advantage is also
+that the `Screen('DrawTexture')` command permits to scale, zoom, filter and
+rotate textures while drawing.
 
 Texture drawing is extremely fast as it uses specialized hardware on your
 graphics card, and much more...
@@ -88,7 +101,7 @@ conversion step.
 
 ### Examples
 
-**`Screen('MakeTexture')`:** PTB assumes the texture is usually only used for
+** `Screen('MakeTexture')`: ** PTB assumes the texture is usually only used for
 drawing it quickly, not drawing into it: The texture is created as
 either a luminance, or RGBA texture, depending if the Matlab input
 matrix is a grayscale (1 layer, 2D) matrix or something bigger (\> 1
@@ -131,7 +144,7 @@ by a routine that is optimized for that.
 -   Filling them with Matlab image matrices via the slow 'PutImage'
     would be drastically slower than using 'MakeTexture'.
 
-**`Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`:**
+** `Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`: **
 No conversion or optimization, PTB assumes the user of these functions to be an
 expert, wrong usage will lead to error or crash.   So when only drawing into a
 texture, start off with an offscreen window, when only drawing it, start with

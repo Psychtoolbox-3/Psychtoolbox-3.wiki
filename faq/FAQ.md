@@ -5,28 +5,27 @@
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
--   [How do I close a screen window and return to the command line?](FAQ: Exit a Crashed Screen)
+-   [How do I close a screen window and return to the command line?](FAQ#close-stalled-full-screen-windows)
 -   [How can I skip the verbose checks that Screen performs when it starts up?](FAQ#verbosity-and-debug-level)
--   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
--   [How do I make the initial screen black instead of white?](FaqInitialScreen)
--   [How can I take a screenshot of or record my stimuli?](FaqScreenShots)
--   [How to display images with transparent backgrounds?](FaqImageTransparency)
--   [How can I update Matlab figures during the experiment?](FaqMatlabFigureUpdate)
--   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FaqAnimationAndResponse)
--   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
--   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
--   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
--   [How can I try to improve timing and performance of PTB-3 code?](FaqPerformanceTuning1)
--   [Is it possible to get 10-bit DAC resolution with PTB-3](Faq10BitDACs)
--   [What is the status of 10-bit framebuffers?](Faq10BitDACs)
--   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
--   [When trying to play movies with Quicktime, Matlab crashes! What can I do?](FaqQuickTimeTrouble)
--   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FaqTTLTrigger)
--   [How to send TTL triggers via parallel port in Linux or OS X?](FaqTTLTrigger)
--   [Are there known issues with Windows Vista and how to resolve them?](FaqVista)
--   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
--   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
--   [How do I add a FAQ & answer to this list?](FaqAddFaq)
+-   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FAQ#blue-or-blank-screen)
+-   [How do I make the initial screen black instead of white?](FAQ#black-ptb-window)
+-   [How can I take a screenshot of or record my stimuli?](FAQ#screen-captures-of-stimuli)
+-   [How to display images with transparent backgrounds?](FAQ#image-transparency)
+-   [How can I update Matlab figures during the experiment?](FAQ#frozen-matlab-figure-windows)
+-   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FAQ#collect-responses-while-animating)
+-   [How do I duplicate an offscreen window?](FAQ#duplicate-offscreen-window)
+-   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FAQ#multiple-offscreen-buffers)
+-   [Can I set TextSize (and other parameters) for all windows/screens?](FAQ#global-setting-of-textsize)
+-   [How can I try to improve timing and performance of PTB-3 code?](FAQ#performance-and-timing-tips)
+-   [Is it possible to get 10-bit DAC resolution with PTB-3](FAQ#10-bit-dacs)
+-   [What is the status of 10-bit framebuffers?](FAQ#10-bit-framebuffers)
+-   [How can I play back high-resolution high-speed video?](FAQ#high-performance-video-playback)
+-   [When trying to play movies with Quicktime, Matlab crashes! What can I do?](FAQ#how-to-resolve-quicktime-problems)
+-   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FAQ#ttl-triggers-on-windows-machines)
+-   [How to send TTL triggers via parallel port in Linux or OS X?](FAQ#ttl-triggers-for-os-x-or-linux-machines)
+-   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
+-   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
+-   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
 
 ---
@@ -96,6 +95,9 @@ interests of clarity.
 **A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
 with 64-Bit Octave on Linux and OS X, as of September 2012.
 
+In fact, 32-bit support is slowly and gradually being phased out to lessen the
+maintenance burden.
+
 
 ---
 
@@ -117,7 +119,7 @@ should upgrade to the latest beta release.
 We used to ship the `netcat` tool (a normal utility that some scanners were
 allergic to) to submit registration data with the `PsychtoolboxRegistration`
 function. This feature that helps us in finding funding is now implemented
-using pnet.mex.
+using `pnet.mex`.
 
 
 ---
