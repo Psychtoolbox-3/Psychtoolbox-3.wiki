@@ -9,3 +9,8 @@ Feel free to edit these pages and add helpful content.
 :----------------------------:|:------------------------------:|:--------------------------:|----------
   Frequently asked questions  |  Solutions, Know-how, Scripts  |  What works, what doesn’t  |          
 
+<style>
+a.internal.present {
+  font-size: 200%;
+}
+</style>
