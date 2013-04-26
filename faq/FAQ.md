@@ -4,13 +4,14 @@ FAQ be here
 
 <small>the fecking toc doesn’t work because Github borkage</small>
 
--   [How do I get PTB-3?](#downloading-psychtoolbox)
--   [[How do I get PTB-3?|#downloading-psychtoolbox]]
--   [Is PTB-3 backwards compatible with PTB-2?](#backwards-compatibility)
--   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](#psychtoolbox-64-bit-support)
--   [Windows: Why does my virus checker complain about the PTB-3 distribution?](#virus)
--   [What's the difference between a texture, a window, and a screen?](FaqTextureWindow)
--   [What do the timestamps returned by Screen('Flip') mean?](FaqFlipTimestamps)
+-   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
+
+-   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
+-   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
+-   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
+
+-   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
+-   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of--Screen--Flip----timestamps)
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
 -   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
 -   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
@@ -23,6 +24,7 @@ FAQ be here
 -   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
 -   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
+
 -   [How can I try to improve timing and performance of PTB-3 code?](FaqPerformanceTuning1)
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](Faq10BitDACs)
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
@@ -40,6 +42,7 @@ FAQ be here
 **Q:** How do I get Psychtoolbox?
 
 **A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
+
 
 ---
 
@@ -89,6 +92,7 @@ Some of the comments and help text in PTB-3 explain differences between it and
 older versions, but at this point we are trying to streamline these in the
 interests of clarity.
 
+
 ---
 ##### Psychtoolbox 64-Bit support
 
@@ -96,6 +100,7 @@ interests of clarity.
 
 **A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
 with 64-Bit Octave on Linux and OS X, as of September 2012.
+
 
 ---
 
@@ -105,11 +110,11 @@ with 64-Bit Octave on Linux and OS X, as of September 2012.
 
 I'm getting complaints about
 
-	Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base\nc.exe
-	Psychtoolbox\PsychContributed\.svn\text-base\nc.exe.svn-base
-	Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base
-	Psychtoolbox\PsychContributed\nc111nt.zip\nc.exe
-	Psychtoolbox\PsychContributed\nc111nt.zip
+    Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base\nc.exe
+    Psychtoolbox\PsychContributed\.svn\text-base\nc.exe.svn-base
+    Psychtoolbox\PsychContributed\.svn\text-base\nc111nt.zip.svn-base
+    Psychtoolbox\PsychContributed\nc111nt.zip\nc.exe
+    Psychtoolbox\PsychContributed\nc111nt.zip
 
 **A:** If you see this then you use an outdated version of Psychtoolbox and
 should upgrade to the latest beta release.
@@ -119,13 +124,23 @@ allergic to) to submit registration data with the `PsychtoolboxRegistration`
 function. This feature that helps us in finding funding is now implemented
 using pnet.mex.
 
+
 ---
 
 ##### Textures, Windows, Screens
 
-**A:** What's the difference between a texture, a window, and a screen?
+**Q:** What's the difference between a texture, a window, and a screen?
 
 See the article [[FAQ: Textures, Windows, Screens]]
+
+
+---
+
+##### Explanation of `Screen('Flip')` timestamps
+
+**Q:** What timing information does Screen('Flip') return?
+
+See the article [[FAQ: Explanation of Flip Timestamps]]
 
 ---
 
@@ -156,16 +171,6 @@ end
 RT = secs - targetStimOnset;
 ```
 
----
-
-##### Blue Screen
-
-**Q:** When I call `Screen('OpenWindow')` my screen turns blue
-or white and nothing happens anymore. What's wrong?
-
-**A:** A blue screen used to be the normal behaviour, nowadays it means you use
-an outdated copy of PTB. Nowadays you should get a graphical splash screen, or
-a black screen if visual debugging was disabled.
 
 ---
 
@@ -184,6 +189,7 @@ duplicateWin = Screen('OpenOffscreenWindow', origWin);
 Screen('CopyWindow', origWin, duplicateWin);
 # duplicateWin is a copy of origWin.
 ```
+
 
 ---
 
@@ -210,6 +216,7 @@ backgrounds. It requires your image to have an alpha channel.
     Screen('BlendFunction', win, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
     ```
 
+
 ---
 
 ##### How do I make the initial PTB window black instead of white?
@@ -227,6 +234,7 @@ beginning of your main experiment code:
 Screen('Preference', 'VisualDebugLevel', 1);
 ```
 
+
 ---
 
 ##### How can I during the experiment update Matlab figures
@@ -238,6 +246,7 @@ it’s figure windows. This forces Matlab to redraw the handle graphics.
 
 It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
 stimulus presentation is performed).
+
 
 ---
 
