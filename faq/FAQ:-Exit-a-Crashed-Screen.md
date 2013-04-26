@@ -1,4 +1,4 @@
-## How to close on-screen windows on error?
+##### How to close on-screen windows on error?
 
 **Q:** If my script aborts with an error, I'm left with a dead Psychtoolbox
 window that prevents me from accessing the Matlab command window. How can I
@@ -27,12 +27,12 @@ a sequence of Ctrl+C, Alt+Tab, and `sca` might work.
 
 Other options of error handling or debugging:
 
--   Use `try ... catch` blocks in your scripts, as demonstrated in
-    many of our demos, but especially in `ErrorCatchDemo`. After an
-    error handling has happened, you can use the `ple` command to get
-    a nice backtrace of the error, useful for debugging.
--   During development and debugging of your code, don't use full-screen
-    onscreen windows, but provide the optional `rect` parameter to
+-   Use `try ... catch` blocks in your scripts, as demonstrated in many of our
+    demos, but especially in `ErrorCatchDemo`. After an error handling has
+    happened, you can use the `ple` command to get a nice backtrace of the
+    error, useful for debugging.
+-   PROTIP: During development and debugging of your code, don't use a
+    full-screen window, but provide the optional `rect` parameter to
     `Screen`.
 
     ```matlab
@@ -61,4 +61,5 @@ Other options of error handling or debugging:
     your script.
 
 Good luck in debugging!
+
 

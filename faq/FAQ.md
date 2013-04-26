@@ -9,27 +9,27 @@ FAQ be here
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
--   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of--Screen--Flip----timestamps)
+-   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
 -   [[How do I close a screen window and return to the command line?|FAQ: Exit a Crashed Screen]]
--   [How can I skip the checks that Screen performs when it starts up?](FaqWarningPrefs)
+-   [How can I skip the verbose checks that Screen performs when it starts up?](FAQ#verbosity-and-debug-level)
 -   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FaqBlueScreen)
 -   [How do I make the initial screen black instead of white?](FaqInitialScreen)
--   [How can I take a screenshot of my stimuli?](FaqScreenShots)
+-   [How can I take a screenshot of or record my stimuli?](FaqScreenShots)
 -   [How to display images with transparent backgrounds?](FaqImageTransparency)
--   [How to perform keyboard check for multiple keyboards (Mac OS/X Only)?](MultipleKbcheck)
 -   [How can I update Matlab figures during the experiment?](FaqMatlabFigureUpdate)
 -   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FaqAnimationAndResponse)
 -   [How do I duplicate an offscreen window?](FaqDuplicateOffscreen)
 -   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FaqOffscreenMultipleBuffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FaqTextSize)
-
 -   [How can I try to improve timing and performance of PTB-3 code?](FaqPerformanceTuning1)
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](Faq10BitDACs)
+-   [What is the status of 10-bit framebuffers?](Faq10BitDACs)
 -   [How can I play back high-resolution high-speed video?](FaqHDvideoPlayback)
+-   [When trying to play movies with Quicktime, Matlab crashes! What can I do?](FaqQuickTimeTrouble)
 -   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FaqTTLTrigger)
+-   [How to send TTL triggers via parallel port in Linux or OS X?](FaqTTLTrigger)
 -   [Are there known issues with Windows Vista and how to resolve them?](FaqVista)
 -   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FaqGetSecsTestFails)
--   [When trying to play movies with Quicktime, Matlab crashes! What can i do?](FaqQuickTimeTrouble)
 -   [Why does DownloadPsychtoolbox persistently fail with svn CHECKOUT and PROPFIND errors?](FaqDownloadFails)
 -   [How do I add a FAQ & answer to this list?](FaqAddFaq)
 
@@ -140,6 +140,121 @@ See the article [[FAQ: Textures, Windows, Screens]]
 
 See the article [[FAQ: Explanation of Flip Timestamps]]
 
+
+---
+
+##### Close stalled full-screen windows
+
+**Q:** If my script aborts with an error, I'm left with a dead Psychtoolbox
+window that prevents me from accessing the Matlab command window. How can I
+close the window in case of an error?
+
+See the article [[FAQ: Exit a Crashed Screen]]
+
+
+---
+
+##### Verbosity and Debug Level
+
+**Q:** How do I control the debugging checks when Screen starts up?
+
+See the article [[FAQ: Control Verbosity and Debugging]]
+
+
+---
+
+##### Blue or blank screen
+
+**Q:** When I call `Screen('OpenWindow')` my screen turns blue or white and
+nothing happens anymore. What's wrong?
+
+**A:** A blue screen used to be the normal behaviour, nowadays it means you use
+an outdated copy of PTB. Nowadays you should get a graphical splash screen, or
+a black screen if visual debugging was disabled.
+
+After the splash, the screen switches to your selected background color (as
+specified in the `Screen('OpenWindow')` call) immediately, and your script
+takes control. 
+
+Until your first call to `Screen('Flip', ...)` command to change it the screen
+stays blank. If it stays blank, your program may be stuck, waiting for
+something, or it might have terminated normally or abnormally (error). 
+
+See [[FAQ: Exit a Crashed Screen]] for how to get out of a stalled Screen.
+
+You can disable the startup screen, i.e., replace it by a black display until
+calibration is finished, by issuing the command `Screen('Preference',
+'VisualDebuglevel', 3);` at the beginning of your script.
+
+See also the previous FAQ on verbosity and debugging.
+
+
+---
+
+##### How do I make the initial PTB window black instead of white?
+
+**Q:** How do I make the initial screen black instead of white?
+
+**A:** When PTB is first loading (running it's various checks, etc.) it fills
+the screen with a welcome screen. This can be a problem for experiments that
+involve dark adaptation, or eye tracking.
+
+To make this initial screen black instead of white, add this call at the
+beginning of your main experiment code:
+
+```matlab
+Screen('Preference', 'VisualDebugLevel', 1);
+```
+
+
+---
+
+##### Screen captures of stimuli
+
+**Q:** How do I take a screen shot of my stimuli?
+
+See the article [[FAQ: Screenshots or Recordings]]
+
+
+---
+
+##### Image Transparency
+
+**Q:** How to display images with transparent backgrounds?
+
+**A:** It is possible in PTB to display PNG images with transparent
+backgrounds. It requires your image to have an alpha channel.
+
+-   Save your image with a transparent background in PNG format and load it in Matlab.
+
+    ```matlab
+    [image map alpha] = imread('filename.png');
+    ```
+
+-   `image` is the usual `[m x n x 3]` RGB image matrix
+-   `alpha` is an `[m x n x 1]` matrix with the transparency (alpha) channel
+-   Stack the alpha layer on top of `image` as a 4th layer `imagename(:,:,4) = alpha;`
+-   You need to enable alpha blending, so the tranparency layer gets used, 
+
+    ```matlab
+    Screen('OpenWindow');
+    Screen('BlendFunction', win, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
+    ```
+
+
+---
+
+##### How can I during the experiment update Matlab figures
+
+**Q:** How can I update Matlab figures during the experiment?
+
+**A:** Use the `drawnow` Matlab command whenever you want Matlab to update
+it’s figure windows. This forces Matlab to redraw the handle graphics.
+
+It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
+stimulus presentation is performed).
+
+
 ---
 
 ##### How to collect responses during rapid drawing
@@ -191,63 +306,6 @@ Screen('CopyWindow', origWin, duplicateWin);
 
 ---
 
-##### Image Transparency
-
-**Q:** How to display images with transparent backgrounds?
-
-**A:** It is possible in PTB to display PNG images with transparent
-backgrounds. It requires your image to have an alpha channel.
-
--   Save your image with a transparent background in PNG format and load it in Matlab.
-
-    ```matlab
-    [image map alpha] = imread('filename.png');
-    ```
-
--   `image` is the usual `[m x n x 3]` RGB image matrix
--   `alpha` is an `[m x n x 1]` matrix with the transparency (alpha) channel
--   Stack the alpha layer on top of `image` as a 4th layer `imagename(:,:,4) = alpha;`
--   You need to enable alpha blending, so the tranparency layer gets used, 
-
-    ```matlab
-    Screen('OpenWindow');
-    Screen('BlendFunction', win, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
-    ```
-
-
----
-
-##### How do I make the initial PTB window black instead of white?
-
-**Q:** How do I make the initial screen black instead of white?
-
-**A:** When PTB is first loading (running it's various checks, etc.) it fills
-the screen with a welcome screen. This can be a problem for experiments that
-involve dark adaptation, or eye tracking.
-
-To make this initial screen black instead of white, add this call at the
-beginning of your main experiment code:
-
-```matlab
-Screen('Preference', 'VisualDebugLevel', 1);
-```
-
-
----
-
-##### How can I during the experiment update Matlab figures
-
-**Q:** How can I update Matlab figures during the experiment?
-
-**A:** Use the `drawnow` Matlab command whenever you want Matlab to update
-it’s figure windows. This forces Matlab to redraw the handle graphics.
-
-It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
-stimulus presentation is performed).
-
-
----
-
 ##### Multiple Offscreen Buffers
 
 **Q:** Can offscreen windows (created with `OpenOffScreenWindow`) have
@@ -258,6 +316,55 @@ refers to what is currently being shown on the display. Offscreen windows are
 not shown on the display but rather hold data that may be moved to a buffer of
 a display window.
 
+
+---
+
+##### Global Setting of `TextSize`
+
+**Q:** Is there any simple way to set `TextSize` (or other such parameters) for
+all windows/screens?
+
+**A:** No. You have to set it for each window via the `Screen('TextSize', win,
+...)` command. But that's not much work, given that most people have at most
+two windows.
+
+
+---
+
+##### Tips for improved performance and timing
+
+**Q:** How can I improve the drawing performance and timing of my PTB-3 code?
+
+See the article [[FAQ: Performance Tuning]]
+
+
+---
+
+##### 10-bit DACs
+
+**Q:** Is it possible to get 10-bit DAC resolution with PTB-3?
+
+See the article [[FAQ: 10-bit DACs]]
+
+
+---
+
+##### 10-bit framebuffers
+
+**Q:** what is the status of 10-bit frame buffer support?
+
+See the article [[FAQ: 10-bit framebuffers]]
+
+
+---
+
+##### High Performance Video Playback
+
+**Q:** How can I play back high-resolution high-speed video?
+
+See the article [[FAQ: HD Video Playback]]
+
+
 ---
 
 ##### How to resolve `QuickTime` problems:
@@ -265,7 +372,7 @@ a display window.
 **Q:** When trying to play movies with Quicktime, Matlab crashes or gives Bus
 errors! What can I do?
 
-**A:** Some video codecs ican cause bad interactions between Matlab’s JavaVM
+**A:** Some video codecs can cause bad interactions between Matlab’s JavaVM
 and Quicktime.
 
 -   Try GStreamer instead
@@ -279,16 +386,15 @@ and Quicktime.
     video format proved pretty robust and reliable, efficient as well. MPEG-1
     (.mpg) and MPEG-2 can cause problems. Try to transcode to another codec.
 
+
 ---
 
-##### Global Setting of `TextSize`
+##### TTL triggers under Windows
 
-**Q:** Is there any simple way to set `TextSize` (or other such parameters) for
-all windows/screens?
+**Q:** How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?
 
-**A:** No. You have to set it for each window via the `Screen('TextSize', win,
-...)` command. But that's not much work, given that most people have at most
-two windows.
+See the article [[FAQ: TTL Triggers in Windows]]
+
 
 ---
 
@@ -296,15 +402,11 @@ two windows.
 
 There are several options to send TTL triggers
 
----
-
 ###### Parallel Port (Linux only)
 
 Parallel ports are cheap and fast. 
 -   [method 1](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972)
 -   [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961)
-
----
 
 ###### [[LabJack]] USB Cross-platform DAQ
 
@@ -345,6 +447,21 @@ least: <http://docs.psychtoolbox.org/Daq>
 
 ---
 
+##### Issues with Windows
+
+**Q:** Are there known issues with Windows Vista / 7 and how to resolve them?
+
+See the article [[FAQ: Vista and Windows 7]]
+
+---
+
+##### Clock and Timer problems with Windows
+
+**Q:** Psychtoolbox and `GetSecsTest` tell me my clock and timers are broken,
+What gives?
+
+See the article [[FAQ: GetSecs Test Fails]]
+
 ##### Add to the FAQ
 
 **Q:** How do I add a FAQ & answer to this list?
@@ -355,7 +472,22 @@ least: <http://docs.psychtoolbox.org/Daq>
 -   Next, go to the [[FAQ]] page (you are already here probably) and click the
     **Edit** button
 
--   You can type short entries that keep coming up directly on the FAQ page.
+-   You can type short entries that keep coming up directly here on the FAQ page.
+
+    Our format looks like this
+
+    ```markdown
+    ---
+
+    ##### Header for the FAQ Item
+
+    **Q:** The question in question
+
+    **A:** The succint answer
+
+    
+    ```
+
 -   Longer explanations and example scripts should go on a new page and get
     linked from the [[Cookbook]]
 
