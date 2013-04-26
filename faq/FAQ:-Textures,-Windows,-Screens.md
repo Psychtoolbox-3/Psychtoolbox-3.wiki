@@ -101,16 +101,17 @@ conversion step.
 
 ### Examples
 
-** `Screen('MakeTexture')`: ** PTB assumes the texture is usually only used for
-drawing it quickly, not drawing into it: The texture is created as
-either a luminance, or RGBA texture, depending if the Matlab input
-matrix is a grayscale (1 layer, 2D) matrix or something bigger (\> 1
-layers, 3D). Image data is stored in Matlab’s column major order,
-reducing the execution time of `MakeTexture` by up to a factor of 10.
-Storage is 8 bits per color or luminance component. There are optional
-flags to `MakeTexture` to create textures of different formats, e.g.,
-high dynamic range textures with 16 bit or 32bit floating point
-precision per color component.
+###### `Screen('MakeTexture')`:
+
+PTB assumes the texture is usually only used for drawing it quickly, not
+drawing into it: The texture is created as either a luminance, or RGBA texture,
+depending if the Matlab input matrix is a grayscale (1 layer, 2D) matrix or
+something bigger (\> 1 layers, 3D). Image data is stored in Matlab’s column
+major order, reducing the execution time of `MakeTexture` by up to a factor of
+10.  Storage is 8 bits per color or luminance component. There are optional
+flags to `MakeTexture` to create textures of different formats, e.g., high
+dynamic range textures with 16 bit or 32bit floating point precision per color
+component.
 
 -   Fast creation, minimal memory usage, fast drawing and copying.
 -   When you try to draw into it the first time or apply an image
@@ -131,12 +132,13 @@ component.
 -   When drawing into them, PTB applies conversion (flipping upside if
     needed, converting luminance and YUV to RGB if needed).
 
-**`Screen('OpenOffscreenWindow')`:** These "textures" are always meant for
-drawing into them, therefore they are always created in a suitable
-format with RGBA channels of either 8bpc precision or - at request - 16
-bpc or 32bpc floating point precision. They are always formatted in
-OpenGL’s image layout (row major) and filled with their background color
-by a routine that is optimized for that.
+###### `Screen('OpenOffscreenWindow')`:
+
+These "textures" are always meant for drawing into them, therefore they are
+always created in a suitable format with RGBA channels of either 8bpc precision
+or - at request - 16 bpc or 32bpc floating point precision. They are always
+formatted in OpenGL’s image layout (row major) and filled with their background
+color by a routine that is optimized for that.
 
 -   Optimized for fast filling with background color, fast drawing, fast
     copy, fast image processing, drawing into them. Never a need to
@@ -144,7 +146,8 @@ by a routine that is optimized for that.
 -   Filling them with Matlab image matrices via the slow 'PutImage'
     would be drastically slower than using 'MakeTexture'.
 
-** `Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`: **
+###### `Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`:
+
 No conversion or optimization, PTB assumes the user of these functions to be an
 expert, wrong usage will lead to error or crash.   So when only drawing into a
 texture, start off with an offscreen window, when only drawing it, start with
