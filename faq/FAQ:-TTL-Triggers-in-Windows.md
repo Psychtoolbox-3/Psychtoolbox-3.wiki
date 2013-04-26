@@ -19,8 +19,8 @@ labs
     requiring administrative privileges). As user with administrative
     privileges double-click the edited `porttalk.reg` to write the contents
     into the Windows registry and reboot your machine.
-2.  Copy the attached C-code (also available here [`lptwrite.c`][] with
-    additional documentation in [`lptwrite.m`][]), `PortTalk_IOCTL.h` and
+2.  Copy the attached C-code (also available here [lptwrite.c][] with
+    additional documentation in [lptwrite.m][]), `PortTalk_IOCTL.h` and
     `pt_ioctl.c` (in `IoExample` subdirectory) from the porttalk zip archive
     into a directory on your machine. Change your MATLAB directory into this
     directory and execute `mex -v lptwrite.c` which should result in an
