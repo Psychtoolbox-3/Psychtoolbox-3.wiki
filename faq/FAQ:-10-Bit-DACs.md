@@ -4,7 +4,7 @@ A 10 BIT DAC allows you to select from 1024 levels of gray/luminance per
 color gun, of which only 256 will be displayed at a given time (assuming
 a 8 bit frame buffer).
 
-Related FAQ: [FAQ10BitFrameBufferResolution] (i.e. 1024 simultaneous shades of
+Related: [[FAQ: 10 bit Framebuffers ]] (i.e. 1024 simultaneous shades of
 gray/luminances per color gun) .
 
 **Q:** Is it possible to get 10-bit DAC resolution with PTB-3 under Windows?
