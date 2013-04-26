@@ -101,7 +101,7 @@ conversion step.
 
 ### Examples
 
-###### `Screen('MakeTexture')`:
+##### `Screen('MakeTexture')`:
 
 PTB assumes the texture is usually only used for drawing it quickly, not
 drawing into it: The texture is created as either a luminance, or RGBA texture,
@@ -132,7 +132,7 @@ component.
 -   When drawing into them, PTB applies conversion (flipping upside if
     needed, converting luminance and YUV to RGB if needed).
 
-###### `Screen('OpenOffscreenWindow')`:
+##### `Screen('OpenOffscreenWindow')`:
 
 These "textures" are always meant for drawing into them, therefore they are
 always created in a suitable format with RGBA channels of either 8bpc precision
@@ -146,7 +146,7 @@ color by a routine that is optimized for that.
 -   Filling them with Matlab image matrices via the slow 'PutImage'
     would be drastically slower than using 'MakeTexture'.
 
-###### `Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`:
+##### `Screen('SetOpenGLTexture')`, `Screen('SetOpenGLTextureFromMempointer')`:
 
 No conversion or optimization, PTB assumes the user of these functions to be an
 expert, wrong usage will lead to error or crash.   So when only drawing into a
