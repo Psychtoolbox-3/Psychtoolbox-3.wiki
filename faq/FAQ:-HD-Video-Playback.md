@@ -9,7 +9,7 @@ your video frames into VRAM, and then play them back. The
 terms of load times, and playback rates, when called in benchmark mode:
 
 ```matlab
-LoadMovieIntoTexturesDemoOSX(), <video file name> ,[], [], [], 1)
+LoadMovieIntoTexturesDemoOSX(<video file name> ,[], [], [], 1)
 ```
 
 Note that it works cross-platform, not just under OS X. Usually the limiting
