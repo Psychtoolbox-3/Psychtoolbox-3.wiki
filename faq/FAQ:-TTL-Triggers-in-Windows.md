@@ -1,4 +1,4 @@
-### [FAQ](http://psychtoolbox.org/wikka.php?wakka=PsychtoolboxFaq) - TTL triggers via parallel port (Win 2k/XP/Vista/7)
+##### TTL triggers via parallel port (Win 2k/XP/Vista/7)
 
 **Q:** How to send TTL triggers via parallel port (Win 2k/XP/Vista/7)?
 
