@@ -6,15 +6,15 @@
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
 -   [How do I close a screen window and return to the command line?](FAQ#close-stalled-full-screen-windows)
--   [How can I skip the verbose checks that Screen performs when it starts up?](FAQ#verbosity-and-debug-level)
--   [When opening an on-screen window, Psychtoolbox shows a blank screen and then nothing happens?!?](FAQ#blue-or-blank-screen)
+-   [How can I skip the verbose checks that Screen performs](FAQ#verbosity-and-debug-level)
+-   [Psychtoolbox shows a blank screen and then nothing happens?!?](FAQ#blue-or-blank-screen)
 -   [How do I make the initial screen black instead of white?](FAQ#black-ptb-window)
 -   [How can I take a screenshot of or record my stimuli?](FAQ#screen-captures-of-stimuli)
 -   [How to display images with transparent backgrounds?](FAQ#image-transparency)
 -   [How can I update Matlab figures during the experiment?](FAQ#frozen-matlab-figure-windows)
--   [How can I collect responses while repeatedly presenting/updating visual stimuli?](FAQ#collect-responses-while-animating)
+-   [How can I collect responses while repeatedly presenting stimuli?](FAQ#collect-responses-while-animating)
 -   [How do I duplicate an offscreen window?](FAQ#duplicate-offscreen-window)
--   [Can offscreen windows (created with 'OpenOffScreenWindow') have multiple buffers?](FAQ#multiple-offscreen-buffers)
+-   [Can offscreen windows have multiple buffers?](FAQ#multiple-offscreen-buffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FAQ#global-setting-of-textsize)
 -   [How can I try to improve timing and performance of PTB-3 code?](FAQ#performance-and-timing-tips)
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](FAQ#10-bit-dacs)
@@ -24,7 +24,7 @@
 -   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FAQ#ttl-triggers-on-windows-machines)
 -   [How to send TTL triggers via parallel port in Linux or OS X?](FAQ#ttl-triggers-for-os-x-or-linux-machines)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
--   [Psychtoolbox or the GetSecsTest script tell me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
+-   [Psychtoolbox tells me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
 -   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
 
@@ -299,7 +299,7 @@ Let `origWin` be the offscreen window you want to duplicate, then
 ```matlab
 duplicateWin = Screen('OpenOffscreenWindow', origWin);
 Screen('CopyWindow', origWin, duplicateWin);
-# duplicateWin is a copy of origWin.
+% duplicateWin is a copy of origWin.
 ```
 
 
@@ -350,7 +350,7 @@ See the article [[FAQ: 10-bit DACs]]
 
 ##### 10-bit framebuffers
 
-**Q:** what is the status of 10-bit frame buffer support?
+**Q:** What is the status of 10-bit frame buffer support?
 
 See the article [[FAQ: 10-bit framebuffers]]
 
