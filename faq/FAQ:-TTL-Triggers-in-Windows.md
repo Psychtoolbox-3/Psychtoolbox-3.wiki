@@ -77,7 +77,7 @@ the mex approach described here)
     ([ref](http://www.lvr.com/jansfaq.htm)):
 
     ```matlab
-    [<code>HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Parport\Parameters</code>]
+    [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Parport\Parameters]
     "DisableWarmPoll"=dword:00000001
     ```
 
