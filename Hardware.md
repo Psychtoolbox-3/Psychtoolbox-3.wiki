@@ -6,6 +6,7 @@
 
 ### Specific Hardware
 
-- [[LabJack]]
+- [[LabJack]] - digital, analog I/O box
+- [[ColorCalII]] - Colorimeter
 - [[BitsPlusPlus]] - some 32 pages to migrate
 - [[Eyelink]] - some 20 pages
