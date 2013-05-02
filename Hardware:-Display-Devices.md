@@ -88,9 +88,50 @@ gamma curve for the brightest (\~10%) of reds and blues. Even worse, it
 appears that color brightness is not independent (IE the spectral sum of
 each color measured in isolation is not equal to the spectral energy of
 white), by a very significant margin. Can be driven in 10 bit mode via
-regular analog VGA input. (Reported by AlanRobinson and DonMacLeod, of
-UCSD).
+regular analog VGA input. 
 
+Reported by AlanRobinson and DonMacLeod, of UCSD.
+
+
+Core Video Timestamping
+-----------------------
+
+Since OS X 10.7, Apple are using Core video for timestamping buffer
+swaps, previous methods were deprecated:
+
+<https://developer.apple.com/library/mac/#documentation/QuartzCore/Reference/CVDisplayLinkRef/Reference/reference.html#//apple_ref/doc/uid/TP40010025_Developer_Docs>
+
+These are Mario's concerns:
+
+> My main concern is that with the CoreVideo fallback method,
+> timestamping of
+>
+> vblank is done in a separate high priority thread, owned by the operating
+> system, and this timestamping thread will compete with the psychtoolbox
+> thread(s) for cpu time in the critical period immediately after the bufferswap -
+> in the vblank interval. If the system is under high (enough) load and not
+> equipped with enough processor cores, it could happen that the thread that is
+> supposed to use the timestamps preempts or delays the thread that is used to
+> create the timestamps. This wouldn't go unnoticed and would trigger ptb's
+> consistency checks, warning you about broken timestamping, so there is no danger
+> of recording silently wrong timestamps. But it sort of defeats the purpose of
+> robust timestamping if it is only robust/functioning when there isn't much of a
+> challenge in the first place. But then that is/was a problem with the older
+> vbl-irq method as well, just to a lesser degree.
+>
+> The only really robust method on os/x under high load is the beamposition
+> timestamping.
+>
+> ... You could cross-check with beamposition timestamping if possible
+> for a little period of
+>
+> trust building on your machine.
+>
+> Screen('Preference','VBLTimestampingmode', 2);
+>
+> This would cry out loud if the timestamps differ by more than 1 msec.
+
+<http://tech.groups.yahoo.com/group/psychtoolbox/message/13375>
 
 
 Windows 7 85Hz limit
