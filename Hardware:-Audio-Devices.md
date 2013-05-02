@@ -92,4 +92,3 @@ mode is straightforward and demonstrated for sound output in the
 |OS/X 10.4.9      |Intel MacBookPro 2.33Ghz, Intel HDA onboard sound          |Not needed |-             |Pa('Open', [], [], 2, 96000, 2 [, 64]) |5.49 ms            |0.022 ms                                |Just works :-)                     |Massimilliano di Luca and Mario Kleiner |
 |WinXP-SP2        |Dell computer with M-Audio Delta 1010-LT multichannel card |native     |-             |('Open', [], [], 2, 96000, 2 [, 64])   |5.87 ms            |0.018 ms                                |Just works :-)                     |Massimilliano di Luca and Mario Kleiner |
 |WinXP-SP2        |Computer with Creative Labs Audigy 4 card                  |native     |-             |('Open', [], [], 2, 96000, 2 [, 64])   |4 ms               |better than 0.1 ms                      |1 ms bias without latency bias set |Ken Roberts - Duke univ.                |
-towolf
