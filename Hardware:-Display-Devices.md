@@ -1,7 +1,3 @@
- -  HP DreamColor 10-bit wide-gamut LCD
- -  Samsung3D Samsung 2233RZ 120Hz Monitor
- -  LCD Projectors
-
 If a display is to be used just for putting some information on a
 screen (e.g. for the presentation of slides), in general most devices
 can be handled interchangeably, as long as the interface is supported by
@@ -18,8 +14,8 @@ working or at least suggested solutions.
 
 
 
-HP DreamColor
--------------
+HP DreamColor 10-bit wide-gamut LCD
+-----------------------------------
 
 We have tested this device using a PR650 and a UTD photometer. We found
 that the color channels are independent, with little to no additivity
@@ -59,8 +55,8 @@ Reported by AlanRobinson.
 
 
 
-Samsung 3D 120Hz monitor
-------------------------
+Samsung 3D  2233RZ 120Hz Monitor
+--------------------------------
 
 There is a draft report looking at the temporal and luminance
 characteristics of the Samsung 2233Rz 120Hz 3D gaming monitor:
