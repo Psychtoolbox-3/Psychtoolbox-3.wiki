@@ -5,7 +5,8 @@ Example experiments
 -------------------
 
 - [[Experiment 1|Cookbook: Experiment 1]]
-- [Experiment 2](Cookbook: Experiment 2)
+- [[Experiment 2|Cookbook: Experiment 2]]
+- [...]
 
 
 Diagnostic Scripts
