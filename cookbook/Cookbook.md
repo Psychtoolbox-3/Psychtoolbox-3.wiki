@@ -4,7 +4,7 @@ Solutions, Know-how, Scripts
 Example experiments
 -------------------
 
-- [Experiment 1](Cookbook: Experiment 1)
+- [Experiment 1|Cookbook: Experiment 1]
 - [Experiment 2](Cookbook: Experiment 2)
 
 
