@@ -1,3 +1,5 @@
+```matlab
+
 %% Example 4 - shows key-response times from auditory-visual joint onset
 % % % written for Psychtoolbox 3  by AS 1/2012
 [window, rect]=Screen('OpenWindow',0);  % open screen
@@ -29,3 +31,6 @@ end
 ListenChar(0); %makes it so characters typed do show up in the command window
 ShowCursor(); %shows the cursor
 Screen('CloseAll'); %Closes Screen
+
+
+```
