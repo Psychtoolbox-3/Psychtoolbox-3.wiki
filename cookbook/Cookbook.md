@@ -32,6 +32,9 @@ OK, lets move on to some simple examples utilizing sound. Of note for these you 
 - [[Sound Example 4|Cookbook: Sound Example 4]]  shows key-response times from auditory-visual joint onset
 - [[Sound Example 5|Cookbook: Sound Example 5]]  shows voice-response times
 
+OK, now that we can present stimuli and collect responses, we need to build these into experiments. The next set of demos show simple examples of getting subject information, making designs and saving data:
+
+
 Diagnostic Scripts
 ------------------
 
