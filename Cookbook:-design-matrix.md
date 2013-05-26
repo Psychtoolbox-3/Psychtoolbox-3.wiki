@@ -1,3 +1,5 @@
+```matlab
+
 %% Example 3 - Make Design Matrix
 % % written for Psychtoolbox 3  by Aaron Seitz 1/2012
 %These lines create and randomize the design matrix
@@ -17,3 +19,6 @@ trmat=[repmat(1:dl,1,sl*dirs*congr*trpercond)'...
     round(rand(dl*sl*dirs*congr*trpercond,1))];
 mixtr = trmat(randperm(length(trmat)),:); %randomizes trial matrix
 response=zeros(length(mixtr),2)-1; %intialize response matrix -1
+
+
+```
