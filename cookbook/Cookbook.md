@@ -48,6 +48,12 @@ And now, how about some simple data analysis. Here are a couple data files that 
 
 - [[Simple Analysis|Cookbook: Simple Analysis]]  Analysis for Simple Experiment
 
+OK, now that we can write an experiment and analyze the data, lets see what else Psychtoolbox can offer.
+
+- [[Simple Experiment 2|Cookbook: Simple Experiment 2]]  runs experiment in transparent mode
+- [[Simple Experiment 3|Cookbook: Simple Experiment 3]]  runs experiment in windowed mode
+- [[Simple Experiment 4|Cookbook: Simple Experiment 4]]  adds a staircase 
+
 Diagnostic Scripts
 ------------------
 
