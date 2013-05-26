@@ -1,7 +1,8 @@
 ```matlab
 
 % %% Example 5 - shows voice-response times
-% % % written for Psychtoolbox 3  by AS 1/2012
+% written for Psychtoolbox 3  by Aaron Seitz 1/2012
+
 voicetrigger=.1; %threshold for sound level
 [window, rect]=Screen('OpenWindow',0);  % open screen
 HideCursor(); %hides the cursor
