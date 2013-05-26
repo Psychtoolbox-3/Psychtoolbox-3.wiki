@@ -34,8 +34,7 @@ OK, lets move on to some simple examples utilizing sound. Of note for these you 
 
 OK, now that we can present stimuli and collect responses, we need to build these into experiments. The next set of demos show simple examples of getting subject information, making designs and saving data:
 
-- [[Subject Info 1|Cookbook: Subject Info 1]]  Gets some basic subject info
-- [[Subject Info 2|Cookbook: Subject Info 2]]  Makes file name based upon subject info
+- [[Subject Info 1|Cookbook: Subject Info 1]]  Gets some basic subject info and makes a filename
 - [[Design Matrix |Cookbook: Design Matrix]]  Makes a design matrix
 - [[Design Matrix 2|Cookbook: Design Matrix 2]]  Another example of a design matrix
 - [[Saving Data |Cookbook: Saving Data ]]  saves data
