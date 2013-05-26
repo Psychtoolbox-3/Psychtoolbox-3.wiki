@@ -8,8 +8,7 @@
 % example of a command that works but will still have to go through a
 % process of discovery to master them.
 %
-% written for Psychtoolbox 3  by AS 1/2012  
-
+% written for Psychtoolbox 3  by Aaron Seitz 1/2012
 
 
 [window, rect]=Screen('OpenWindow',0);
