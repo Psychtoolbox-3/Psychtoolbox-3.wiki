@@ -1,3 +1,5 @@
+```matlab
+
 %% Make Design Matrix 2
 % Simple full factorial matrix, randomized within block
 % written for Psychtoolbox 3  by Aaron Seitz 1/2012
@@ -16,3 +18,7 @@ for i=1:trpercond %this makes sure that randomization is within block
 end
 mixtr=trmat(foo,:); %randomize order
 response=zeros(length(mixtr),2)-1;%initialize response matrix with -1
+
+
+
+```
