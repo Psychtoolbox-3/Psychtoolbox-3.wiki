@@ -40,6 +40,13 @@ OK, now that we can present stimuli and collect responses, we need to build thes
 - [[Saving Data |Cookbook: Saving Data ]]  saves data
 - [[Save and Load Data |Cookbook: Save and Load Data ]]  saves and loads data
 
+Lets put it all together into an experiment.
+
+- [[Simple Experiment|Cookbook: Simple Experiment]]  Sample auditory-visual RT experiment 
+
+And now, how about some simple data analysis. Here are a couple data files that can be used (or you can make your own by running the experiment):  [Data1](http://www.faculty.ucr.edu/~aseitz/1_DemoExp_2_13_13_23.mat), [Data2](http://www.faculty.ucr.edu/~aseitz/2_DemoExp_2_13_13_25.mat)
+
+- [[Simple Analysis|Cookbook: Simple Analysis]]  Analysis for Simple Experiment
 
 Diagnostic Scripts
 ------------------
