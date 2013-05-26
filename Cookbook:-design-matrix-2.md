@@ -1,5 +1,5 @@
 %% Make Design Matrix 2
-% Simple full factorial matrix, randomized within blox
+% Simple full factorial matrix, randomized within block
 % written for Psychtoolbox 3  by Aaron Seitz 1/2012
 
 %create design matrix, cont number, old/new, quadrant
