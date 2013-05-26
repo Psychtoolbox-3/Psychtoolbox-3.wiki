@@ -1,5 +1,5 @@
-Seitz Tutorial Experiments
---------------------------
+Contents
+--------
 
 First off, start with a basic wrapper. Open and close
 - [[Wrapper|Cookbook: Wrapper]] 
