@@ -1,7 +1,8 @@
 ```matlab
 
 %% % Example 3 - display typed text on screen
-% written for Psychtoolbox 3  by AS 1/2012
+% written for Psychtoolbox 3  by Aaron Seitz 1/2012
+
 [window, rect]=Screen('OpenWindow',0);  % open screen
 ListenChar(2); %makes it so characters typed don?t show up in the command window
 HideCursor(); %hides the cursor
