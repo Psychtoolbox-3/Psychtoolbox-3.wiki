@@ -1,7 +1,8 @@
 ```matlab
 
 %% Example 2 loads sound file and plays it 5 times  at a different frequency
-% written for Psychtoolbox 3  by AS 1/2012
+% written for Psychtoolbox 3  by Aaron Seitz 1/2012
+
 [wavedata freq  ] = wavread('./cow.wav'); % load sound file (make sure that it is in the same folder as this script
 InitializePsychSound(1); %inidializes sound driver...the 1 pushes for low latency
 pahandle = PsychPortAudio('Open', [], [], 2, freq/2, 1, 0); % opens sound buffer at a different frequency
