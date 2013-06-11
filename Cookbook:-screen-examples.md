@@ -66,10 +66,10 @@ WaitSecs(dur)
 %Note with Textures you need to first make them and then draw them.
 IM1=rand(100,100,3)*255;
 IM2= imread('T.png', 'png');
-    tex(1) = Screen('MakeTexture', w, IM1);
-    tex(2) = Screen('MakeTexture', w, IM2);
-        Screen('DrawTextures', w, tex([1 2 1 2]), [], [100 100 400 400; 400 350 550 500; 600 600 800 800; 100 500 200 550]', rand(4,1)*360);
-                Screen('DrawTexture', w, tex(2), []);
+    tex(1) = Screen('MakeTexture', window, IM1);
+    tex(2) = Screen('MakeTexture', window, IM2);
+        Screen('DrawTextures', window, tex([1 2 1 2]), [], [100 100 400 400; 400 350 550 500; 600 600 800 800; 100 500 200 550]', rand(4,1)*360);
+                Screen('DrawTexture', window, tex(2), []);
 Screen('Flip',window)
 WaitSecs(dur)
 
