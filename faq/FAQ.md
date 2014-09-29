@@ -34,7 +34,7 @@
 
 **Q:** How do I get Psychtoolbox?
 
-**A:** Follow the [instructions provided on the website](http://psychtoolbox-3.github.io/download).
+**A:** Follow the [instructions provided on the website](http://psychtoolbox.org/download).
 
 
 ---
