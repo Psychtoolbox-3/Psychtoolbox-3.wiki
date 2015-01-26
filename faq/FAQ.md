@@ -25,7 +25,7 @@
 -   [How to send TTL triggers via parallel port in Linux or OS X?](FAQ#ttl-triggers-for-os-x-or-linux-machines)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
 -   [Psychtoolbox tells me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
--   [Mac 10.10 VBL Sync Issues?](FAQ#Mac 10.10 VBL Sync Issues)
+-   [Mac 10.10 VBL Sync Issues?](FAQ#Mac-10.10-VBL-Sync-Issues)
 -   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
 
