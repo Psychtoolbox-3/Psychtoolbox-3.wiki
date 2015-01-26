@@ -25,6 +25,7 @@
 -   [How to send TTL triggers via parallel port in Linux or OS X?](FAQ#ttl-triggers-for-os-x-or-linux-machines)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
 -   [Psychtoolbox tells me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
+-   [Mac 10.10 VBL Sync Issues?](FAQ#Mac 10.10 VBL Sync Issues)
 -   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
 
@@ -461,6 +462,20 @@ What gives?
 
 See the article [[FAQ: GetSecs Test Fails]]
 
+---
+
+##### Mac 10.10 VBL Sync Issues?
+
+Problem:
+
+WARNING: Couldn't compute a reliable estimate of monitor refresh interval! Trouble with VBL syncing?!?
+! PTB - ERROR: SYNCHRONIZATION FAILURE ! ----
+
+Try the following hack:
+
+Switch resolutions within System Preferences --> Display Panel (Scaled). Select a different resolution then reselect the required/native resolution. Repeat this hack with each system restart.
+
+https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518    
 
 ---
 
