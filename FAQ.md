@@ -497,7 +497,7 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
 
     ##### Header for the FAQ Item
 
-    **Q:** The question in question
+    **Q:** Problems with PTB 3 OS X Yosemite 10.10.3 HDMI connector?
 
     **A:** The succint answer
 
