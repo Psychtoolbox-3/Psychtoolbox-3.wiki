@@ -1,4 +1,3 @@
--   [I have issues when launching PTB-3 on a OS X Yosemite 10.10.3 connected to a projector through HDMI?It works fine when the connection is VGA though. And it was working before upgrading to version 10.10.3. Any help?]
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
