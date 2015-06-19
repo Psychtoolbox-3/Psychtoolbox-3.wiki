@@ -497,7 +497,7 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
 
     ##### Header for the FAQ Item
 
-    **Q:** Problems with PTB 3 OS X Yosemite 10.10.3 HDMI connector?
+    **Q:** 
 
     **A:** The succint answer
 
@@ -509,3 +509,4 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
 
 -   You can choose your preferred markup syntax, but Markdown is preferred.
 
+**Q:** Problems with PTB 3 OS X Yosemite 10.10.3 HDMI connector?
