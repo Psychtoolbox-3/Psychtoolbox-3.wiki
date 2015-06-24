@@ -485,6 +485,10 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
 **A:** It's pretty easy. Just follow the steps below.
 
 -   First you need to create a free GitHub account and log in to edit
+-   Secondly, this is a place to give answers, not to ask questions. Use the 
+    [Forum](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics)
+    for that. A FAQ is a place to list commonly requested answers, so they do not 
+    need to be repeated time and time again.
 -   Next, go to the [[FAQ]] page (you are already here probably) and click the
     **Edit** button
 
@@ -497,7 +501,7 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
 
     ##### Header for the FAQ Item
 
-    **Q:** 
+    **Q:** The question in question
 
     **A:** The succint answer
 
@@ -508,5 +512,3 @@ https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518
     linked from the [[Cookbook]]
 
 -   You can choose your preferred markup syntax, but Markdown is preferred.
-
-**Q:** Problems with PTB 3 OS X Yosemite 10.10.3 HDMI connector?
