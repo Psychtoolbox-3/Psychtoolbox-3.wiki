@@ -61,7 +61,7 @@ labs
 as fast as mex, so if performance is an issue, use the dll described there with
 the mex approach described here)
 
-  [1]: http://people.usd.edu/~schieber/psyc770/IO64.html
+  [1]: http://apps.usd.edu/coglab/psyc770/IO64.html
   [2]: http://tech.groups.yahoo.com/group/psychtoolbox/message/9328
 
 ### Additional information
