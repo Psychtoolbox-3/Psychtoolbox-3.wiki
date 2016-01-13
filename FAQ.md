@@ -1,7 +1,7 @@
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
--   [Does Psychtoolbox work with Matlab R2015b?](FAQ#psychtoolbox-R2015b-support)
+-   [Does Psychtoolbox work with Matlab R2015b?](FAQ#psychtoolbox-r2015b-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
