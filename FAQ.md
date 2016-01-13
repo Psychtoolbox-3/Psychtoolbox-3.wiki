@@ -110,7 +110,7 @@ maintenance burden.
 
 E.g. glGenBuffers will always return a 0 handle on 2015b, but 0 is not allowed as a handle when using glBufferData, hence the "invalid operation" error.
 
-In summary, if you need such advanced OpenGL functionality, it is best to use Octave or any Matlab releases < 2015b
+In summary, if you need such advanced OpenGL functionality, it is best to use Octave or any Matlab releases < 2015b. To stay informed about this, keep an eye on [this issue](https://github.com/Psychtoolbox-3/Psychtoolbox-3/issues/308).
 
 
 ---
