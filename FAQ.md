@@ -1,6 +1,7 @@
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
+-   [Does Psychtoolbox work with Matlab R2015b?](FAQ#psychtoolbox-R2015b-support)
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
@@ -97,6 +98,19 @@ with 64-Bit Octave on Linux and OS X, as of September 2012.
 
 In fact, 32-bit support is slowly and gradually being phased out to lessen the
 maintenance burden.
+
+
+---
+
+##### Psychtoolbox R2015b support
+
+**Q:** Does Psychtoolbox work with Matlab R2015b?
+
+**A:** Psychtoolbox works with Matlab R2015b almost perfectly, with one exception. If you need advanced OpenGL functionality through the mogl wrapper *so if you're calling glXxx functions directly), you may run into trouble. Code that worked on <= R2015a or Octave fails on R2015b due to incompatibilities. In general many OpenGL functions which return/query data from the system will fail/return bogus results. The OpenGL calls themselves will work, but we have a breakdown in the mex file communicating those results back to Matlab.
+
+E.g. glGenBuffers will always return a 0 handle on 2015b, but 0 is not allowed as a handle when using glBufferData, hence the "invalid operation" error.
+
+In summary, if you need such advanced OpenGL functionality, it is best to use Octave or any Matlab releases < 2015b
 
 
 ---
