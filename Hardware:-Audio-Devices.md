@@ -60,21 +60,17 @@ manually download and install the required ASIO DLL library from this
 link:
 
 [Download the special ASIO enabled windows sound
-driver](http://psychtoolbox.org/download/portAudio_x86_with_ASIO.zip)
+driver for 32-Bit Matlab/Octave](https://github.com/Psychtoolbox-3/Psychtoolbox-3/blob/beta/Psychtoolbox/PsychSound/portaudio_x86.dll?raw=true)
 
 For Psychtoolbox 3.0.8 and earlier, we can not provide this DLL as part
 of the standard PTB distribution due to incompatibilities between the
 ASIO license, and PTB's former GPL license (Disclaimer: "ASIO is a
 trademark and software of Steinberg Media Technologies GmbH.").
-Therefore, if you download the linked zip file, you'll find a License
-file inside the zip file, which grants you a non-exclusive, royalty free
-right to copy and use the included DLL file for the purpose of using it
+Therefore, [clicking this link presents you with a license file for that driver](https://raw.githubusercontent.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychSound/PortAudioLICENSE.txt), which grants you a non-exclusive, royalty free
+right to copy and use the above linked DLL file for the purpose of using it
 with our `PsychPortAudio` driver on Microsoft Windows operating systems,
-directly given to you by Mario Kleiner, the copyright holder of that zip
-file, as long as you comply to the license terms. The zip file also
-contains a Readme file with specific installation and usage
-instructions, a list of tested sound cards and other interesting bits of
-information, in other words: It's a mandatory read!
+directly given to you by Mario Kleiner, the copyright holder of that driver
+file, as long as you comply to the license terms.
 
 The following sections provide you with information about how to use
 *low-latency, high precision* mode efficiently. Use of the *normal*
