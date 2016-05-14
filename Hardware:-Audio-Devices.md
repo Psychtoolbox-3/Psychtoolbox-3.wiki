@@ -22,10 +22,10 @@ simultaneous recording and playback (full duplex mode), also from
 multiple channels on multi-channel hardware.
 
 The current driver (as shipped with PTB-3 `beta`) supports Microsoft
-Windows 2000 and XP (likely also Vista - but this is untested by the
-developers) and `MacOS/X` (tested with Tiger 10.4.9 to 10.4.11 on
+Windows 2000 to Windows 10, `MacOS/X` (tested with Tiger 10.4.9 to 10.4.11 on
 `IntelMac` and `PowerPC`), as well as `GNU/Linux` (tested with
-Ubuntu 7.1 on a MacBookPro with the ALSA sound system).
+Ubuntu 7.1 on a MacBookPro with the ALSA sound system and on Ubuntu 14.04,
+14.10,15.04,15.10,16.04 on a variety of systems).
 
 The current driver provides two different classes of sound output,
 *normal* playback mode and *low-latency, high precision* mode.
