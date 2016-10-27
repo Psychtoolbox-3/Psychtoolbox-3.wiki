@@ -408,7 +408,7 @@ and Quicktime.
 **A:** For a long time, the parallel port was used for sending triggers and it is possibly still the best option regarding timing. However, parallel port solutions are very platform-dependent and might not be available anymore anyway. So the next best is to use one of the numerous USB digital I/O interfaces (see below).<br/>
 If only one or two trigger lines are needed, one can get away with a serial port and toggling the control lines using `IOPort`. However, the electrical levels of a native serial port are not TTL-compatible, which normally is also true for USB-to-serial converters.
 - USB interface: [[FAQ: TTL Triggers via USB]].
-- Parallel port (Linux): [method 1](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972) or [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961).
+- Parallel port (Linux): [method 1a](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972) or [method 1b (incl. Octave support)](https://github.com/widmann/ppdev-mex)or [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961).
 - Parallel port (Win 2k/XP/Vista/7): [[FAQ: TTL Triggers in Windows]].
 
 ---
