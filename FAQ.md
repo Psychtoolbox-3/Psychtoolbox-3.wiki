@@ -21,8 +21,7 @@
 -   [What is the status of 10-bit framebuffers?](FAQ#10-bit-framebuffers)
 -   [How can I play back high-resolution high-speed video?](FAQ#high-performance-video-playback)
 -   [When trying to play movies with Quicktime, Matlab crashes! What can I do?](FAQ#how-to-resolve-quicktime-problems)
--   [How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?](FAQ#ttl-triggers-on-windows-machines)
--   [How to send TTL triggers via parallel port in Linux or OS X?](FAQ#ttl-triggers-for-os-x-or-linux-machines)
+-   [How to send TTL triggers?](FAQ#ttl-triggers)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
 -   [Psychtoolbox tells me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
 -   [Mac 10.10 VBL Sync Issues?](FAQ#mac-1010-vbl-sync-issues)
@@ -402,61 +401,15 @@ and Quicktime.
 
 ---
 
-##### TTL triggers on Windows Machines
+##### TTL triggers
 
-**Q:** How to send TTL triggers via parallel port (Win 2k/XP/Vista/7 only)?
+**Q:** How to send TTL triggers?
 
-See the article [[FAQ: TTL Triggers in Windows]]
-
-
----
-
-##### TTL triggers for OS X or Linux Machines
-
-There are several options to send TTL triggers
-
-###### Parallel Port (Linux only)
-
-Parallel ports are cheap and fast. 
--   [method 1](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972)
--   [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961)
-
-###### [[LabJack]] USB Cross-platform DAQ
-
-LabJack make a range of cheap and functional USB DAQ devices. The modern
-variants (U3, U6 and U9), use a cross-platform shared [exodriver](http://labjack.com/support/linux-and-mac-os-x-drivers) that works
-on both OS X and Linux, built on the current [libusb](http://www.libusb.org/). IanA has built an
-interface to link the PTB and Plexon Omniplex via a LabJack U3, using both
-single TTL triggers and 12-bit strobed words for communication. Please contact
-him if this would be of help. See the LabJack page for more details.
-
-###### USB to Serial Adapters
-
-FTDI make USB to Serial adapters with cross-platform drivers that are known to
-work well with `IOPort` in PTB. The fastest way to toggle a single line is to set
-DTR high / low, and works quickly and reliably under OS X at least.
-
-###### BitWhacker
-
-The bitwhacker is a cheap yet powerful USB device, which supports serial
-over USB control to toggle I/O lines:
-
-<http://www.schmalzhaus.com/UBW32/>
-
-<http://www.paintyourdragon.com/uc/ubw32/index.html> – details OS X / Linux
-support
-
-Though less powerful, the wonderful [Arduino](http://www.arduino.cc/)
-may also work, though timing needs to be confirmed (IanA has tried this
-briefly but didn't achieve reliable timing, but this needs retesting).
-Matlab interface to the Arduino is found here:
-
-<http://www.mathworks.com/academia/arduino-software/arduino-matlab.html>
-
-###### Measurement Devices
-
-USB-1208 and 1608 has HID support and thus is usable under OS X at
-least: <http://docs.psychtoolbox.org/Daq>
+**A:** For a long time, the parallel port was used for sending triggers and it is possibly still the best option regarding timing. However, parallel port solutions are very platform-dependent and might not be available anymore anyway. So the next best is to use one of the numerous USB digital I/O interfaces (see below).<br/>
+If only one or two trigger lines are needed, one can get away with a serial port and toggling the control lines using `IOPort`. However, the electrical levels of a native serial port are not TTL-compatible, which normally is also true for USB-to-serial converters.
+- USB interface: [[FAQ: TTL Triggers via USB]].
+- Parallel port (Linux): [method 1](http://tech.groups.yahoo.com/group/psychtoolbox/message/13972) or [method 2](http://tech.groups.yahoo.com/group/psychtoolbox/message/11961).
+- Parallel port (Win 2k/XP/Vista/7): [[FAQ: TTL Triggers in Windows]].
 
 ---
 
