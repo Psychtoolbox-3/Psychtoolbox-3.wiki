@@ -62,6 +62,6 @@ IOPort('Close', com);
 
 ---
 ##### Measurement Devices
-USB-1208 and 1608 have HID support and thus are usable under OS X at
-least: <http://docs.psychtoolbox.org/Daq>
-		
+USB-1208, 1024LS, 1408FS, and 1608 have HID support. They are reported to generally work well under Linux and Windows, whereas especially DaqAInScan() functionality for analog data acquisition is severely broken under OSX due to Apple operating system USB bugs. Basic trigger emission should work on OS X though.
+
+See: <http://docs.psychtoolbox.org/Daq>
