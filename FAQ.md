@@ -20,7 +20,7 @@
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](FAQ#10-bit-dacs)
 -   [What is the status of 10-bit framebuffers?](FAQ#10-bit-framebuffers)
 -   [How can I play back high-resolution high-speed video?](FAQ#high-performance-video-playback)
--   [When trying to play movies with Quicktime, Matlab crashes! What can I do?](FAQ#how-to-resolve-quicktime-problems)
+-   [When trying to play movies with GStreamer, Matlab crashes! What can I do?](FAQ#how-to-resolve-gstreamer-problems)
 -   [How to send TTL triggers?](FAQ#ttl-triggers)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
 -   [Psychtoolbox tells me that the clock and timers on my computer are broken! What now?!?](FAQ#clock-and-timer-problems-with-windows)
@@ -379,25 +379,21 @@ See the article [[FAQ: HD Video Playback]]
 
 ---
 
-##### How to resolve `QuickTime` problems:
+##### How to resolve `GStreamer` problems:
 
-**Q:** When trying to play movies with Quicktime, Matlab crashes or gives Bus
+**Q:** When trying to play movies with GStreamer, Matlab crashes or gives Bus
 errors! What can I do?
 
 **A:** Some video codecs can cause bad interactions between Matlab’s JavaVM
-and Quicktime.
+and GStreamer on Microsoft Windows. This is currently not a solvable problem,
+but various workarounds are possible:
 
--   Try GStreamer instead
--   Try a newer Mac OS X release
--   Use the most recent version of Quicktime.
--   Run Matlab from a terminal window in `-nojvm` mode
-
--   Some movie formats don't like seeking during playback, playing at a
-    different rate than the normal speed or playing them backwards.  Other
-    movie formats are perfectly fine with that. In our experience, the H.264
-    video format proved pretty robust and reliable, efficient as well. MPEG-1
-    (.mpg) and MPEG-2 can cause problems. Try to transcode to another codec.
-
+-   Try a different operating system. Linux is strongly recommended.
+-   Use GNU/Octave instead of Matlab on Windows.
+-   Run Matlab `-nojvm` mode, ie. with the `matlab.exe -nojvm` command line
+    switch.
+-   [For another workaround, click this link to a message on the Psychtoolbox forum.](https://groups.yahoo.com/neo/groups/PSYCHTOOLBOX/conversations/messages/21209)
+    
 
 ---
 
