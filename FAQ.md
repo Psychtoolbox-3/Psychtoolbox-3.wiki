@@ -92,12 +92,12 @@ interests of clarity.
 
 **Q:** Does Psychtoolbox work with 64-Bit versions of Matlab or Octave?
 
-**A:** Psychtoolbox works with 64-Bit versions of Matlab on all systems and
-with 64-Bit Octave on Linux and OS X, as of September 2012.
+**A:** Yes.
 
-In fact, 32-bit support is slowly and gradually being phased out to lessen the
-maintenance burden.
-
+In fact, 32-bit support is no longer available in current Psychtoolbox releases,
+except for 32-Bit Octave for Linux on Debian/Ubuntu systems, but only in the
+releases provided by the NeuroDebian project and by upstream Linux distributions.
+Also for 32-Bit Octave on the RaspberryPi microcomputer under Raspbian.
 
 ---
 
@@ -105,7 +105,9 @@ maintenance burden.
 
 **Q:** Does Psychtoolbox work with Matlab R2015b?
 
-**A:** Psychtoolbox works with Matlab R2015b almost perfectly, with one exception. If you need advanced OpenGL functionality through the mogl wrapper *so if you're calling glXxx functions directly), you may run into trouble. Code that worked on <= R2015a or Octave fails on R2015b due to incompatibilities. In general many OpenGL functions which return/query data from the system will fail/return bogus results. The OpenGL calls themselves will work, but we have a breakdown in the mex file communicating those results back to Matlab.
+**A:** Yes, for Psychtoolbox 3.0.13 and later.
+
+Older versions of Psychtoolbox work with Matlab R2015b almost perfectly, with one exception. If you need advanced OpenGL functionality through the mogl wrapper *so if you're calling glXxx functions directly), you may run into trouble. Code that worked on <= R2015a or Octave fails on R2015b due to incompatibilities. In general many OpenGL functions which return/query data from the system will fail/return bogus results. The OpenGL calls themselves will work, but we have a breakdown in the mex file communicating those results back to Matlab.
 
 E.g. glGenBuffers will always return a 0 handle on 2015b, but 0 is not allowed as a handle when using glBufferData, hence the "invalid operation" error.
 
