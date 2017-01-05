@@ -3,7 +3,7 @@
 **Q:** What timing information does Screen('Flip') return?
 
 **A:** Mario posted the following [response to a question on the
-forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331)
+forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331) (note: the first part describes the beamposition timestamping used on Windows, OSX with AMD and NVidia cards + PsychtoolboxKernelDriver, and Linux with proprietary NVidia driver; see [below](#Linux+FOSS) for a description of timestamping on Linux with FOSS drivers)
 
 > > i need some clarification on the help for flip. it says:
 > >
@@ -245,7 +245,7 @@ forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331)
 > that so we can see how well the internal software-based timing checks
 > really hold up to reality.
 
-Mario also [explained timestamping on Linux with FOSS drivers](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/21383):
+<a name="Linux+FOSS"></a>Mario also [explained timestamping on Linux with FOSS drivers](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/21383):
 
 > I guess that FAQ is simply not quite up to date. It was written sometime before 2010, before we had the improved timestamping on Linux + FOSS drivers. It describes the beamposition timestamping used on Windows, OSX with AMD and NVidia cards + PsychtoolboxKernelDriver, and Linux with proprietary NVidia driver.
 
