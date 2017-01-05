@@ -245,7 +245,7 @@ forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331)
 > that so we can see how well the internal software-based timing checks
 > really hold up to reality.
 
-Mario posted the following [additional explanation of timestamping on Linux with FOSS drivers](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/21383)
+Mario also [explained timestamping on Linux with FOSS drivers](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/21383):
 
 > I guess that FAQ is simply not quite up to date. It was written sometime before 2010, before we had the improved timestamping on Linux + FOSS drivers. It describes the beamposition timestamping used on Windows, OSX with AMD and NVidia cards + PsychtoolboxKernelDriver, and Linux with proprietary NVidia driver.
 
