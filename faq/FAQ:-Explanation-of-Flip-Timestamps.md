@@ -245,4 +245,18 @@ forum](http://tech.groups.yahoo.com/group/psychtoolbox/message/5331)
 > that so we can see how well the internal software-based timing checks
 > really hold up to reality.
 
+Mario posted the following [additional explanation of timestamping on Linux with FOSS drivers](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/21383)
 
+> I guess that FAQ is simply not quite up to date. It was written sometime before 2010, before we had the improved timestamping on Linux + FOSS drivers. It describes the beamposition timestamping used on Windows, OSX with AMD and NVidia cards + PsychtoolboxKernelDriver, and Linux with proprietary NVidia driver.
+
+> On Linux with open-source drivers we use the OS builtin timestamping, which implements the OpenML OML_sync_control extension, and is generally superior to PTB's mechanism. On Intel, AMD and NVidia graphics cards, as well as the RaspberryPi and a couple of other embedded gpu's, the current algorithm is essentially a substantially improved version of PTB's mechanism, but other implementations would be possible as long as they satisfy the OML_sync_control spec to a sufficient degree.
+
+> With OpenML timestamping, the returned timestamps are always visual stimulus onset timestamps, ie. the 2nd return argument of Flip, the time when the first new top-left stimulus pixel gets send out to the display. VBLTimestamp is set == stimulus onset timestamp, so the rule VBLTimestamp <= StimulusOnsetTimestamp holds. In theory we could calculate and return the VBLTimestamp from StimulusOnsetTimestamp, but in practice i can not think of any situation where this would provide a benefit.
+
+> FlipTimestamp, which is not much more than a GetSecs taken at end of Flip, can and often will be earlier than StimulusOnsetTimestamp, as flip processing usually already completes while the display is still in VBLANK, preparing for display of the new stimulus frame, that's why StimulusOnsetTimestamp == VBLTimestamp > FlipTimestamp.
+
+> PTB would fall back to the older beamposition timestamping if it would detect a problem with the OpenML timestamping. We have something like up to 4-fold redundancy on Linux with open-source drivers when it comes to visual timing and also extra mechanisms to detect and correct/compensate for trouble compared to other OS'es. The Screen Preference setting VBLTimestampingmode 0 (or 1?) would force you back on beamposition timestamping.
+
+> -> Wrt. PredictVisualOnsetForTime(), yes that's what you should use to predict visual onset, and feed into PsychPortAudio as target time for good audio-video sync. In fact, i changed PsychPortAudioTimingTest.m - our example of doing and testing audio-video sync - in the latest Beta update to demonstrate that approach via PredictVisualOnsetForTime().
+
+> -> One thing to keep in mind is that you should still test audio-video sync independently once for your setup before running data collection, as there is no way to detect purely in software if the audio timing works correctly. Also there can still be an unavoidable fixed offset between requested and true audio onset/offset, dependent on audio hardware. However, that offset is fixed, can be eliminated by calibration and was not ever observed by myself anywhere to be larger than ~1 msec. And Linux gets tested for proper audio-timing by myself with a Datapixx (via PsychPortAudioTimingTest and PsychPortAudioDatapixxTimingtest) for each kernel release at least on some typical onboard sound chips like in your machine and so far never failed in over 6 years of testing.
