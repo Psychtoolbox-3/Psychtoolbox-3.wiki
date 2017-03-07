@@ -57,12 +57,14 @@ labs
   [lptwrite.m]: http://www.uni-leipzig.de/~biocog/widmann/matlab/lptwrite.m
   [UAC]: http://en.wikipedia.org/wiki/User_Account_Control
 
-**For 64 bit windows**, use [1][]. An alternative is [2][] (note calllib is not
-as fast as mex, so if performance is an issue, use the dll described there with
-the mex approach described here)
+### For 64-bit Windows
+Instead of _PortTalk_ the _Inpout_ drivers can be used for making register access possible. _Inpout_ also works with 32bit Windows but is not compatible with _lptwrite_.
+-  If you want to write to the parallel port registers yourself, use [1][]. An alternative for accessing the Inpout functions is [2][] (note calllib is not as fast as mex, so if performance is an issue, use the dll described there with the mex approach described here).
 
   [1]: http://apps.usd.edu/coglab/psyc770/IO64.html
   [2]: http://tech.groups.yahoo.com/group/psychtoolbox/message/9328
+
+-  Or you leave the register programming to the _parPulse_ MEX module, see below under [Alternatives](#alternatives).
 
 ### Additional information
 
@@ -232,6 +234,7 @@ long __stdcall ReadMemShort(unsigned long addr);
 
 -   loadlibrary (not as fast as mex)
     <http://tech.groups.yahoo.com/group/psychtoolbox/message/9328>
+-   _parPulse_: The _parPulse_ MEX file uses the _Inpout_ driver functions for accessing parallel port registers and offers a few goodies besides just setting port bits (port bit masking, writing to 4 control output lines, reading from 2 control input lines, non-blocking pulse output). There are MEX files for 32bit and 64bit Windows. ([Installation hints and download](http://display-corner.epfl.ch/index.php/TachistoscopeSoftware)).
 
 ### lptwrite.c
 
