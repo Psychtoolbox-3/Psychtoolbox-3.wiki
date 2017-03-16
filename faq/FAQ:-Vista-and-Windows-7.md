@@ -73,7 +73,7 @@ cause of any of these problems is unknown so far:
 
 -   Use of special parallel port drivers may require some tricks or tweaks to
     bypass the UAC *User account control* mechanism introduced in Vista. See
-    [[FAQ: TTL Trigger in Windows]].
+    [[FAQ: TTL Triggers in Windows]].
 
 -   To provide at least somewhat reliable visual stimulus onset timing and
     timestamping it is crucial to disable the *Aero desktop compositor*, aka
