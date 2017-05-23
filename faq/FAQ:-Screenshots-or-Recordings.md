@@ -48,7 +48,8 @@ try
     a = [100 100 150 150]';
     b = [100 200 150 200]';
     ovalSpecs = [a b];
-    Screen('FillOval', wPtr, white, ovalSpecs );  Screen(wPtr, 'Flip');
+    Screen('FillOval', wPtr, white, ovalSpecs );
+    Screen(wPtr, 'Flip');
 
     % GetImage call. Alter the rect argument to change the location of the screen shot
     imageArray = Screen('GetImage', wPtr, [0 0 300 300]);
@@ -75,7 +76,8 @@ imageArray={};
 try
     [wPtr, rect] = Screen('OpenWindow', 0)
     HideCursor;
-    Screen('FillRect', wPtr, 0);  Screen(wPtr, 'Flip');
+    Screen('FillRect', wPtr, 0);
+    Screen(wPtr, 'Flip');
 
     %Animation parameters
     centre = rect(3)/2;
@@ -97,7 +99,8 @@ try
         % You can try calling GetImage at this point prior to the call to
         % 'Flip'  and specifying the backbuffer
 
-        Screen('FillOval', wPtr, white, ovalSpecs);  Screen(wPtr, 'Flip');
+        Screen('FillOval', wPtr, white, ovalSpecs);
+        Screen(wPtr, 'Flip');
 
         % Records the frame from front buffer and appends to the imageArray
         % matrix
