@@ -62,6 +62,10 @@ Matlab
 -   Use Matlab’s mlint tool (`help mlint`) and its profiler `help profile`:
     They hint you to performance bottlenecks and other problems in your code.
 
+-   Use a standalone license for Matlab. If you use the network license, then
+    Matlab will check for license roughly every two minutes - this could lead
+    to the screen freezing occasionally during stimulus presentation. 
+
 Dual display operation
 ----------------------
 
