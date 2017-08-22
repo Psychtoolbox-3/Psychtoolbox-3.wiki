@@ -2,7 +2,7 @@
 % ScreenExamples.m
 %
 % opens a window using psychtoolbox,
-% shows simple examples of usage of a number of drawing commans
+% shows simple examples of usage of a number of drawing commands
 %
 % Of note comments are intentially left out so that students can see an
 % example of a command that works but will still have to go through a
