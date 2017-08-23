@@ -10,3 +10,7 @@ Diagnostic Scripts
 ------------------
 
 - [Test Bit Depth - analyze how many levels your display setup is capable of](TestBitDepth)
+
+Tips on Setting up Ubuntu with modern AMD cards
+-----------------------------------------------
+- [[Setting up PTB, Ubuntu and Modern AMD Cards|Cookbook: Setting up Ubuntu with Modern AMD Cards]].
