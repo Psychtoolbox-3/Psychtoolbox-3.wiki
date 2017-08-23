@@ -36,3 +36,7 @@ To get the dual-head working, you need to use Mario's PTB helpers:
 * `XOrgConfSelector` will allow you to select/remove the xorg.conf settings you generated with `XOrgConfCreator`
 
 This really works better if you can use direct DisplayPort connections, but I did get this working with head0 to a DP⇨DVI LCD and head1 to a DP⇨VGA splitter, Ubuntu could correctly read the EDIDs and give me the correct resolution and refresh rate options.
+
+# Problems
+
+I have one remaining problem, which is that if I use OpenGL blending, on PTB Screen closing the MATLAB command window can exhibit visual drawing artifacts. This requires entering a few returns, and possibly undock/redock. Everything otherwise appears fully functional.
