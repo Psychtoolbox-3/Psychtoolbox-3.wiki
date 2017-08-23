@@ -1,0 +1,38 @@
+# Introduction
+
+Mario is very clear on what he considers the best platform to run PTB, Linux as the OS and AMD GPUs for hardware. This is just a collection of notes on what I needed to do to get Ubuntu (which is Linux distribution most common for PTB), and a Polaris 11 class card ([Radeon Pro WX4100](http://www.amd.com/en-us/products/graphics/workstation/firepro-3d/wx4100)) working reliably with a Dual-head set up.
+
+# Drivers
+
+There are 2 types of drivers on Ubuntu, closed source proprietary drivers directly from AMD (AMDGPU PRO), or an open-source driver stack (MESA/Gallium). Mario *strongly recommends* to use the open-source drivers unless there is a good reason otherwise. He contributes [directly to the MESA drivers](https://cgit.freedesktop.org/mesa/mesa/log/?qt=author&q=Mario+Kleiner) and he can fix PTB bugs directly, something just not possible with proprietary drivers or other operating systems.  
+
+Ubuntu comes with particular versions of the open-source drivers, and each new version of Ubuntu will come with an updated kernel and driver stack. These drivers are often one or two versions behind the latest stable release. But nevertheless, as the link to Mario's commits suggests, the default versions have no current issues with PTB. If you do want to update the driver stack to the [latest stable](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa), or latest [dev versions](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa), then there are PPA repositories you can add to your update system to update/downgrade the driver stacks as necessary. This works amazingly well, you can test out the latest stable version for example like so:
+
+```shell
+sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+sudo apt-get update
+```
+
+Then if you want to downgrade back to the Ubuntu version:
+
+```shell
+sudo apt-get install ppa-purge
+sudo ppa-purge ppa:paulo-miguel-dias/pkppa
+```
+
+In general Mario recommends you should just stick to the Ubuntu versions. Parts of the driver stack depend on support from the kernel, and it is possible to upgrade the kernel
+
+# Other packages to make sure you install and things to check
+
+I prefer to install PTB myself from the Github repository, and I use SetupPsychtoolbox.m to make sure the paths etc. are correct. There are some dependencies you must make sure you install if you use a normal Ubuntu install: `freeglut3`. Importantly, MATLAB will crash when you try to use the open-source drivers as it bundles old system libraries. you can use the following command to fix this:
+
+```shell
+sudo apt-get install matlab-support
+```
+
+To get the dual-head working, you need to use Mario's PTB helpers:
+
+* `XOrgConfCreator` will ask you a series of questions and build an xorg.conf file to configure your system. 
+* `XOrgConfSelector` will allow you to select/remove the xorg.conf settings you generated with `XOrgConfCreator`
+
+This really works better if you can use direct DisplayPort connections, but I did get this working with head0 to a DP⇨DVI LCD and head1 to a DP⇨VGA splitter, Ubuntu could correctly read the EDIDs and give me the correct resolution and refresh rate options.
