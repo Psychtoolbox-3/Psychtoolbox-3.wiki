@@ -24,7 +24,7 @@ In general Mario recommends you should just stick to the Ubuntu versions. Parts 
 
 # Other packages to make sure you install and things to check
 
-I prefer to install PTB myself from the Github repository, and I use SetupPsychtoolbox.m to make sure the paths etc. are correct. There are some dependencies you must make sure you install if you use a normal Ubuntu install: `freeglut3`. Importantly, MATLAB will crash when you try to use the open-source drivers as it bundles old system libraries. you can use the following command to fix this:
+I prefer to install PTB myself from the Github repository, and I use SetupPsychtoolbox.m to make sure the paths etc. are correct. There are some dependencies you must make sure you install if you use a normal Ubuntu install: `freeglut3`,`libusb-1.0`,`libdc1394` & `libraw1393`. You need to check all the `gstreamer` plugins are also installed, but they seem to be in modern ubuntu releases at least. Importantly, MATLAB will crash when you try to use the open-source drivers as it bundles old system libraries. you can use the following command to fix this:
 
 ```shell
 sudo apt-get install matlab-support
