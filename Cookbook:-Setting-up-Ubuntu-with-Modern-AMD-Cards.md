@@ -1,6 +1,6 @@
 # Introduction
 
-Mario is very clear on what he considers the best platform to run PTB, Linux as the OS and AMD GPUs for hardware. This is just a collection of notes on what I needed to do to get Ubuntu (which is Linux distribution most common for PTB), and a Polaris 11 class card ([Radeon Pro WX4100](http://www.amd.com/en-us/products/graphics/workstation/firepro-3d/wx4100)) working reliably with a Dual-head set up.
+Mario is very clear on what he considers the best platform to run PTB, Linux as the OS and AMD GPUs for hardware. This is just a collection of notes on what I ([iandol](https://github.com/iandol) needed to do to get Ubuntu (which is Linux distribution most common for PTB), and a Polaris 11 class card ([Radeon Pro WX4100](http://www.amd.com/en-us/products/graphics/workstation/firepro-3d/wx4100)) working reliably with a Dual-head set up.
 
 # Drivers
 
