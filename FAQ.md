@@ -440,6 +440,10 @@ Switch resolutions within System Preferences --> Display Panel (Scaled). Select 
 
 https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/18518    
 
+Similar (and worse) errors are present in Mac OS 10.11, 10.12. On 10.10/10.11 almost all NVidia cards are unfixably broken wrt. reliable visual stimulation timing. On 10.12, additionally to the broken NVidia cards, many modern AMD cards are also broken. On 10.13, many (all?) Intel chips are broken as well, so that 10.13 "High Sierra" is essentially unusable for visual stimulation with trustworthy timing.
+
+Use of Apple macOS is therefore strongly discouraged for actual research data collection if you value the quality and reproducibility of your scientific studies.
+
 ---
 
 ##### Add to the FAQ
