@@ -48,31 +48,47 @@ output.
 
 ###### General Info on 10 bit color support from the manufacturers
 
-ATI only supports it on FireGL:
+AMD/ATI on Windows only supports it on FireGL with its proprietary drivers:
 
 <http://www.amd.com/us/Documents/10-Bit.pdf>
 
-NVIDIA only supports it on the Quadro: 
+NVIDIA only supports it on the Quadro on Windows, but on all modern GeForce/Quadro
+cards under Linux with the proprietary display drivers installed: 
 
 <http://www.nvidia.com/docs/IO/40049/TB-04701-001_v02_new.pdf>
 
 **Q:** What is the status of 10bit frame buffer support under OS X?
 
-**A:** OS X PTB appears to require the custom kernel driver written for ATI;
-here is the error message:
-
-    PTB-ERROR: Your script requested a 30bpp, 10bpc framebuffer, but the Psychtoolbox kernel driver is not loaded and ready.
-    PTB-ERROR: The driver currently only supports selected ATI Radeon GPU's (e.g., X1000/HD2000/HD3000/HD4000 series and later).
-    PTB-ERROR: On MacOS/X the driver must be loaded and functional for your graphics card for this to work.
-    PTB-ERROR: On Linux you must start Octave or Matlab as root, ie. system administrator or via sudo command for this to work.
-    PTB-ERROR: Read 'help PsychtoolboxKernelDriver' for more information.
-
-IIRC Quadro and FireGL cards do not require the kernel driver, but could
-be well mistaken. Reported by IanA
+**A:** May work on macOS 10.12 with a few select models of AMD graphics cards, e.g.,
+in some Retina iMac 2014/2015 models and the MacPro 2013, but those machines are
+usually totally broken wrt. visual stimulation timing. On some other machines, macOS
+fakes 10 bit via a proprietary dithering algorithm which breaks visual stimulation
+timing and has worriesome properties for low level stimuli, so not recommmended at
+all for most applications. In general macOS is not recommended at all for visual
+stimulation requiring trustworthy precise timing or > 8 bit output, or reliable
+gamma calibration.
 
 **Q:** What is the status of 10bit frame buffer support under Linux?
 
-**A:** According to Mario, the pro cards are also officially announced to
-support for 10 bit on Linux, just like on Windows without special PTB tricks.
+**A:** PTB supports 10 bit output on almost all AMD gpu's manufactured since
+about 2007 under Linux with open-source display drivers, with 10 bit over native VGA
+or DVI-I connectors for cards with builtin DACs, simulated 10 bit via dithering on DVI
+digital, and HDMI/DisplayPort 8 bit panels. True 10 bit are also supported on deep-color
+capable displays over DisplayPort or HDMI after suitable setup of the open-source drivers via PsychLinuxConfiguration. However, some modern cards may no longer have 10 bit DACs
+for 10 bit output over VGA, and active DisplayPort to VGA adapters are quite often
+only 8 bit capable, as the DAC is inside the adapter and its precision depends on
+the vendor/model of the adapter not the graphics card.
+
+NVIDIA supports 10 bit over builtin analog VGA and DisplayPort on all modern GeForce/Quadro
+cards under Linux with the proprietary display drivers installed, but the status for HDMI
+is unknown, and over DVI only simulated 10 bits via dithering are possible.
 
 
+The story overall is complicated in that various hardware constraints can cause modern
+graphics cards to fallback to 8 bpc even if they are in principle capable of 10 bit output,
+e.g., if a too high video resolution or refresh rate is selected for a given gpu or display
+connection, or the display provides faulty EDID information about its capabilities. While
+Linux should give you the best chance of high quality 10 bit output, you must always
+double-check with a photometer. Also read all the background information in the help of the
+PsychImaging command where it refers to native 10 bit framebuffers. The Psychtoolbox forum
+contains various discussion threads about this topic.
