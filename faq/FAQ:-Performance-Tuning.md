@@ -23,7 +23,8 @@ System setup
 
 -   Make sure that the energy saving options of your machine do not slow
     down the processor and other subsystems to save power or battery
-    life. Especially important for laptops on battery power.
+    life. Especially important for laptops on battery power. This also
+    applies to energy and performance settings for your graphics card.
 
 -   It may help to disable or disconnect Bluetooth, WLAN/Wifi and
     network connectors and to unload CD or DVD disk drives.
@@ -32,7 +33,27 @@ System setup
     something reasonable for your purpose. Higher resolutions take up
     more precious VRAM graphics memory and increase the time for
     clearing the framebuffer, drawing your stim and for post-processing
-    operations.
+    operations. However, this advice is only practical on good old CRT
+    monitors. Many modern flat panel displays or projectors introduce
+    severe timing artifacts (temporal aliasing!) and unreliable display
+    timing if you do not set your display to native resolution and refresh
+    rate - usually the highest resolution and refresh rate the panel or
+    projector supports. If you want to use lower than native resolutions
+    on such panels, instead leave the display settings to maximum resolution
+    and use Psychtoolbox panel-fitter to use a lower resolution and then
+    perform automatic rescaling of stimuli to true display output resolution.
+    See PanelFitterDemo.m on how to do that. The same applies for rotating
+    visual stimuli, e.g., for a display panel in portrait orientation. Do not
+    select rotation in your display settings, but use the panel-fitter!
+
+Octave
+------
+
+    Using the free and open-source GNU/Octave application instead of Mathworks
+    Matlab may be a better option if you don't need any special and proprietary
+    Matlab toolboxes or extensive Matlab GUI programming. Octave is not only free
+    of cost and open-source, it is also often more efficient in processing PTB
+    scripts, less resource hungry and has less compatibility issues.
 
 Matlab
 ------
@@ -43,16 +64,17 @@ Matlab
     user interface and disables the heavy-weight and ressource-hungry Java
     virtual machine, reduces memory load and cpu load. This may also help to
     resolve "out of memory" errors on older Matlab releases (caused by Java)
-    and crashes and hangs related to Quicktime movie playback with some movie
-    formats (caused by bugs in Matlab’s Java and Apples Quicktime or bad
-    interactions between them). This doesn't apply if you need `GetChar` and
-    friends – they depend on Java, at least on OS X.
+    and crashes and hangs related to movie playback with some movie formats
+    (caused by bugs in Matlab’s Java or bad interactions with GStreamer).
+    However, note that recent versions of Matlab do have bugs which cause PTB's
+    Screen command to fail due to lack of OpenGL support if -nojvm mode is used!
+    In this case, using -nodesktop mode may help a bit.
 
 -   If you can't or don't want to run in `matlab -nojvm` mode, try to minimize
     Matlab’s user interface processing: Close unnecessary Matlab windows and
     views. E.g., the view window for the contents of your current working
     directory gets updated every couple of seconds when shown – expensive, can
-    lead to additional periodic timing jitter! Clsoing the Workspace Viewer
+    lead to additional periodic timing jitter! Closing the Workspace Viewer
     might help as well. If you run the profiler on a function you can see that
     `workspacefunc` appears prominently with constant background activity. 
 
@@ -66,11 +88,11 @@ Matlab
     Matlab will check for license roughly every two minutes - this could lead
     to the screen freezing occasionally during stimulus presentation. 
 
-Dual display operation
-----------------------
+Dual/Multi display operation
+----------------------------
 
-Running two displays simultaneously requires more VRAM memory and computational
-resources in your gfx-card, plus some additional management overhead in the
+Running multiple displays simultaneously requires more VRAM memory and computational
+resources in your graphics-card (GPU), plus some additional management overhead in the
 graphics driver. This can cause lower graphics performance and therefore lead
 to missed stimulus onset deadlines when running complex stimuli on high
 resolution, high refresh rate displays, especially when using older mobile
@@ -79,7 +101,7 @@ the following:
 
 -   Use dual display mode only if you need two displays for your study,
     e.g., stereo display, haploscopes and such. Disable the 2nd display
-    during experiment sessions if you don't need it. Its fine to run
+    during experiment sessions if you don't need it. It is fine to run
     dual display studies where PTB has full control over both displays,
     i.e. one onscreen window completely spanning and covering both
     displays, or two separate onscreen windows, each of them completely
@@ -87,18 +109,15 @@ the following:
     case, taking control over resource management for such a setup.
 
 -   If you can't or don't want to disable the 2nd display, although you
-    don't need it for your study, e.g., laptops where internal panel
+    don't need it for your study, e.g., laptops where the internal panel
     can't be disabled, try the following tricks:
 
-    -   Switch the displays into mirror mode or clone mode with same
-        resolution, color depths and refresh rate: This may or may not
-        help reducing load, depending on the design of your graphics
-        hardware, driver and operating system.
     -   Open a 2nd onscreen window on the display which you don't need.
         The window has the sole purpose of granting PTB control of the
         unneeded display, blocking other applications and the GUI from
         updating it.
-    -   If none of both is possible or helpful, try to minimize any
+
+    -   If this is impossible or does not help, try to minimize any
         graphics updates on the display with your desktop: Minimize or
         close unneeded applications, disable the "seconds" display and
         indicators on the clock, calm down other little applets.
@@ -124,7 +143,7 @@ Settings for the `level` parameter and their meaning:
           onscreen window.
 -  `4` -  Very verbose output, mostly useful for debugging PTB itself.
 -  `5` -  Even more information and hints.
-        Usually not what you want.
+          Usually not what you want.
 
 ###### Preloading of functions
 
@@ -185,7 +204,7 @@ introduces you to warming up cold code and to sources of potential timing
 variability.
 
 But don't forget, If your code works well and timing is good, don't
-spend hours optimizing it--the payoff for your work would be almost nil
+spend hours optimizing it -- the payoff for your work would be almost nil
 and you might even introduce unforeseen bugs. In my view, this statement
 doesn't hold if you’re new to MATLAB and coding practices that work well.
 Experiment and learn! Do take your time to optimize, following the
@@ -205,6 +224,9 @@ Matlab to realtime-priority mode. Select the `prio` value via
 `prio = MaxPriority(...)` to get the highest suitable priority for your
 needs in a portable, operating system independent way. Don't forget to
 disable realtime mode via `Priority(0)` at the end of your script!
+Also look at info about operating-system specific optimizations, e.g.,
+for Linux, like installing a low-latency Linux kernel. Linux is especially
+suitable for realtime needs and other demanding tasks.
 
 ###### Optimal Code structure
 
@@ -237,7 +259,7 @@ your code inside your animation/trial loop as follows:
 While use of `Screen('Flip', ...)` with the `vbl` and `when`
 arguments is nearly always recommended for studies where you care about
 frame accurate timing, use of the `Screen('DrawingFinished',...)`
-command is optional and not needed for many studies. Its worth a try if
+command is optional and not needed for many studies. It is worth a try if
 you have very complex and demanding stimuli, tight deadlines at high
 frame rates or old and slow hardware: It doesn't hurt to use it, but it
 doesn't help in all cases either.
@@ -245,18 +267,11 @@ doesn't help in all cases either.
 `DriftWaitDemo.m` in the `PsychDemos` folder of PTB is a good example of
 how to provide timed onset of stimuli.
 
-###### Reduced VRAM usage on graphics hardware with very small VRAM
-
-Try if adding a `Screen('Preference', 'ConserveVRAM', x);` with `x=1` or `2` or
-`3` or `4` to the top of your script makes things better or worse. Reduced VRAM
-pressure, but higher load for system RAM and bus. Under these settings, PTB
-doesn't cache textures in VRAM anymore but only keeps them in system memory.
-
 ###### Speeding up specific PTB drawing commands
 
 -   `Screen('OpenWindow')`: Full scene smoothing/anti-aliasing via settings of
     the optional `multisample` parameter of \> 0 is an expensive operation,
-    both in terms of memory consumption and drawing speed! Higher `multisample`
+    both in terms of memory consumption and drawing speed. Higher `multisample`
     levels are more expensive. If you only need to draw anti-aliased textures,
     dots and lines, use the smoothing modes of `Screen('DrawDots')` and
     `Screen('DrawLines')` and the bilinear texture filtering of
@@ -291,14 +306,14 @@ doesn't cache textures in VRAM anymore but only keeps them in system memory.
     draw into the same Offscreen window, thereby minimizing the number of
     switches between Offscreen windows.
 
--   `Screen('DrawText')`: This is fast and low-quality on MS-Windows and
-    beautiful but slow on OS X. If you need to draw the same texts repeatedly
-    in very timing critical loops, you may want to draw the text into an
-    offscreen window, thereby creating a text slide for later presentation via
+-   `Screen('DrawText')`: If you need to draw the same texts repeatedly
+    in timing critical loops, you may want to draw the text into an
+    Offscreen window, thereby creating a text slide for later presentation via
     `Screen('DrawTexture')`. Switching text properties like size, style and
     especially font can be an expensive operation on some operating systems.
     Group text drawing commands which share common text properties together,
-    thereby minimizing changes of settings.
+    thereby minimizing changes of settings. DrawFormattedText(), while convenient,
+    is especially slow.
 
 -   `Screen('PutImage')`: This is a slow command. Use the combo of
     `Screen('MakeTexture')` and `Screen('DrawTexture')` instead if possible.
@@ -327,10 +342,11 @@ doesn't cache textures in VRAM anymore but only keeps them in system memory.
     single common color and size is the fastest. Drawing dots and lines with a
     color that is individual to each specific dot or line is slower. Drawing
     dots or lines of individual diameter or width for each dot or line is
-    significantly slower. Drawing dots or lines of big diameter or width or
-    with point- or line smoothing enabled may be slower on old graphics
-    hardware or onboard graphics chips, but won't matter very much on modern
-    hardware.
+    significantly slower, unless you specify the optional dot_type parameter to
+    be 3 or 4 on modern graphics hardware to use an optimized shader based path.
+    Drawing dots or lines of big diameter or width or with point- or line smoothing
+    enabled may be slower on old graphics hardware or old onboard graphics chips,
+    but won't matter very much on modern hardware.
 
 Tests
 -----
