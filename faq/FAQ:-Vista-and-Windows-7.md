@@ -5,10 +5,6 @@ Vista/7? How can I work-around them?
 
 **A:** Yes, quite a few!
 
-Our download logs suggest that at least 1200 PTB-3 installations are running
-under Vista or later, and oddly, most of them seem to work well enough for
-their respective users that we don't hear complaints.
-
 Visual stimulus presentation timestamping has been verified to work well on
 Vista and Windows-7, as well as on Windows 2000 or XP, i.e., the timestamps
 returned for true stimulus onset are trustworthy and accurate.
@@ -43,11 +39,13 @@ assign the stimulus display monitor as *primary display device* in the Windows
 display settings panel - The *primary display* seems to be treated better than
 the other display(s).
 
-The `GetChar`, `CharAvail`, `FlushEvents` and `ListenChar` functions don't work
-on Vista and Windows-7 due to incompatibilities with Vista et al's display
-model. We may or may not be able to solve this issue in future Psychtoolbox
-releases by a complete redesign of those functions, but this isn't a top
-priority on our todo list.
+Windows 8 and later no longer support disabling the DWM desktop compositor and
+prevent most diagnostic abilities and workarounds we had for dealing with visual
+stimulus problems, so Psychtoolbox is no longer able to detect many problems, or
+work around them.
+
+HiDPI "Retina" displays or mixed normal DPI + high DPI displays can cause lots
+of timing trouble, as can old versions of Matlab on such systems.
 
 Additionally, a few people had very odd issues with their machines, which most
 of the time could be worked around by applying some equally odd measures. The
