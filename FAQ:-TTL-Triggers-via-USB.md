@@ -19,12 +19,13 @@ him if this would be of help. See the LabJack page for more details.
 ##### USB to Serial Adapters
 FTDI make USB to Serial adapters with cross-platform drivers that are known to
 work well with `IOPort` in PTB. The fastest way to toggle a single line is to set
-DTR high / low, and works quickly and reliably under OS X at least.
+DTR high / low, and works quickly and reliably under all operating systems.
 
 ---
 ##### BitWhacker
 The bitwhacker is a cheap yet powerful USB device, which supports serial
-over USB control to toggle I/O lines:
+over USB control to toggle I/O lines, which can be easily controlled via
+a USB-serial-port:
 
 <http://www.schmalzhaus.com/UBW32/>
 
@@ -41,16 +42,18 @@ A Matlab interface to the Arduino is found here:
 
 <http://www.mathworks.com/academia/arduino-software/arduino-matlab.html>
 
-This Matlab interface seems to provide a powerful programming framework which also means that it comes with quite some overhead. Maybe not the right thing for time-sensitive triggers.
+This Matlab interface seems to provide a powerful programming framework which also means that it comes with quite some overhead. Maybe not the right thing for time-sensitive triggers. Note that use of the Matlab interface would make your code non-portable to GNU/Octave!
 
 ---
 ##### NEUROSPEC's MMB Trigger Box
 ([www.neurospec.com](https://www.neurospec.com))<br/>
-This USB interface provides an 8bit output port that is plug- and pin-compatible to a standard parallel port. The box contains an Arduino MICRO and uses standard Arduino drivers, so it should work with any operating system. The box appears as serial port and trigger codes are sent to this serial port using PTB's `IOPort` function. The trigger codes appear with a delay of max. 180µs at the device output port (measured with Win7). In pulse mode (default, set by hardware jumper) the device automatically resets the outputs to 0 after 8ms.
+This USB interface provides an 8bit output port that is plug- and pin-compatible to a standard parallel port. The box contains an Arduino MICRO and uses standard Arduino drivers, so it should work with any operating system. The box appears as serial port and trigger codes are sent to this serial port using PTB's `IOPort` function. The trigger codes appeared with a delay of max. 180µs at the device output port (as measured with a Windows 7 machine), however the actual maximum delay over USB can be highly operating system and hardware specific. In pulse mode (default, set by hardware jumper) the device automatically resets the outputs to 0 after 8ms.
 
 _Example for Windows (assuming the Arduino appears as COM4):_
 ```matlab
 %--- On a Mac, replace 'COM4' by something like '/dev/cu.usbmodem1431'
+%--- On Linux, replace 'COM4' by something like '/dev/ttyUSB0'
+%--- The FindSerialPort() function usually helps detecting the correct port name.
 com = IOPort('OpenSerialPort', 'COM4', 'DTR=1');
 %--- Toggle each outport bit once
 for i=0:7
@@ -61,7 +64,7 @@ IOPort('Close', com);
 ```
 
 ---
-##### Measurement Devices
-USB-1208, 1024LS, 1408FS, and 1608 have HID support. They are reported to generally work well under Linux and Windows, whereas especially DaqAInScan() functionality for analog data acquisition is severely broken under OSX due to Apple operating system USB bugs. Basic trigger emission should work on OS X though.
+##### MCC Measurement Devices
+MCC's USB-DAQ boxes of models USB-1208FS, USB-1608FS, USB-1024LS, and USB-1408FS have HID support. They are reported to generally work well under Linux and Windows with Psychtoolbox Daq toolbox, whereas especially DaqAInScan() functionality for background analog data acquisition is severely broken under Apple OSX due to operating system USB bugs. Basic trigger emission should work on OS X though.
 
 See: <http://docs.psychtoolbox.org/Daq>
