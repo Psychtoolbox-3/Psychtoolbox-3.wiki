@@ -20,7 +20,9 @@ sudo apt-get install ppa-purge
 sudo ppa-purge ppa:paulo-miguel-dias/pkppa
 ```
 
-In general Mario recommends you should just stick to the Ubuntu versions. Parts of the driver stack depend on support from the kernel, and it is possible to upgrade the kernel to improve the open-source driver functionality, but again this is not a necessity for PTB unless you are really trying to push performance. Regarding performance, [Phoronix](http://phoronix.com/scan.php?page=home) is an excellent site detailing the latest drivers, kernels and more for Linux systems.  
+**_In general Mario recommends you should just stick to the default Ubuntu version of the open source drivers_**. 
+
+Parts of the driver stack depend on support from the kernel, and it is possible to upgrade the kernel to improve the open-source driver functionality, but again this is not a necessity for PTB unless you are really trying to push performance. Regarding performance, [Phoronix](http://phoronix.com/scan.php?page=home) is an excellent site detailing the latest drivers, kernels and more for Linux systems.  
 
 # Other packages to make sure you install and things to check
 
