@@ -28,7 +28,7 @@ for trial=1:5 %runs 5 trials
     if MousePress %if key was pressed do the following
         RTtext=sprintf('Response Time =%1.2f secs',GetSecs-starttime-.01); %makes feedback string
     else
-        RTtext=sprintf('Sorry, too slow!',endtime-starttime); %makes feedback string
+        RTtext=sprintf('Sorry, too slow!',GetSecs-starttime); %makes feedback string
     end
 
     DrawFormattedText(window,RTtext,'center'  ,'center',[255 0 255]); %shows RT
