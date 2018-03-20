@@ -2,6 +2,8 @@
 
 Mario is very clear on what he considers the best platform to run PTB, Linux as the OS and AMD GPUs for hardware. This is just a collection of notes on what I ([iandol](https://github.com/iandol)) needed to do to get Ubuntu (which is Linux distribution most common for PTB), and a Polaris 11 class card ([Radeon Pro WX4100](http://www.amd.com/en-us/products/graphics/workstation/firepro-3d/wx4100)) working reliably with a Dual-head set up.
 
+**WARNING**: there are some current compatibility issues between recent MESA update and old bugs in a library that MATLAB uses, see the solutioninvolving an updated `ligjogl2-java` here: https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/topics/22674
+
 # Drivers
 
 There are 2 types of drivers on Ubuntu, closed source proprietary drivers directly from AMD ([AMDGPU-Pro](http://support.amd.com/en-us/download/workstation?os=Linux+x86_64#pro-driver)), or an open-source driver stack (MESA/Gallium). Mario *strongly recommends* to use the open-source drivers unless there is a good reason otherwise. He contributes [directly to the MESA drivers](https://cgit.freedesktop.org/mesa/mesa/log/?qt=author&q=Mario+Kleiner) and he can fix PTB bugs directly, something just not possible with proprietary drivers or other operating systems.  
