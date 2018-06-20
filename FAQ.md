@@ -12,7 +12,7 @@
 -   [How can I take a screenshot of or record my stimuli?](FAQ#screen-captures-of-stimuli)
 -   [How to display images with transparent backgrounds?](FAQ#image-transparency)
 -   [How can I update Matlab figures during the experiment?](FAQ#frozen-matlab-figure-windows)
--   [How can I collect responses while repeatedly presenting stimuli?](FAQ#collect-responses-while-animating)
+-   [Which function should I use for collecting keyboard (and mouse) input?](FAQ#keyboard-and-mouse-input-functions)
 -   [How do I duplicate an offscreen window?](FAQ#duplicate-offscreen-window)
 -   [Can offscreen windows have multiple buffers?](FAQ#multiple-offscreen-buffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FAQ#global-setting-of-textsize)
@@ -270,32 +270,13 @@ stimulus presentation is performed).
 
 ---
 
-##### Collect responses while animating
+##### Keyboard (and mouse) input functions
 
-**Q:** How can I collect responses while repeatedly presenting/updating visual stimuli?
+**Q:** Which function should I use for collecting keyboard (and mouse) input?
 
-**A:** In general use any down time between drawing the stimuli and calling
-`Screen('Flip')` to check the keyboard state. (NB: polling the keyboard is one
-of the less accurate methods to measure reaction times. If accuracy matters,
-you should use a response box.)
+**A:** PTB offers quite a zoo of keyboard input functions, but which one to use best depends on the application scenario. 
 
-Sample code is below
-
-```matlab
-% Draw target, etc, then
-[targetFlipStart, targetStimOnset] = Screen('Flip', window);
-
-% Set a stop time x seconds from the execution of this line and poll the keyboard/input device until then
-stop = GetSecs + x;
-while GetSecs < stop
-    [keyIsDown, secs, keyCode] = KbCheck;
-    if keyIsDown
-        break; % End the while loop
-    end
-    WaitSecs(0.01); % It is a good habit not to poll as fast as possible
-end
-RT = secs - targetStimOnset;
-```
+See the article [[FAQ: Processing keyboard input]]
 
 
 ---
