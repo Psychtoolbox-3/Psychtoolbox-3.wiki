@@ -10,7 +10,10 @@ The code, along with examples is bundled together as the:
 There is an open access paper available about the toolbox:  
 ***
 
-Derzsi, Z., & Volcic, R. (2018). MOTOM toolbox: MOtion Tracking via Optotrak and Matlab. _Journal of neuroscience methods._  
+Derzsi, Z., & Volcic, R. (2018). MOTOM toolbox: MOtion Tracking via Optotrak and Matlab. _Journal of neuroscience methods, 308,_ 129-134.  
+
+DOI: [https://doi.org/10.1016/j.jneumeth.2018.07.007](https://doi.org/10.1016/j.jneumeth.2018.07.007)  
+
 ***
 
 ### Support:
