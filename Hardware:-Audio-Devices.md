@@ -1,3 +1,5 @@
+![ASIO compatible logo](/images/ASIO-compatible-logo-Steinberg-TM-BW.jpg)
+
 For many studies in the area of audio perception and audio-visual
 integration it is important to be able to play back sound signals with a
 low onset latency and/or at precisely defined points in time, e.g., in
@@ -22,7 +24,7 @@ simultaneous recording and playback (full duplex mode), also from
 multiple channels on multi-channel hardware.
 
 The current driver (as shipped with PTB-3 `beta`) supports Microsoft
-Windows 2000 to Windows 10, `MacOS/X` (tested with Tiger 10.4.9 to 10.4.11 on
+Windows 2000 to Windows 10, `MacOS/X` (tested with Tiger 10.4.9 to 10.13 on
 `IntelMac` and `PowerPC`), as well as `GNU/Linux` (tested with
 Ubuntu 7.1 on a MacBookPro with the ALSA sound system and on Ubuntu 14.04,
 14.10,15.04,15.10,16.04 on a variety of systems).
@@ -40,6 +42,8 @@ mode works very well out of the box on standard Macintosh computers with
 special hardware drivers on the Windows platform, so called ASIO drivers
 to get similar performance on that operating system.
 
+Disclaimer: "ASIO is a trademark and software of Steinberg Media Technologies GmbH."
+
 MS-Windows built-in sound subsystems are pretty much incapable by design
 of providing well defined timing in the auditory domain and are
 sub-standard in many other areas as well. As a way around that
@@ -52,33 +56,20 @@ drivers that implement that interface in addition to the standard sound
 interfaces of MS-Windows, and professional level sound applications do
 use that ASIO interface to control sound hardware, bypassing the Windows
 sound system entirely. Our `PsychPortAudio` driver can take advantage of
-ASIO. If you have Psychtoolbox version 3.0.9 or later, this works out of
-the box with the driver that comes with that Psychtoolbox version.
+ASIO if you install a special ASIO enabled portaudio DLL file, provided by
+Mario Kleiner under the following download link. The DLL is not part of
+the standard Psychtoolbox distribution due to licensing restrictions wrt.
+ASIO. The DLL contained in the following download link is for personal
+research use only. Redistribution to third partys is forbidden.
 
-Users that want to stick to older versions of Psychtoolbox need to
-manually download and install the required ASIO DLL library from this
-link:
+[Download the special ASIO enabled Windows sound drivers for Matlab/Octave](https://drive.google.com/file/d/1mJfAVeMqDp29_fLM9lYwnMy1n3kpDK6F/view?usp=sharing)
 
-[Download the special ASIO enabled windows sound
-driver for 32-Bit Matlab/Octave](https://github.com/Psychtoolbox-3/Psychtoolbox-3/blob/beta/Psychtoolbox/PsychSound/portaudio_x86.dll?raw=true)
-
-For Psychtoolbox 3.0.8 and earlier, we can not provide this DLL as part
-of the standard PTB distribution due to incompatibilities between the
-ASIO license, and PTB's former GPL license (Disclaimer: "ASIO is a
-trademark and software of Steinberg Media Technologies GmbH.").
-Therefore, [clicking this link presents you with a license file for that driver](https://raw.githubusercontent.com/Psychtoolbox-3/Psychtoolbox-3/beta/Psychtoolbox/PsychSound/PortAudioLICENSE.txt), which grants you a non-exclusive, royalty free
-right to copy and use the above linked DLL file for the purpose of using it
+The license file, contained in the downloadable zip file, grants you a non-exclusive,
+royalty free right to copy and use the above linked DLL file for the purpose of using it
 with our `PsychPortAudio` driver on Microsoft Windows operating systems,
 directly given to you by Mario Kleiner, the copyright holder of that driver
-file, as long as you comply to the license terms.
-
-The following sections provide you with information about how to use
-*low-latency, high precision* mode efficiently. Use of the *normal*
-mode is straightforward and demonstrated for sound output in the
-`BasicSoundOutputDemo.m` which is part of your PTB-3 distribution and
-`BasicSoundInputDemo.m` for basic sound recording/capture.
-
-*... to be continued, stay tuned ...*
+file, as long as you comply to the license terms. Redistribution to third partys
+without Mario Kleiner's explicit permission is forbidden.
 
 ## Tested configurations of OS & Sound hardware: Optimal parameter settings with measured results
 
