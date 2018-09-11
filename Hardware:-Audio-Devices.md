@@ -1,4 +1,4 @@
-![ASIO compatible logo](/images/ASIO-compatible-logo-Steinberg-TM-BW.jpg)
+![ASIO compatible logo](https://github.com/Psychtoolbox-3/psychtoolbox-3.github.com/raw/master/images/ASIO-compatible-logo-Steinberg-TM-BW.jpg)
 
 For many studies in the area of audio perception and audio-visual
 integration it is important to be able to play back sound signals with a
