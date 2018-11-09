@@ -36,15 +36,22 @@ reliable, glitch free sound playback with low processor load on the
 widest possible variety of sound hardware. *Low latency, high
 precision* mode is optimized for low sound onset latencies and high
 precision of sound onset at requested times, prioritizing that goals
-over any other goals (e.g., low system load). While this high precision
+over any other goals (e.g., low system load). This high precision
 mode works very well out of the box on standard Macintosh computers with
-`OS/X`, as well as on standard PC's under `GNU/Linux`, it needs
-special hardware drivers on the Windows platform, so called ASIO drivers
-to get similar performance on that operating system.
+`OS/X`, as well as on standard PC's under `GNU/Linux`, and also should
+work reasonably well on Windows 10 with Psychtoolbox 3.0.15 and later.
+
+On MS-Windows with the old (and now unsupported) Psychtoolbox 3.0.14 and
+earlier versions it needed special hardware drivers on the Windows
+platform, so called ASIO drivers to get similar performance on that
+operating system.
 
 Disclaimer: "ASIO is a trademark and software of Steinberg Media Technologies GmbH."
 
-MS-Windows built-in sound subsystems are pretty much incapable by design
+If you must use Psychtoolbox 3.0.14 or earlier, read on, otherwise this
+section about ASIO no longer applies:
+
+MS-Windows built-in sound subsystems were pretty much incapable by design
 of providing well defined timing in the auditory domain and are
 sub-standard in many other areas as well. As a way around that
 limitation, the German company Steinberg, vendor of well-known
@@ -55,10 +62,11 @@ Today, all high end soundcards ship with special ASIO drivers - device
 drivers that implement that interface in addition to the standard sound
 interfaces of MS-Windows, and professional level sound applications do
 use that ASIO interface to control sound hardware, bypassing the Windows
-sound system entirely. Our `PsychPortAudio` driver can take advantage of
-ASIO if you install a special ASIO enabled portaudio DLL file, provided by
-Mario Kleiner under the following download link. The DLL is not part of
-the standard Psychtoolbox distribution due to licensing restrictions wrt.
+sound system entirely. Our old v3.0.14 and earlier `PsychPortAudio` driver
+was able to take advantage of ASIO if you install a special ASIO enabled
+portaudio DLL file, provided directly to you by Mario Kleiner under the
+following download link. The DLL was/is not part of the standard old
+Psychtoolbox distributions due to licensing restrictions wrt.
 ASIO. The DLL contained in the following download link is for personal
 research use only. Redistribution to third partys is forbidden.
 
@@ -68,8 +76,8 @@ The license file, contained in the downloadable zip file, grants you a non-exclu
 royalty free right to copy and use the above linked DLL file for the purpose of using it
 with our `PsychPortAudio` driver on Microsoft Windows operating systems,
 directly given to you by Mario Kleiner, the copyright holder of that driver
-file, as long as you comply to the license terms. Redistribution to third partys
-without Mario Kleiner's explicit permission is forbidden.
+file, as long as you comply with the license terms. Redistribution to third partys
+without Mario Kleiner's explicit written permission is strictly forbidden!
 
 ## Tested configurations of OS & Sound hardware: Optimal parameter settings with measured results
 
