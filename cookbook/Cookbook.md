@@ -13,4 +13,4 @@ Diagnostic Scripts
 
 Tips on Setting up Ubuntu with modern AMD cards
 -----------------------------------------------
-- [[Setting up PTB, Ubuntu and Modern AMD Cards|Cookbook: Setting up Ubuntu with Modern AMD Cards]].
+- [[Setting up PTB, Ubuntu and Modern AMD Cards|Cookbook: Setting up PTB Ubuntu with Modern AMD Cards]].
