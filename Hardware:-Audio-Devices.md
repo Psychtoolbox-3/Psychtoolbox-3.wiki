@@ -49,7 +49,7 @@ operating system with some more high-end sound hardware.
 
 In past Psychtoolbox v3.0.14 and earlier versions, the `PsychPortAudio` driver was
 able to take advantage of ASIO ® by optional installation of a special portaudio.dll
-which was downloadable by you from a link on this website. The DLL was not part of the
+which was downloadable by you from a link on this web page. The DLL was not part of the
 standard old Psychtoolbox distributions due to licensing restrictions wrt. ASIO ®.
 
 Unfortunately, in order to allow me to continue to provide that DLL for download,
