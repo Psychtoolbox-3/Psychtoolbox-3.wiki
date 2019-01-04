@@ -40,22 +40,22 @@ on Windows 10 with Psychtoolbox 3.0.15 and later by use of Microsofts WASAPI
 sound API (lightly tested) with a fallback to Windows driver model kernel
 streaming (untested!).
 
-On MS-Windows with the old (*and now completely unsupported!*) Psychtoolbox
+On MS-Windows with the old, archived (*and now completely unsupported!*) Psychtoolbox
 version 3.0.14 and earlier versions it needed special hardware drivers on the
 Windows platform, so called ASIO ® drivers to get similar performance on that
 operating system with some more high-end sound hardware.
 
 *Disclaimer: "ASIO is a trademark and software of Steinberg Media Technologies GmbH."*
 
-In past Psychtoolbox v3.0.14 and earlier versions, the `PsychPortAudio` driver was
-able to take advantage of ASIO ® by optional installation of a special portaudio.dll
+Therefore in past Psychtoolbox v3.0.14 and earlier versions, the `PsychPortAudio` driver
+was able to take advantage of ASIO ® by optional installation of a special portaudio.dll
 which was downloadable by you from a link on this web page. The DLL was not part of the
 standard old Psychtoolbox distributions due to licensing restrictions wrt. ASIO ®.
 
 Unfortunately, in order to allow me to continue to provide that DLL for download,
-Steinberg GmbH wanted me to sign a new updated license agreement, whose terms i can
-not accept, as it would put too much burden on me, given i would not have any personal
-benefits for those costs. Therefore as of December 2018 i will no longer provide that
+Steinberg GmbH wanted me to sign a new updated license agreement, whose terms i find
+unacceptable, as it would put too much burden on myself and the project and lack any
+future-proofness. Therefore as of December 2018 i will no longer provide that
 DLL for download, and all past, current and future Psychtoolbox versions hereby lose
 ASIO ® support. If you need reasonably good sound support, either upgrade to Psychtoolbox
 3.0.15 or later for use of WASAPI on Windows, or switch to Linux.
