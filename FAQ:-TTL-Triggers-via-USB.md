@@ -67,6 +67,6 @@ IOPort('Close', com);
 ##### MCC Measurement Devices
 MCC's USB-DAQ boxes of models USB-1208FS, USB-1608FS, USB-1024LS, and USB-1408FS have HID support. They are reported to generally work well under Linux and Windows with Psychtoolbox Daq toolbox, whereas especially DaqAInScan() functionality for background analog data acquisition is severely broken under Apple OSX due to operating system USB bugs. Basic trigger emission should work on OS X though.
 
-There can be considerable variance in the latency to output with the USB-1208FS. On average you may get sub-millisecond latencies from the moment you call a PTB Daq function to the moment the output voltage changes. But now and then you will get a 10 to 20 millisecond latency.
+There can be considerable variance in the latency to output with the USB-1208FS. On average you may get sub-millisecond latency from the moment you call a PTB Daq function to the moment the output voltage changes. But now and then you will get a 10 to 20 millisecond latency.
 
 See: <http://docs.psychtoolbox.org/Daq>
