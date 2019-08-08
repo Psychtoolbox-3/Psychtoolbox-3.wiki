@@ -371,6 +371,8 @@ and GStreamer on Microsoft Windows. This is currently not a solvable problem,
 but various workarounds are possible:
 
 -   Try a different operating system. Linux is strongly recommended.
+-   On Windows: Upgrade to Psychtoolbox 3.0.16 with GStreamer 1.16.0 MSVC or later
+    and retry.
 -   Use GNU/Octave instead of Matlab on Windows.
 -   Run Matlab `-nojvm` mode, ie. with the `matlab.exe -nojvm` command line
     switch.
