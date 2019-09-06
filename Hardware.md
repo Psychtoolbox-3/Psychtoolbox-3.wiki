@@ -12,3 +12,5 @@
 - [[BitsPlusPlus]] - some 32 pages to migrate
 - [[Eyelink]] - some 20 pages
 - [[Optotrak: MOTOM toolbox]] - Works with the Optotrak motion tracker 
+- [Tobii Eye trackers](https://github.com/dcnieho/titta) - Toolbox for using Tobii eye trackers with Psychtoolbox, Windows and Linux support (MATLAB only for now)
+- [SMI Eye trackers](https://github.com/dcnieho/smite) - Windows-only toolbox for using SMI eye trackers with Psychtoolbox
