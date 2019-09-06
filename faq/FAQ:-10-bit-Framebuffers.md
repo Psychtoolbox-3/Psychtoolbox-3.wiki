@@ -1,3 +1,24 @@
+# Updates on 10 bit support @ August 2019 (from [Mario's message](https://groups.yahoo.com/neo/groups/psychtoolbox/conversations/messages/23929))
+
+NVidia supports 10 bpc output over VGA, DisplayPort (and dithered 10 bpc over DVI and HDMI) under Linux with all their cards ie. also the GeForce series, on Linux since the original release of the GeForce 8000 series over 10 years ago. So this artificial limitation never existed on Linux + NVidia proprietary.
+
+Additionally, current PTB supports a 'Native16BitFloatingPoint' framebuffer mode, see help PsychImaging. This one works on NVidia GeForce 1000 Pascal gpu's under Windows 10 with up to date NVidia drivers. Quick photometer luminance measurement on a 8 bit native panel with dithering enabled suggests that this allows for ~ 11 bit precision in the normal SDR intensity range 0.0 - 1.0. Haven't verified how it behaves on a native >= 10 bit display due to lack of hardware.
+
+I spent quite a bit of work with the Linux developers between summer 2017 and spring 2018 to improve the 10 bpc support in the open-source graphics and display stack, so:
+
+* Ubuntu 18.04 with [hardware enablement stack](https://wiki.ubuntu.com/Kernel/LTSEnablementStack) (and therefore xserver-xorg-video-nouveau-hwe-18.04 installed, aka noveau version 1.16) also supports 10 bpc on NVidia with the open-source nouveau driver.
+
+* Ubuntu 18.04 supports 10 bpc on all AMD gpu's without my deep color hacks. Current Psychtoolbox will choose the hacks if the X-Server runs in 8 bpc mode, otherwise it will use native built in 10 bpc mode. XOrgConfCreator allows setting up the proper config files as usual.
+* Psychtoolbox builtin deep color hacks are now verified by a lab to not only support 10 bpc on AMD hw, but also ~11 bpc (11 bits red, 11 bits green, 10 bits blue for 32 bits or 4 billion colors) on native 12 bit capable displays, as well as via dithering on native 10 bit displays.
+
+What is so far unconfirmed is the ability to output true 12 bpc on a suitable display via the 'Native16BitFramebuffer' mode. Without my hacks, it was 10 bit only on pro cards in the past, but since Ubuntu 18.04 LTS it is 10 bit everywhere.
+
+Then there's Intel graphics: All work for 10 bpc support on native 10 bit displays for all Intel chips since Intel Gen-5 "Ironlake" aka "Intel HD graphics" since about 2010 has been completed earlier this year. The code is not yet part of Linux distributions though. Ubuntu 19.10 / Ubuntu 18.04.4 LTS would be the first distros to likely ship the support out of the box. If one knows how to operate a terminal, one can upgrade Ubuntu 18.04 LTS to a Linux 5.2 kernel and i have a local xorg-video-intel ddx binary that i could make available for the impatient.
+
+
+# Previous information
+
+
 **Q:** What is the status of 10-bit frame buffer support under Windows?
 
 **A:** Recent version of PTB 3 support this, given the right hardware.
