@@ -12,11 +12,9 @@
 
 try
 
-    % the following 4 lines are for debugging....
-    Screen('Preference', 'ConserveVRAM', 16384);
-    Screen('Preference', 'SkipSyncTests', 2);
-    Screen('Preference', 'VBLTimestampingMode', -1);
-    Screen('Preference', 'WindowShieldingLevel', 1250);
+    % Make window 50% transparent - at the expense of inaccurate/wrong timing - for debugging....
+    % Call clear all to reset to normal mode after running the script.
+    PsychDebugWindowConfiguration;
     %% Example Experiment
     % Gets subject Info sets up experiment
     prompt = {'Enter subject number:'}; %description of fields
@@ -80,22 +78,18 @@ try
         save(baseName) % saves everything in the workspace
     end
     ListenChar(0); %makes it so characters typed do show up in the command window
-    ShowCursor(); %shows the cursor
-    Screen('CloseAll'); %Closes Screen
-        Priority(0); %resets priority
-    KbQueueRelease; %releases keyboard cue
-    ListenChar(0); %makes it so characters typed do show up in the command window
-    PsychPortAudio('Close'); %close audiobuffer
-
-catch
-    ShowCursor(); %shows the cursor
-    Screen('CloseAll'); %Closes Screen
-    clear screen
-    ShowCursor(0); %shows cursor
+    sca;
     Priority(0); %resets priority
     KbQueueRelease; %releases keyboard cue
+    PsychPortAudio('Close'); %close audio driver on all sound cards.
+
+catch
     ListenChar(0); %allows keyentries to work properly
-    PsychPortAudio('Close'); %close audiobuffer
+    sca;
+    Priority(0); %resets priority
+    KbQueueRelease; %releases keyboard cue
+    PsychPortAudio('Close');
+    clear Screen;
     psychrethrow(psychlasterror);
 end
 
