@@ -4,7 +4,7 @@
 % written for Psychtoolbox 3  by Aaron Seitz 1/2012
 
 [window, rect]=Screen('OpenWindow',0);  % open screen
-ListenChar(2); %makes it so characters typed don?t show up in the command window
+ListenChar(-1); %makes it so characters typed don?t show up in the command window
 HideCursor(); %hides the cursor
 
 IM1=rand(100,100,3)*255; %creates random colored image
