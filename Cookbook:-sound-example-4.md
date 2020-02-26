@@ -5,7 +5,7 @@
 
 [window, rect]=Screen('OpenWindow',0);  % open screen
 FlipInt=Screen('GetFlipInterval',window); %Gets Flip Interval
-ListenChar(2); %makes it so characters typed don?t show up in the command window
+ListenChar(-1); %makes it so characters typed don?t show up in the command window
 HideCursor(); %hides the cursor
 KbName('UnifyKeyNames'); %used for cross-platform compatibility of keynaming
 KbQueueCreate; %creates cue using defaults
