@@ -1,16 +1,33 @@
-LabJack make a range of USB DAQ devices. Their advantage over other
-manufacturers are modern robust cross-platform drivers (Windows, OS X
-and Linux at least), and very knowledgeable and helpful support.
+LabJack make a range of USB DAQ devices. Their advantage over other manufacturers are modern robust and light-weight cross-platform drivers (Windows, OS X and Linux at least), and very knowledgeable and helpful personal support forums.
 
 <http://labjack.com/>
 
-For OS X and Linux, they use a unified exodriver that is based on
-libusb. The library is easy to build (universal 32/64bit for OS X,
-important for 32bit Matlab requirements) and use from within Matlab and
-PTB. Command-response times from Matlab are sub-millisecond (connected
-via a high-speed USB hub). For less demanding timing needs , they even
-offer a fuse filesystem interface, allowing one to use simple file
-system paths to interact with the LabJack!
+There are two generations of devices, the U series exemplified by the U3 and U6, and the newer T-series such as the T4. Both offer millisecond command-response latency reliably. The T-series offer ethernet/wifi access and an embedded Lua intepreter to run code independent of the host computer.
+
+## T-series Devices
+IanA: I have a class to control the T4 in MATLAB, allowing the generation of single TTLs on the CIO interface and strobed words on the EIO interface. Command-response times from MATLAB are reliably sub-millisecond (T4 connected
+via a high-speed USB hub). To allow sub-millisecond latency return to MATLAB even if a TTL is hundreds of milliseconds long, I implemented a [small server](https://github.com/iandol/opticka/blob/master/communication/T4-watcher.lua) on the T4 (as it runs Lua), that reads commands on its internal memory then independently executes the digital I/O.
+
+<https://github.com/iandol/opticka/blob/master/communication/labJackT.m>
+
+```matlab
+lJ = labJackT;
+if ~lJ.isRunning
+    open(lJ); % make sure we open the device
+end
+if ~lJ.isServerRunning
+    initialiseServer(lJ); % we upload the minified Lua code to to the T4 and start the Lua intepreter
+end
+strobeServer(lJ, 255) % send 255 as a strobed word on EIO0-7
+close(lJ)
+```
+
+This supports Linux, macOS and Windows with a unified modbus driver. I've only used the USB interface, but the T4 also allows the use of ethernet control. Modbus is a nice way to control DAQ devices.
+
+Analog recording is quite straight forward though I haven't implemented it in my code interface as I have no need for it.
+
+## U-series Devices
+For OS X and Linux, there is a unified exodriver that is based on libusb. The library is easy to build (universal 32/64bit for OS X, important for 32bit Matlab requirements) and use from within MATLAB and PTB. Command-response times from MATLAB are sub-millisecond (connected via a high-speed USB hub). For less demanding timing needs , they even offer a fuse filesystem interface, allowing one to use simple file system paths to interact with the LabJack!
 
 <http://labjack.com/support/linux-and-mac-os-x-drivers>
 <http://labjack.com/support/ljfuse>
@@ -27,9 +44,7 @@ the code over on Github:
 
 <https://github.com/iandol/opticka/blob/master/communication/labJack.m>
 
-<http://144.82.131.18/optickadocs/classlab_jack.html> -- minimal
-documentation To use this labJack object, first ensure you have the
-exodriver correctly installed, then in Matlab here is some example
+<http://144.82.131.18/optickadocs/classlab_jack.html> -- minimal documentation To use this labJack object, first ensure you have the exodriver correctly installed, then in Matlab here is some example
 usage:
 
 ```matlab
