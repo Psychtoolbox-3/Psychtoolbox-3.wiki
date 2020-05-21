@@ -2,7 +2,7 @@ LabJack make a range of USB DAQ devices. Their advantage over other manufacturer
 
 <http://labjack.com/>
 
-There are two generations of devices, the U series exemplified by the [U3](https://labjack.com/products/u3) and [U6](https://labjack.com/products/u6), and the newer T-series such as the [T4](https://labjack.com/products/t4). Both offer millisecond command-response latency reliably. The T-series offer ethernet/wifi access and an embedded Lua interpreter to run code independent of the host computer.
+There are two generations of devices, the U series exemplified by the [U3](https://labjack.com/products/u3) and [U6](https://labjack.com/products/u6), and the newer T-series such as the [T4](https://labjack.com/products/t4). Both offer [sub]millisecond command-response latency reliably. The T-series offer ethernet/wifi access and an embedded Lua interpreter to run code independent of the host computer.
 
 ## T-series Devices
 IanA: I have a class to control the T4 in MATLAB (would need to be tested in Octave as class support remains incomplete), allowing the generation of single TTLs on the CIO interface and strobed words on the EIO interface (output via the DB-15 port). Command-response times from MATLAB are reliably sub-millisecond (T4 connected
@@ -27,7 +27,7 @@ The T-series supports Linux, macOS and Windows with a [unified modbus driver cal
 Analog recording is quite straight forward though I haven't implemented it in my code interface as I have no need for it.
 
 ## U-series Devices
-For OS X and Linux, there is a unified exodriver that is based on libusb. The library is easy to build (universal 32/64bit for OS X, important for 32bit Matlab requirements) and use from within MATLAB and PTB. Command-response times from MATLAB are sub-millisecond (connected via a high-speed USB hub). For less demanding timing needs , they even offer a fuse filesystem interface, allowing one to use simple file system paths to interact with the LabJack!
+For OS X and Linux, there is a unified exodriver that is based on libusb. The library is easy to build (universal 32/64bit for OS X, important for 32bit Matlab requirements) and use from within MATLAB and PTB. There is a separate interface for Windows. Command-response times from MATLAB are sub-millisecond (connected via a high-speed USB hub). For less demanding timing needs , they even offer a fuse filesystem interface, allowing one to use simple file system paths to interact with the LabJack!
 
 <http://labjack.com/support/linux-and-mac-os-x-drivers>
 <http://labjack.com/support/ljfuse>
