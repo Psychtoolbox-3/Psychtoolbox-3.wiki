@@ -6,7 +6,8 @@
 
 ### Specific Hardware
 
-- [[LabJack]] - digital, analog I/O box
+- [[LabJack]] - digital and analog I/O over USB
+- [[Arduino]] - low cost and flexible digital I/O over USB
 - [[ColorCalII]] - Colorimeter
 - [[i1-DisplayPro, ColorMunki, Spyder, ColorHug, ...|Getting-colorimeter-readings-with-ArgyllCMS's-spotread]] - Colorimeters
 - [[BitsPlusPlus]] - some 32 pages to migrate
