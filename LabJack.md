@@ -5,7 +5,7 @@ LabJack make a range of USB DAQ devices. Their advantage over other manufacturer
 There are two generations of devices, the U series exemplified by the [U3](https://labjack.com/products/u3) and [U6](https://labjack.com/products/u6), and the newer T-series such as the [T4](https://labjack.com/products/t4). Both offer millisecond command-response latency reliably. The T-series offer ethernet/wifi access and an embedded Lua interpreter to run code independent of the host computer.
 
 ## T-series Devices
-IanA: I have a class to control the T4 in MATLAB, allowing the generation of single TTLs on the CIO interface and strobed words on the EIO interface (output via the DB-15 port). Command-response times from MATLAB are reliably sub-millisecond (T4 connected
+IanA: I have a class to control the T4 in MATLAB (would need to be tested in Octave as class support remains incomplete), allowing the generation of single TTLs on the CIO interface and strobed words on the EIO interface (output via the DB-15 port). Command-response times from MATLAB are reliably sub-millisecond (T4 connected
 via a high-speed USB hub). To allow sub-millisecond latency return to MATLAB even if a TTL is hundreds of milliseconds long, I implemented a [small server](https://github.com/iandol/opticka/blob/master/communication/T4-watcher.lua) on the T4 (as it runs Lua), that reads commands on its internal memory then independently executes the digital I/O.
 
 <https://github.com/iandol/opticka/blob/master/communication/labJackT.m>
