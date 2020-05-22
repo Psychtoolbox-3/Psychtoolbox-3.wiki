@@ -2,7 +2,7 @@ Arduino and clones are very simple and very cheap single board computers with a 
 
 https://www.arduino.cc
 
-## Legacy Hardware Toolbox (MATLAB)
+## MATLAB Legacy Hardware Toolbox
 There is a legacy toolbox made by Mathworks, that is much faster and easier to use for standard I/O tasks than the new hardware interface (not to mention a lot easier to install). You can still download this and use it to control the Arduino. It contains an Arduino server (`adio.pde`) that handles the responses (you burn it to your board using the Arduino IDE), and a MATLAB class to interface with it. 
 
 https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-simulink-support-for-arduino 
@@ -12,5 +12,13 @@ One simple I/O task is to send a TTL pulse with a variable length. Normally you 
 
 https://github.com/iandol/opticka/blob/master/communication/arduinoLegacy.m#L555
 https://github.com/iandol/opticka/blob/master/communication/adio/adio.ino
+
+## Octave Toolbox for Arduino
+
+There is a class based toolbox that appears to cover most of the Arduino functionality:
+
+https://octave.sourceforge.io/arduino/index.html
+
+
 
 
