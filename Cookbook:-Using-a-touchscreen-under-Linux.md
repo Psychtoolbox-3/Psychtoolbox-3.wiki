@@ -1,9 +1,9 @@
 # Introduction
 
-PTB contains a set of `Touch*` functions to handle many different types of touchscreens on Linux systems. To use touchscreens takes a bit of setting up, especially if you use separate X-screens (i.e. MATLAB command window on screen 0 and subject stimulus on screen 1). 
+PTB contains a set of `Touch*` functions to handle many different types of touchscreens on Linux systems. To use a touchscreen takes a bit of setting up, especially if you use separate X-screens (e.g. MATLAB command window on screen 0 and subject stimulus on screen 1). 
 
 # Example: how to setup
-Based in China, we got a 21.5" touchscreen from a Chinese company (available overseas via [Alibaba](https://www.aliexpress.com/item/32911904136.html)), that uses and ILITEK touch panel. My GPU is an AMD WX5100 with 4 DP ports. I plugged in the touchscreen using DisplayPort-3 (my main monitor is displayPort-0), and connected the USB cable that is used for communication. I then set up PTB in MATLAB using `XOrgConfCreator` and `XOrgConfselector` to make two separate X-screens, one for my MATLAB session and one for the touch screen, here are the `xrandr` results for each screen:
+Based in China, we got a 21.5" touchscreen from a Chinese company (available overseas via [Alibaba](https://www.aliexpress.com/item/32911904136.html)), that uses a capacitive touch ILITEK panel. The GPU is an AMD WX5100 with 4 DP ports. We plugged in the touchscreen using DisplayPort-3 (my main monitor is displayPort-0), and connected the USB cable that is used for communication. We then set up PTB in MATLAB using `XOrgConfCreator` and `XOrgConfselector` to make two separate X-screens, one for my MATLAB session and one for the touch screen, here are the `xrandr` results for each screen:
 
 ```
 ➜ DISPLAY=:0.0 xrandr
@@ -14,7 +14,7 @@ Screen 1: minimum 320 x 200, current 1920 x 1080, maximum 16384 x 16384
 DisplayPort-3 connected primary 1920x1080+0+0 (normal left inverted right x axis y axis) 377mm x 212mm
 ```
 
-Next, I checked whether `xinput` (the system that manages input devices under x windows), could see the touchscreen:
+Next, we checked whether `xinput` (the system that manages input devices under x windows), could see the touchscreen:
 
 ```
  ➜ xinput             
@@ -77,7 +77,7 @@ The next step is to calibrate. In Ubuntu 20.10 we need to install the calibratio
 ➜ sudo apt-get install xinput_calibrator  
 ```
 
-Then we need to use the `DISPLAY` variable to specify the correct X-screen to run the configurator (`DISPLAY=:0.1 xinput_calibrator --misclick 0 --device "ILITEK ILITEK-TP" `). I had to disable misclick detection using `--misclick 0` as otherwise calibration could not complete. 
+Then we need to use the `DISPLAY` variable to specify the correct X-screen to run the configurator (`DISPLAY=:0.1 xinput_calibrator --misclick 0 --device "ILITEK ILITEK-TP" `). We had to disable mis-click detection using `--misclick 0` as otherwise calibration could not complete. 
 
 ```
 ➜ DISPLAY=:0.1 xinput_calibrator --misclick 0 --device "ILITEK ILITEK-TP" 
@@ -116,11 +116,17 @@ info =
     {1×1 struct}
 ```
 
-Then we can run `MultiTouchDemo` to see the touchscreen in action.
+Then we ran `MultiTouchDemo` to see the touchscreen in action, it works fine tracking up to 10 positions.
+
+# Confirming latency
+
+The `KeyboardLatencyTest` script, among various other input devices, can also test touch-input timing if one uses the modality parameter 10. This is via detecting hard taps – and the associated bump noise – via microphone + PsychPortAudio audio onset timestamping. Obviously you’ll get the combined touch timing and audio timing error as an upper bound for timing precision / touch latency.
 
 # Touchscreens known to work with Linux
 
-* Zhixianda / Ilitek 21.5" touchscreen (fine for dual-Xscreens)
+* [Zhixianda GC215 / Ilitek 21.5" industrial touchscreen](https://www.aliexpress.com/item/32911904136.html) - tested OK with dual-Xscreens
+* [iiyama ProLite t2735](https://iiyama.com/gl_en/products/prolite-t2735msc-b2/)
+* [Dell 24 Touch Monitor - P2418HT](https://www.dell.com/en-us/work/shop/dell-24-touch-monitor-p2418ht/apd/210-alcs/monitors-monitor-accessories)
 
 
 # Useful resources and links
