@@ -1,9 +1,9 @@
 # Introduction
 
-PTB contains a set of `Touch*` functions to handle many different types of touchscreens on Linux systems. To use a touchscreen takes a bit of setting up, especially if you use separate X-screens (e.g. MATLAB command window on screen 0 and subject stimulus on screen 1). 
+PTB contains a set of `Touch*` functions (e.g. [TouchQueueCreate](http://psychtoolbox.org/docs/TouchQueueCreate)) handle many different types of touchscreens on Linux systems. To use a touchscreen takes a bit of setting up, especially if you use separate X-screens (e.g. MATLAB command window on screen 0 and subject stimulus on screen 1). 
 
-# Example: how to setup
-Based in China, we got a 21.5" touchscreen from a Chinese company (available overseas via [Alibaba](https://www.aliexpress.com/item/32911904136.html)), that uses a capacitive touch ILITEK panel. The GPU is an AMD WX5100 with 4 DP ports. We plugged in the touchscreen using DisplayPort-3 (my main monitor is displayPort-0), and connected the USB cable that is used for communication. We then set up PTB in MATLAB using `XOrgConfCreator` and `XOrgConfselector` to make two separate X-screens, one for my MATLAB session and one for the touch screen, here are the `xrandr` results for each screen:
+# Example: how to setup a touchscreen on a dual-display Ubuntu system
+This example is based on a 21.5" touchscreen from a Chinese manufacturer (available overseas via [Alibaba](https://www.aliexpress.com/item/32911904136.html)), that uses a capacitive-touch ILITEK panel. The GPU on the system is an AMD WX5100 with 4 DP ports. We plugged in the touchscreen using DisplayPort-3 (the main monitor is DisplayPort-0), and connected the USB cable that is used for communication. Next, set up PTB in MATLAB using `XOrgConfCreator` and `XOrgConfselector` to make two separate X-screens, one for my MATLAB session and one for the touch screen, here are the `xrandr` results for each screen:
 
 ```
 ➜ DISPLAY=:0.0 xrandr
@@ -14,7 +14,7 @@ Screen 1: minimum 320 x 200, current 1920 x 1080, maximum 16384 x 16384
 DisplayPort-3 connected primary 1920x1080+0+0 (normal left inverted right x axis y axis) 377mm x 212mm
 ```
 
-Next, we checked whether `xinput` (the system that manages input devices under x windows), could see the touchscreen:
+Next, we checked whether `xinput` (the system that manages input devices under x windows), can see the touchscreen:
 
 ```
  ➜ xinput             
@@ -26,7 +26,7 @@ Next, we checked whether `xinput` (the system that manages input devices under x
 ⎜   ↳ PixArt Dell MS116 USB Optical Mouse     	id=13	[slave  pointer  (2)]
 ```
 
-OK, so far so good. You can get more information on the devices using `xinput list-props`:
+OK, the `ILITEK ILITEK-TP` is present in the list. You can get more information on the device using `xinput list-props`:
 
 ```
 ➜ xinput list-props "ILITEK ILITEK-TP"
@@ -42,7 +42,7 @@ Device 'ILITEK ILITEK-TP':
 	Device Product ID (271):	8746, 1
 ```
 
-Information can also be found listing `/proc/bus/input/devices`
+More information can also be found listing `/proc/bus/input/devices`
 
 ```
 ➜ less /proc/bus/input/devices
@@ -71,16 +71,16 @@ B: ABS=260800000000003
 B: MSC=20
 ```
 
-The next step is to calibrate. In Ubuntu 20.10 we need to install the calibration tool:
+The next step is to calibrate the touchscreen. In Ubuntu we first need to install the calibration tool:
 
 ```
 ➜ sudo apt-get install xinput_calibrator  
 ```
 
-Then we need to use the `DISPLAY` variable to specify the correct X-screen to run the configurator (`DISPLAY=:0.1 xinput_calibrator --misclick 0 --device "ILITEK ILITEK-TP" `). We had to disable mis-click detection using `--misclick 0` as otherwise calibration could not complete. 
+Then we need to use the `DISPLAY` environment variable to identify the correct X-screen within which to run the configurator. Not sure why but we had to disable mis-click detection using `--misclick 0` as otherwise calibration of the bottom two positions could not complete. 
 
 ```
-➜ DISPLAY=:0.1 xinput_calibrator --misclick 0 --device "ILITEK ILITEK-TP" 
+➜ DISPLAY=:0.1 xinput_calibrator -v --misclick 0 --device "ILITEK ILITEK-TP" 
 Calibrating standard Xorg driver "ILITEK ILITEK-TP"
 	current calibration values: min_x=0, max_x=65535 and min_y=0, max_y=65535
 	If these values are estimated wrong, either supply it manually with the --precalib option, or run the 'get_precalib.sh' script to automatically get it (through HAL).
@@ -99,7 +99,9 @@ Section "InputClass"
 EndSection
 ```
 
-Once completed you get an xorg.conf section. I created a new file `/etc/X11/xorg.conf.d/99-calibration.conf` as recommended with that section (note your calibration values will be different). Then I logged out and back in and started MATLAB. To test if PTB can see the touchscreen:
+Once completed you get an xorg.conf section. I created a new file `/etc/X11/xorg.conf.d/99-calibration.conf` as recommended with that section (note your calibration values will be different). Note if you want to run the calibration again, you have to make sure you reset the --precalib` values back to the original ones (e.g. `DISPLAY=:0.1 xinput_calibrator -v --misclick 0 --device "ILITEK ILITEK-TP" --precalib 0 65535 0 65535`). Then you must log out and back in or reboot and then start MATLAB. 
+
+To test if PTB can see the touchscreen:
 
 ```matlab
 >> [idx,name,info]=GetTouchDeviceIndices
@@ -116,7 +118,7 @@ info =
     {1×1 struct}
 ```
 
-Then we ran `MultiTouchDemo` to see the touchscreen in action, it works fine tracking up to 10 positions.
+Good, we can get the index to the touchscreen. Then you can run `MultiTouchDemo` to hopefully see the touchscreen in action, it works fine tracking up to 10 positions.
 
 # Confirming latency
 
@@ -124,9 +126,9 @@ The `KeyboardLatencyTest` script, among various other input devices, can also te
 
 # Touchscreens known to work with Linux
 
-* [Zhixianda GC215 / Ilitek 21.5" industrial touchscreen](https://www.aliexpress.com/item/32911904136.html) - tested OK with dual-Xscreens
-* [iiyama ProLite t2735](https://iiyama.com/gl_en/products/prolite-t2735msc-b2/)
-* [Dell 24 Touch Monitor - P2418HT](https://www.dell.com/en-us/work/shop/dell-24-touch-monitor-p2418ht/apd/210-alcs/monitors-monitor-accessories)
+* [Zhixianda GC215 / Ilitek 21.5" industrial touchscreen](https://www.aliexpress.com/item/32911904136.html) - tested to work with dual-Xscreens.
+* [iiyama ProLite t2735](https://iiyama.com/gl_en/products/prolite-t2735msc-b2/).
+* [Dell 24 Touch Monitor - P2418HT](https://www.dell.com/en-us/work/shop/dell-24-touch-monitor-p2418ht/apd/210-alcs/monitors-monitor-accessories).
 
 
 # Useful resources and links
