@@ -1,6 +1,6 @@
 # Introduction
 
-PTB contains a set of `Touch*` functions (e.g. [TouchQueueCreate](http://psychtoolbox.org/docs/TouchQueueCreate)) handle many different types of touchscreens on Linux systems. To use a touchscreen takes a bit of setting up, especially if you use separate X-screens (e.g. MATLAB command window on screen 0 and subject stimulus on screen 1). 
+PTB contains a set of `Touch*` functions (e.g. [TouchQueueCreate](http://psychtoolbox.org/docs/TouchQueueCreate)) that can handle many different types of touchscreens on Linux systems. To use a touchscreen takes a bit of setting up, especially if you want to use separate X-screens (e.g. MATLAB command window on screen 0 and subject stimulus on screen 1). 
 
 # Example: how to setup a touchscreen on a dual-display Ubuntu system
 This example is based on a 21.5" touchscreen from a Chinese manufacturer (available overseas via [Alibaba](https://www.aliexpress.com/item/32911904136.html)), that uses a capacitive-touch ILITEK panel. The GPU on the system is an AMD WX5100 with 4 DP ports. We plugged in the touchscreen using DisplayPort-3 (the main monitor is DisplayPort-0), and connected the USB cable that is used for communication. Next, set up PTB in MATLAB using `XOrgConfCreator` and `XOrgConfselector` to make two separate X-screens, one for my MATLAB session and one for the touch screen, here are the `xrandr` results for each screen:
