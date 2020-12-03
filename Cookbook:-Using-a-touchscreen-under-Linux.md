@@ -74,7 +74,7 @@ B: MSC=20
 The next step is to calibrate the touchscreen. In Ubuntu we first need to install the calibration tool:
 
 ```
-➜ sudo apt-get install xinput_calibrator  
+➜ sudo apt-get install xinput-calibrator
 ```
 
 Then we need to use the `DISPLAY` environment variable to identify the correct X-screen within which to run the configurator. Not sure why but we had to disable mis-click detection using `--misclick 0` as otherwise calibration of the bottom two positions could not complete. 
