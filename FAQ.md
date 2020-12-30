@@ -331,6 +331,16 @@ two windows.
 
 See the article [[FAQ: Performance Tuning]]
 
+###### Managing real-time [RT] priority
+ 
+For time critical code, use the `Priority([newLevel])` command to raise Matlab to realtime-priority mode. Select the `newLevel` value via `newLevel = MaxPriority(...)` to get the highest suitable priority for your needs in a portable, operating system independent way.
+
+###### Linux
+
+- The linux kernel has [multiple methods for managing priority](https://medium.com/@chetaniam/a-brief-guide-to-priority-and-nice-values-in-the-linux-ecosystem-fb39e49815e0). See Mario's comments on 'nice' vs 'priority' level implementations:
+> "The 'nice' value is only used for non-realtime scheduling, to distribute cpu time fairly (on average) across non-realtime processes. Realtime [RT] scheduling plays by different rules, and _higher Priority() value means higher priority._" -- [mario](https://psychtoolbox.discourse.group/t/amd-card-for-neurodebian-win10/122/5)
+
+- **_tl;dr_**:  It's safer/recommended to trust that PTB's `Priority()` implementation will provide the most effective & reliable solution, and to leave OS priority settings untouched.
 
 ---
 
