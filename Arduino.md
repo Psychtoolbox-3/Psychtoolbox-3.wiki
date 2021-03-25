@@ -7,15 +7,17 @@ There is a legacy toolbox made by Mathworks, that is much faster and easier to u
 
 https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-simulink-support-for-arduino 
 
-### Sending variable length TTLs
-One simple I/O task is to send a TTL pulse with a variable length. Normally you would have to "block" MATLAB in a loop waiting for this to return. But because the Arduino is independent, you can specify the delay time and send the command and return immediately to your PTB loop. This slightly modified legacy class does just this (tested with an Arduino Uno and clones):
+See https://psychtoolbox.discourse.group/t/serial-port-interface-code-a-performance-comparison/3781 for some example performance comparisons using different serial libraries.
 
-https://github.com/iandol/opticka/blob/master/communication/arduinoLegacy.m#L555
-https://github.com/iandol/opticka/blob/master/communication/adio/adio.ino
+### Sending variable length TTLs
+One simple I/O task that is common for experiment control is to send a TTL pulse with a variable length. Normally you would have to "block" MATLAB in a loop waiting for this to return. But because the Arduino is independent, you can specify the delay time and send the command and return immediately to your PTB loop. This slightly modified legacy class does just this (tested with an Arduino Uno and clones):
+
+https://github.com/iandol/opticka/blob/master/communication/arduinoSerialPort.m#L421
+https://github.com/iandol/opticka/blob/master/communication/arduino/adio/adio.ino
 
 ## Octave Toolbox for Arduino
 
-There is a class based toolbox that appears to cover most of the Arduino functionality:
+Octave also has a `serialport` class in the [instrument-control](https://octave.sourceforge.io/instrument-control/index.html) package, which can use the adio.ino server in the same way as MATLAB. There is also a class based toolbox that appears to cover most of the Arduino functionality directly:
 
 https://octave.sourceforge.io/arduino/index.html
 
