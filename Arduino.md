@@ -1,4 +1,4 @@
-Arduino and clones are very simple and very cheap single board computers with a serial over USB interface that enable digital I/O. They integrate easily into PTB with either MATLAB or Octave. They support fairly good latency command-response times. Testing as of 25th March 2021 shows that the fastest switching performance (toggling a digital port from a MATLAB function LOW↔HIGH) can be as fast as ~70µs (See [this discussion](https://psychtoolbox.discourse.group/t/serial-port-interface-code-a-performance-comparison/3781) for some example performance comparisons using different serial libraries).
+Arduino and clones are very simple and very cheap single board computers with a serial over USB interface that enable digital I/O. They integrate easily into PTB with either MATLAB or Octave. They support fairly good latency command-response times. Testing as of 25th March 2021 shows that the fastest switching performance (toggling a digital port from a MATLAB function LOW↔HIGH) can be as fast as ~70µs (see [this discussion](https://psychtoolbox.discourse.group/t/serial-port-interface-code-a-performance-comparison/3781) for some example performance comparisons using different serial libraries).
 
 https://www.arduino.cc
 
@@ -10,7 +10,7 @@ https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-sim
 ### Sending variable length TTLs without Blocking MATLAB/Octave
 One simple I/O task that is common for experiment control is to send a TTL pulse with a variable length. Normally you would have to "block" MATLAB in a loop waiting for this to return. But because the Arduino is independent, you can specify the delay time and send the command and return immediately to your PTB loop. This slightly modified legacy class does just this (tested with an Arduino Uno and Seeduino Xiao):
 
-* [Control Class](https://github.com/iandol/opticka/blob/master/communication/arduinoIOPort.m#L421)
+* [Control Class](https://github.com/iandol/opticka/blob/master/communication/arduinoIOPort.m#L340)
 * [Arduino sketch](https://github.com/iandol/opticka/blob/master/communication/arduino/adio/adio.ino)
 
 ## Octave Toolbox for Arduino
