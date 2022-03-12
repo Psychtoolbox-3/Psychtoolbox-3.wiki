@@ -12,14 +12,14 @@ IanA: I have a class to control the T4 in MATLAB (would need to be tested in Oct
 ```matlab
 lJ = labJackT('openNow',true);
 if ~lJ.isServerRunning
-    initialiseServer(lJ); % we upload the minified Lua code to to the T4 and start the Lua intepreter
+    initialiseServer(lJ); % we upload the minified Lua code and start the Lua intepreter
 end
 sendStrobe(lJ, 255) % immediately send 255 as a strobed word on EIO0-7
 % we can also stream data:
 lJ.streamChannels = 1;
-lJ.startStream;
-lJ.plotStream;
-W
+startStream(lJ);
+plotStream(lJ);
+% when finished, lets close the LabJack
 close(lJ)
 ```
 
