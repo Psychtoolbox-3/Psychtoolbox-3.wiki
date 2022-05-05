@@ -12,7 +12,11 @@ build upon this expertise. Additionally it shall be used to illustrate
 problems and points of discussion from the PsychtoolboxForum along with
 working or at least suggested solutions.
 
+A useful site from the EPFL in Switzerland with some vision science display
+recommendations and links to other sites with display tests/reviews/advice
+can be found under the following link:
 
+https://display-corner.epfl.ch
 
 HP DreamColor 10-bit wide-gamut LCD
 -----------------------------------
