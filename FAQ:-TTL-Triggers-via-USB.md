@@ -8,12 +8,11 @@
 ---
 ##### [[LabJack]] USB Cross-platform DAQ
 
-LabJack make a range of cheap and functional USB DAQ devices. The modern
-variants (U3, U6 and U9), use a cross-platform shared [exodriver](http://labjack.com/support/linux-and-mac-os-x-drivers) that works
-on both OS X and Linux, built on the current [libusb](http://www.libusb.org/). IanA has built an
-interface to link the PTB and Plexon Omniplex via a LabJack U3, using both
-single TTL triggers and 12-bit strobed words for communication. Please contact
-him if this would be of help. See the LabJack page for more details.
+[LabJack](https://labjack.com) make a range of cheap and functional USB DAQ devices, with good support and small easy-to-install drivers. There are two series, the classic U series and more modern T series. The T series uses a cross-platform (Linux / macOS / Windows) [LJM library](https://labjack.com/pages/support?doc=/software-driver/installer-downloads/ljm-software-installers-t4-t7-digit/). The U series (U3, U6 and U9), use a cross-platform shared [exodriver](https://labjack.com/pages/support?doc=/software-driver/installer-downloads/exodriver/) that works
+on both macOS and Linux, built on the current [libusb](http://www.libusb.org/). IanA has built an
+PTB interface for the T4 and U3/6, using both
+single TTL triggers and 8 to 12-bit strobed words for communication. Please contact
+him if this would be of help. See the [[LabJack]] page for details.
 
 ---
 ##### USB to Serial Adapters
@@ -33,16 +32,11 @@ a USB-serial-port:
 support
 
 ---
-##### Arduino solutions 
-Though less powerful, the wonderful [Arduino](http://www.arduino.cc/) also works.<br/>
-Note, however, that most Arduino platforms use a µ-controller with a separate USB controller, which means that some time gets lost by the onboard communication between these two controllers. This is not the case though for the Arduino MICRO and the Arduino LEONARDO, which makes these two have the lowest communication latency and jitter.
+##### [[Arduino]] solutions 
+Many [Arduino](http://www.arduino.cc/) and clone boards work well.
+For classic boards that use a µ-controller with a separate USB controller, some time gets lost by the onboard communication between these two controllers. This is not the case though for e.g. Arduino MICRO or the Arduino LEONARDO.
 
-
-A Matlab interface to the Arduino is found here:
-
-<http://www.mathworks.com/academia/arduino-software/arduino-matlab.html>
-
-This Matlab interface seems to provide a powerful programming framework which also means that it comes with quite some overhead. Maybe not the right thing for time-sensitive triggers. Note that use of the Matlab interface would make your code non-portable to GNU/Octave!
+There are several ways to communicate with Arduino boards via MATLAB. Mathworks has a faster [legacy interface](https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-simulink-support-for-arduino) and more [comprehensive, but very slow package](http://www.mathworks.com/academia/arduino-software/arduino-matlab.html). For command-response use, the official package has an unacceptable 30ms or so latency, and therefore the legacy package is recommended. See the [[Arduino]] wiki page for the details. The legacy interface should also be fairly easy to port to Octave.
 
 ---
 ##### NEUROSPEC's MMB Trigger Box
@@ -65,7 +59,7 @@ IOPort('Close', com);
 
 ---
 ##### MCC Measurement Devices
-MCC's USB-DAQ boxes of models USB-1208FS, USB-1608FS, USB-1024LS, and USB-1408FS have HID support. They are reported to generally work well under Linux and Windows with Psychtoolbox Daq toolbox, whereas especially DaqAInScan() functionality for background analog data acquisition is severely broken under Apple OSX due to operating system USB bugs. Basic trigger emission should work on OS X though.
+MCC's USB-DAQ boxes of models USB-1208FS (bot **not** the USB-1208FS Plus), USB-1608FS, USB-1024LS, and USB-1408FS have HID support. They are reported to generally work well under Linux and Windows with Psychtoolbox Daq toolbox, whereas especially DaqAInScan() functionality for background analog data acquisition is severely broken under Apple OSX due to operating system USB bugs. Basic trigger emission should work on OS X though.
 
 There can be considerable variance in the latency to output with the USB-1208FS. On average you may get sub-millisecond latency from the moment you call a PTB Daq function to the moment the output voltage changes. But now and then you will get a 10 to 20 millisecond latency.
 
