@@ -65,7 +65,7 @@ Samsung 3D  2233RZ 120Hz Monitor
 There is a draft report looking at the temporal and luminance
 characteristics of the Samsung 2233Rz 120Hz 3D gaming monitor:
 
-<http://www.activestim.com/downloads.php#lcd>
+[http://www.activestim.com/downloads.php#lcd](https://web.archive.org/web/20150809220755/http://www.activestim.com/downloads.php#lcd)
 
 Note, according to Samsung support, 120Hz mode is not yet compatible
 with OS X.
@@ -159,8 +159,8 @@ thinking about upgrading to Windows 7 (and also see [Mario's forum
 post][] evaluating Windows 7 timing performance!).
 
   [here]: http://social.technet.microsoft.com/Forums/en-US/w7itprohardware/thread/e504d32e-3753-4e3b-af5d-45101564d406
-  [posted]: http://www.microsoft.com/whdc/device/display/edid_over.mspx
+  [posted]: https://learn.microsoft.com/en-us/windows-hardware/drivers/display/overriding-monitor-edids
   [1]: http://www.sevenforums.com/tutorials/7947-force-dvi-hdmi-resolutions-refresh-rates.html
-  [this one]: http://www.sevenforums.com/124522-post33.html
+  [this one]: https://www.sevenforums.com/tutorials/7947-force-dvi-hdmi-resolutions-refresh-rates-4.html#post124522
   [2]: http://nookkin.com/content/allowing-any-screen-resolution-on-vista.php
   [Mario's forum post]: http://tech.groups.yahoo.com/group/psychtoolbox/message/11552
