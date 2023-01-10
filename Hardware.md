@@ -7,7 +7,7 @@
 
 - [[LabJack]] - Digital and analog I/O over USB
 - [[Arduino]] - Low cost and flexible digital I/O over USB
-- [[Photodiodes / Timing Tools]] — Options for recording physical screen changes to confirm experimental timing
+- [[Photodiodes & Timing Tools|Photodiodes-&-Timing-Tools]] — Options for recording physical screen changes to confirm experimental timing
 - [[ColorCalII]] - Colorimeter
 - [[i1-DisplayPro, ColorMunki, Spyder, ColorHug, ...|Getting-colorimeter-readings-with-ArgyllCMS's-spotread]] - Colorimeters
 - [[BitsPlusPlus]] - some 32 pages to migrate
