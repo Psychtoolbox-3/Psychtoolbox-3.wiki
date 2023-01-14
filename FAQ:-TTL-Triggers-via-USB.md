@@ -36,7 +36,7 @@ support
 Many [Arduino](http://www.arduino.cc/) and clone boards work well.
 For classic boards that use a µ-controller with a separate USB controller, some time gets lost by the onboard communication between these two controllers. This is not the case though for e.g. Arduino MICRO or the Arduino LEONARDO.
 
-There are several ways to communicate with Arduino boards via MATLAB. Mathworks has a faster [legacy interface](https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-simulink-support-for-arduino) and more [comprehensive, but very slow package](http://www.mathworks.com/academia/arduino-software/arduino-matlab.html). For command-response use, the official package has an unacceptable 30ms or so latency, and therefore the legacy package is recommended. See the [[Arduino]] wiki page for the details. The legacy interface should also be fairly easy to port to Octave.
+There are several ways to communicate with Arduino boards via MATLAB. Mathworks has a fast [legacy interface](https://www.mathworks.com/matlabcentral/fileexchange/32374-legacy-matlab-and-simulink-support-for-arduino) and [comprehensive, but **very** slow package](http://www.mathworks.com/academia/arduino-software/arduino-matlab.html). For command-response use, the official package has an unacceptable 30ms or so latency, and therefore the legacy package is recommended. When using IOPort and the legacy package, command-response switching time on the order of [0.4ms or faster can be achieved](https://psychtoolbox.discourse.group/t/serial-port-interface-code-a-performance-comparison/3781/20). See the [[Arduino]] wiki page for the details. The legacy interface works well under Octave too.
 
 ---
 ##### NEUROSPEC's MMB Trigger Box
