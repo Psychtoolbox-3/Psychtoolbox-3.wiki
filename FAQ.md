@@ -1,3 +1,9 @@
+# Frequently asked questions with respect to software subscription license keys
+
+-   [Why why why](FAQ#why-why-why)
+
+# General FAQ's
+
 -   [How do I get PTB-3?](FAQ#downloading-psychtoolbox)
 -   [Is PTB-3 backwards compatible with PTB-2?](FAQ#backwards-compatibility)
 -   [Does Psychtoolbox work with 64-bit versions of Matlab or Octave?](FAQ#psychtoolbox-64-bit-support)
@@ -473,3 +479,14 @@ Use of Apple macOS is therefore strongly discouraged for actual research data co
     linked from the [[Cookbook]]
 
 -   You can choose your preferred markup syntax, but Markdown is preferred.
+
+---
+
+##### Why why why
+
+**Q:** Why did the chicken cross the street?
+
+**A:** Nobody knows.
+
+
+---
