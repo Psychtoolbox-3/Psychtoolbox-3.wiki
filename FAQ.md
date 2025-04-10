@@ -1,6 +1,17 @@
 # FAQ's for software license keys
 
--   [Why why why](FAQ#why-why-why)
+-   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
+
+---
+
+##### Licensing discussion thread
+
+**Q:** Where can I find a discussion thread about the new software licensing model?
+
+**A:** Follow this [link to a discussion thread on our user forum](https://psychtoolbox.discourse.group/t/subscription-model-q-a/5678).
+
+---
+
 
 # General FAQ's
 
