@@ -1,4 +1,4 @@
-# Frequently asked questions with respect to software subscription license keys
+# FAQ's for software license keys
 
 -   [Why why why](FAQ#why-why-why)
 
