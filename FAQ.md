@@ -1,8 +1,11 @@
 # FAQ's for software license keys
 
 -   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
+-   [How can I manage my subscriptions?](FAQ#subscription-management)
 -   [How do I prevent software license subscriptions from automatically renewing and rebilling?](FAQ#subscription-manual-rebill)
-
+-   [How do I cancel a subscription after the end of its current subscription cycle?](FAQ#subscription-cancellation)
+-   [I changed my mind. Can I return my license key and get a refund?](FAQ#subscription-refund)
+-   [How can I get an invoice for my purchase?](FAQ#subscription-invoice)
 ---
 
 ##### Licensing discussion thread
@@ -10,6 +13,19 @@
 **Q:** Where can I find a discussion thread about the new software licensing model?
 
 **A:** Follow this [link to a discussion thread on our user forum](https://psychtoolbox.discourse.group/t/subscription-model-q-a/5678).
+
+---
+
+##### Subscription management
+
+**Q:** How can I manage my subscriptions?
+
+![Image of Psychtoolbox order receipt with link to management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxOrderReceipt.png)
+![Image of FastSpring subscription management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxFastSpringManagement.png)
+
+**A:** Our reseller FastSpring provides a customer self service subscription management portal. Once you have purchased a subscription, then the email receipt you have received will contain links to this customer self service portal, once directly above the license key and below the subscription terms, called "Full Terms and Subscription Management" (blue link in image above), and also another link is "Manage Your Orders" at the beginning of the email receipt. These identical links lead you to the self service portal, which allows you, among other things (see image above), to switch your subscription from automatic rebilling to manual payment, to cancel your subscription, to update your payment methods and information for automatic rebilling of subscriptions. It allows you to get invoices as well.
+
+[Additionally, FastSpring customer support can assist you with various tasks under this link](https://fastspring.com/consumer-support/)
 
 ---
 
@@ -22,34 +38,32 @@
 
 ![Screenshot of FastSpring checkout payment box.](http://psychtoolbox.org/images/ScreenshotFastSpringCheckoutPayment.png)
 
-2. If you have already purchased a subscription, then the email receipt you have received will contain links to a customer self service portal, once directly above the license key and below the subscription terms, called "Full Terms and Subscription Management" (blue link in image), and also another link is "Manage Your Orders" at the beginning of the email receipt. These identical links lead you to the self service portal, which allows you, among other things, to switch your subscription from automatic rebilling to manual payment, by clicking the blue "Disable" link next to the text "Automatically pay every cycle" (see image).
-![Image of Psychtoolbox order receipt with link to management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxOrderReceipt.png)
-![Image of FastSpring subscription management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxFastSpringManagement.png)
+2. If you have already purchased a subscription, then the email receipt you have received will contain links to a customer self service portal, as explained in the answer to the previous question. The self service portal allows you to switch your subscription from automatic rebilling to manual payment, by clicking the blue "Disable" link next to the text "Automatically pay every cycle" (see image above).
 
 ---
 
 
-##### Subscription cancellation or manual rebill
+##### Subscription cancellation
 
-**Q:** 
+**Q:** How do I cancel a subscription after the end of its current subscription cycle?
 
-**A:** 
-
----
-
-##### Subscription cancellation or manual rebill
-
-**Q:** 
-
-**A:** 
+**A:** The most easy way to do this is to use the customer self service portal. See the previous question for how to get there. Each of your subscriptions is listed there, and right of the subscription is a blue "Manage" drop-down menu button, with one of the options being to "Cancel subscription". Selecting that option and confirming cancellation will cancel renewal of your subscription at the end of its current cycle. That means you can continue using Psychtoolbox until the end of the already paid for subscription period. Once that period runs out, the subscription will terminate, you won't get billed anymore, and Psychtoolbox mex files will cease to work. Note that, should you change your mind, you can "Un-Cancel" a subscription that has been cancelled by you with an option in the same "Manage" drop-down menu, right until the end of the current subscription cycle.
 
 ---
 
-##### Subscription cancellation or manual rebill
+##### Subscription refund
 
-**Q:** 
+**Q:** I changed my mind. Can I return my license key and get a refund?
 
-**A:** 
+**A:** In short, yes, up to 14 days after purchase of a subscription license, and if you haven't used the key yet, or have deactivated the license key on all your computers. [See our refund policy and procedures under this link.](https://psychtoolbox.net/return-policy)
+
+---
+
+##### Subscription invoice
+
+**Q:** How can I get an invoice for my purchase?
+
+**A:** The order receipt email that is sent to you has a link at the bottom, to get a downloadable invoice. In the customer self service portal (see questions and pictures above), as part of the description of your subscription, there is also a blue link "Billing history", which will show your subscriptions billing history, with links to a downloadable invoice for each billing.
 
 ---
 
