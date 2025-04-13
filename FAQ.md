@@ -6,6 +6,9 @@
 -   [How do I cancel a subscription after the end of its current subscription cycle?](FAQ#subscription-cancellation)
 -   [I changed my mind. Can I return my license key and get a refund?](FAQ#subscription-refund)
 -   [How can I get an invoice for my purchase?](FAQ#subscription-invoice)
+-   [How can I get a formal quote for my purchase?](FAQ#subscription-formal-quote)
+-   [Our institution is exempted from sales tax / VAT / GST. How can we avoid paying tax?](FAQ#subscription-tax-exemption)
+
 ---
 
 ##### Licensing discussion thread
@@ -67,7 +70,27 @@
 
 ---
 
-##### Subscription cancellation or manual rebill
+##### Subscription formal quote
+
+**Q:** How can I get a formal quote for my purchase?
+
+**A:** When you select a subscription plan, then at the top of the product description there will be a blue link "Generate a Quote". Clicking it will ask for information like your name, the name and address of your institution, etc. You can also specify a purchase order number suitable for your administrative purposes. From there, a formal quote will be generated for download. The quote will also allow you to generate a corresponding invoice if you accept the quote right away, and the invoice leads to the payment interface for online payment, or for receiving bank transfer instructions.
+
+![Screenshot of FastSpring checkout.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxFastSpringCheckout.png)
+
+---
+
+##### Subscription tax exemption
+
+**Q:** Our institution is exempted from sales tax / VAT / GST. How can we avoid paying tax?
+
+**A:** If your institution is tax exempted from value added tax VAT, general sales tax GST, and similar taxes, and you know the tax registration id number of your institution, e.g., the VAT Id for purchases from Europe, then you can enter this id number, and all formal quotes, invoices, marked out prices will be performed with net price, and no tax will be withheld from you. In the product checkout interface (see picture above, the "Your Payment" box), right below the display of the total subscription price and the applicable tax, you will find a blue link named "Enter VAT Id" or "Tax number" or a similar country specific name. This link will allow you to enter your organizations registration number. Other parts of the payment process may also have a similar link close to the display of sales tax.
+
+[In case you already completed your purchase, or only have other documents to prove tax exemption, but not such an id number, then FastSpring customer support can also assist you to get sales tax refunded. You can also ask FastSpring to generate a tax exempt order for you. Click this link for instructions.](https://fastspring.com/consumer-support/topics/tax-or-vatgst/)
+
+---
+
+##### Subscription 
 
 **Q:** 
 
@@ -75,7 +98,23 @@
 
 ---
 
-##### Subscription cancellation or manual rebill
+##### Subscription 
+
+**Q:** 
+
+**A:** 
+
+---
+
+##### Subscription 
+
+**Q:** 
+
+**A:** 
+
+---
+
+##### Subscription 
 
 **Q:** 
 
