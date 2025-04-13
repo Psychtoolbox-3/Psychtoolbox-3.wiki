@@ -1,7 +1,7 @@
 # FAQ's for software license keys
 
 -   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
--   [How do I prevent software license subscriptions from automatically renewing and rebilling?](FAQ#subscription-cancellation-or-manual-rebill)
+-   [How do I prevent software license subscriptions from automatically renewing and rebilling?](FAQ#subscription-manual-rebill)
 
 ---
 
@@ -13,14 +13,18 @@
 
 ---
 
-##### Subscription cancellation or manual rebill
+##### Subscription manual rebill
 
 **Q:** How do I prevent software license subscriptions from automatically renewing and rebilling?
 
 **A:** By default, the FastSpring online shop's product checkout page will generate an auto-renewing and auto-rebilling software subscription. Your payment data, e.g., credit car or PayPal information will be securely stored by FastSpring, and FastSpring will try to charge the stored payment method at the end of a subscription cycle. You will be informed about this via email. On successful rebill, your subscription will renew by another subscription cycle, e.g., one year. If you don't want your subscription to be automatically rebilled, and thereby money withdrawn from your funds, you have two options:
-1. Uncheck the "Securely save payment details for automated subscription renewal" checkbox. This will prevent storage of your payment info beyond your current session and prevent automatic rebilling. Instead you will receive a payment reminder email about 10 days before your subscription runs out and your Psychtoolbox and associated license will disable itself. The email will contain instructions on how to manually pay for another subscription cycle if you want. Additionally using manual payment this way will also offer additional payment methods to you, e.g., pay by check, wire transfer, AliPay in China, Klarna in the Netherlands etc., which do not work with automatic rebilling.
+1. Uncheck the "Securely save payment details for automated subscription renewal" checkbox (orange checkbox in the image). This will prevent storage of your payment info beyond your current session and prevent automatic rebilling. Instead you will receive a payment reminder email at least one week before your subscription runs out and your Psychtoolbox and associated license will disable itself. The email will contain instructions on how to manually pay for another subscription cycle if you want. Choosing manual payment this way will also offer additional payment methods to you, e.g., pay by check, wire transfer, AliPay in China, Klarna in the Netherlands etc., ie. methods which do not support automatic rebilling.
+
 ![Screenshot of FastSpring checkout payment box.](http://psychtoolbox.org/images/ScreenshotFastSpringCheckoutPayment.png)
 
+2. If you have already purchased a subscription, then the email receipt you have received will contain links to a customer self service portal, once directly above the license key and below the subscription terms, called "Full Terms and Subscription Management" (blue link in image), and also another link is "Manage Your Orders" at the beginning of the email receipt. These identical links lead you to the self service portal, which allows you, among other things, to switch your subscription from automatic rebilling to manual payment, by clicking the blue "Disable" link next to the text "Automatically pay every cycle" (see image).
+![Image of Psychtoolbox order receipt with link to management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxOrderReceipt.png)
+![Image of FastSpring subscription management portal.](http://psychtoolbox.org/images/ScreenshotPsychtoolboxFastSpringManagement.png)
 
 ---
 
