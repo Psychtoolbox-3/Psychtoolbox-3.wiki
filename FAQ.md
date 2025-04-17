@@ -1,6 +1,16 @@
 # FAQ's for software license keys
 
+#### General questions:
+
 -   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
+
+#### Subscription options and properties:
+
+-   [We like to keep disconnected from the internet most of the time. How long can a Psychtoolbox license work offline?](FAQ#offline-grace-period)
+-   [We have a computer, where a network connection is not allowed. Is there a way to get a license that can be permanently used offline?](FAQ#air-gapped-offline-use)
+
+#### Subscription purchase and management:
+
 -   [How can I manage my subscriptions?](FAQ#subscription-management)
 -   [How do I prevent software license subscriptions from automatically renewing and rebilling?](FAQ#subscription-manual-rebill)
 -   [How do I cancel a subscription after the end of its current subscription cycle?](FAQ#subscription-cancellation)
@@ -44,7 +54,6 @@
 2. If you have already purchased a subscription, then the email receipt you have received will contain links to a customer self service portal, as explained in the answer to the previous question. The self service portal allows you to switch your subscription from automatic rebilling to manual payment, by clicking the blue "Disable" link next to the text "Automatically pay every cycle" (see image above).
 
 ---
-
 
 ##### Subscription cancellation
 
@@ -90,11 +99,29 @@
 
 ---
 
-##### Subscription 
+##### Offline grace period
 
-**Q:** 
+**Q:** We like to keep disconnected from the internet most of the time. How long can a Psychtoolbox license work offline?
 
-**A:** 
+**A:** Our current subscription plans state that you can use Psychtoolbox “up to 120 days offline by default”.
+
+In reality, a freshly bought license allows 30 days offline use. This is a hard limit imposed by some deficiency of Psychtoolbox 3.0.20. Any larger offline grace period would make the mex files fail. Right now we have almost two thousand machines still using Psychtoolbox 3.0.20, and it would be a bad user experience if Psychtoolbox 3.0.20 would immediately shut down as a "reward" for buying a license, and force them to immediately upgrade. So that’s why a license starts with “safe” 30 days offline.
+
+If you install Psychtoolbox 3.0.21 or later, then we can set any offline limit we want on your license, which is why we strongly recommend everybody upgrade from 3.0.20 to 3.0.21 as soon as possible! We are considering pulling all 3.0.20 release zip files, to prevent new users from accidentally downloading these old 3.0.20 releases.
+
+While there are still many old 3.0.20 versions out there, we will periodically run a script on our side that checks if a license is used with _only Psychtoolbox 3.0.21 or later_, and bump up the offline limit to 120 days if that is the case. But immediately after activating a license the limit will be 30 days.
+
+The offline limit is a protection for us against fraudulent customers, the longer the offline limit, the less protection for us against abuse, so we will probably adjust that, once we know how people generally behave.
+
+However, the periodic online license server sync is also a way for us to offer some potentially interesting services to you in the long term. E.g., Psychtoolbox 3.0.21 allows us to convey some simple one-line text messages to you, for important news or useful advice, maybe in the future even context dependent: E.g., if we would know that you are using the license with Apple Silicon Macs and there would be a new Psychtoolbox release with significant improvements for Apple Silicon, we could text message those users with a short one-time announcement about the benefit of upgrading to the latest release. That is just one example. These info messages are only pulled during a server sync. Also, the sync may allow for some interesting new way of user support.
+
+---
+
+##### Air gapped offline use
+
+**Q:** We have a computer for which a network connection is not allowed. Is there a way to get a license that can be permanently used offline?
+
+**A:** Currently sold Psychtoolbox subscription licenses do not allow fully offline use by default. We may in the future consider offering dedicated offline licenses. That said, right now, an already bought standard license can be manually reconfigured for full offline use on request, and only at our discretion. However, after reconfiguration, such licenses can no longer be managed by yourself, e.g., they can not be moved from one machine to another one anymore. After a request was made and granted, reconfiguration of a license for offline use can take multiple business days, or sometimes even multiple weeks, if the only person with the necessary knowledge is very busy, sick, or on vacation. So plan plenty time ahead of your potential need for this, if you really think you need it.
 
 ---
 
