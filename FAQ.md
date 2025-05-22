@@ -180,6 +180,15 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [Mac 10.10 VBL Sync Issues?](FAQ#mac-1010-vbl-sync-issues)
 -   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
+-   [What is the status of macOS support on Apple Silicon Macs?](FAQ#apple-silicon-support)
+-   [Are touchscreens supported? How do I use them?](FAQ#touchscreen-support)
+-   [Can I somehow display stimuli with more than 10 bit precision per color channel?](FAQ#deep-color-framebuffers)
+-   [Is it possible to display High Dynamic Range stimuli?](FAQ#high-dynamic-range-displays)
+-   [How can I play back high resolution movies, e.g., 4k HDR-10?](FAQ#4k-HDR-movieplayback)
+-   [How can I present multiple visual stimuli in parallel?](FAQ#async-flips-and-linux-timestamps)
+-   [How can I collect responses in the background or from multiple input devices?](FAQ#multiple-input-devices)
+-   [How can I use Virtual Reality Head mounted displays (VR-HMDs)?](FAQ#vr-hmd-support-via-openxr)
+-   [Is it possible to present visual stimuli with very fine-grained timing](FAQ#variable-refresh-rate-support)
 
 ---
 
@@ -635,5 +644,84 @@ Use of Apple macOS is therefore strongly discouraged for actual research data co
 
 **A:** Nobody knows.
 
+---
+
+##### Apple Silicon support
+
+**Q:** What is the status of macOS support on Apple Silicon Macs?
+
+**A:** TBD
+
+---
+
+##### Touchscreen support
+
+**Q:** Are touchscreens supported? How do I use them?
+
+**A:** TBD
+
+---
+
+##### Deep Color Framebuffers
+
+**Q:** Can I somehow display stimuli with more than 10 bit precision per color channel?
+
+**A:** TBD
+
+---
+
+##### High Dynamic Range Displays
+
+**Q:** Is it possible to display High Dynamic Range stimuli?
+
+**A:** TBD
+
+---
+
+##### 4k HDR movie playback
+
+**Q:** How can I play back high resolution movies, e.g., 4k HDR-10?
+
+**A:** TBD
+
+---
+
+##### Async Flips and Linux Timestamps
+
+**Q:** How can I present multiple visual stimuli in parallel?
+
+**A:** TBD
+
+---
+
+##### Multiple Input Devices
+
+**Q:** How can I collect responses in the background or from multiple input devices?
+
+**A:** TBD
+
+---
+
+##### VR HMD Support via OpenXR
+
+**Q:** How can I use Virtual Reality Head mounted displays (VR-HMDs)?
+
+**A:** TBD
+
+---
+
+##### Variable Refresh Rate support
+
+**Q:** Is it possible to present visual stimuli with very fine-grained timing?
+
+**A:** TBD
+
+---
+
+##### 
+
+**Q:** 
+
+**A:** TBD
 
 ---
