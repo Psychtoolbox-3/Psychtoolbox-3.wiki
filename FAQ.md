@@ -184,11 +184,11 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [Are touchscreens supported? How do I use them?](FAQ#touchscreen-support)
 -   [Can I somehow display stimuli with more than 10 bit precision per color channel?](FAQ#deep-color-framebuffers)
 -   [Is it possible to display High Dynamic Range stimuli?](FAQ#high-dynamic-range-displays)
--   [How can I play back high resolution movies, e.g., 4k HDR-10?](FAQ#4k-HDR-movieplayback)
+-   [How can I play back high resolution movies, e.g., 4k HDR-10?](FAQ#4k-HDR-movie-playback)
 -   [How can I present multiple visual stimuli in parallel?](FAQ#async-flips-and-linux-timestamps)
 -   [How can I collect responses in the background or from multiple input devices?](FAQ#multiple-input-devices)
 -   [How can I use Virtual Reality Head mounted displays (VR-HMDs)?](FAQ#vr-hmd-support-via-openxr)
--   [Is it possible to present visual stimuli with very fine-grained timing](FAQ#variable-refresh-rate-support)
+-   [Is it possible to present visual stimuli with very fine-grained timing?](FAQ#variable-refresh-rate-support)
 
 ---
 
