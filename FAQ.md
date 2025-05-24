@@ -172,7 +172,6 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [How can I try to improve timing and performance of PTB-3 code?](FAQ#performance-and-timing-tips)
 -   [Is it possible to get 10-bit DAC resolution with PTB-3](FAQ#10-bit-dacs)
 -   [What is the status of 10-bit framebuffers?](FAQ#10-bit-framebuffers)
--   [How can I play back high-resolution high-speed video?](FAQ#high-performance-video-playback)
 -   [When trying to play movies with GStreamer, Matlab crashes! What can I do?](FAQ#how-to-resolve-gstreamer-problems)
 -   [How to send TTL triggers?](FAQ#ttl-triggers)
 -   [Are there known issues with Windows Vista and how to resolve them?](FAQ#issues-with-windows)
@@ -521,16 +520,6 @@ See the article [[FAQ: 10-bit DACs]]
 
 See the article [[FAQ: 10-bit framebuffers]]
 
-
----
-
-##### High Performance Video Playback
-
-**Q:** How can I play back high-resolution high-speed video?
-
-See the article [[FAQ: HD Video Playback]]
-
-
 ---
 
 ##### How to resolve `GStreamer` problems:
@@ -701,9 +690,9 @@ We have multiple demos showing use of HDR display, e.g., SimpleHDRDemo.m for a s
 
 ##### 4k HDR movie playback
 
-**Q:** How can I play back high resolution movies, e.g., 4k HDR-10?
+**Q:** How can I play back high resolution movies, e.g., 4k HDR-10, or high-speed video in general?
 
-**A:** TBD
+**A:** See the updated article [[FAQ: HD Video Playback]]
 
 ---
 
