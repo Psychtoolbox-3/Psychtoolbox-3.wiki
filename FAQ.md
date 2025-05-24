@@ -660,7 +660,7 @@ Please note that use of Psychtoolbox 3.0.20 or later will require purchase of a 
 
 **Q:** Are touchscreens supported? How do I use them?
 
-**A:** TBD
+**A:** Psychtoolbox supports multi-touch touchscreens on Linux and Microsoft Windows. It doesn't support touchscreen on Apple macOS, as macOS does not have any support for touchscreens at least as of macOS 15 in the year 2025. On Linux, use of multiple simultaneous touchscreens on multiple open onscreen windows is supported. On Windows, touchscreen support is more limited, e.g., only one onscreen window can receive touchscreen input, only one touchscreen can be used, and in certain scenarios visual stimulation timing may suffer when used with touchscreen input. These are limitations of Microsoft Windows, not of Psychtoolbox. Therefore Linux is the best choice for using touchscreens. On Linux, touchpads can be repurposed as multi-touch "touchscreen" devices, and each touch point provides more details on some touchscreens, e.g., touch orientation. Typing `help TouchInput` provides more details and configuration tips and tips for test procedures. `MultiTouchMinimalDemo.m` shows the most basic use of multitouch touchscreens, `MultiTouchDemo.m` shows use while exposing all details about touches. `MultiTouchPinchDemo.m` gives an example on how to detect a two finger pinch gesture for use in an experiment.
 
 ---
 
