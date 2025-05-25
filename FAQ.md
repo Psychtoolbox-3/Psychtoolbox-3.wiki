@@ -158,11 +158,9 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [Windows: Why does my virus checker complain about the PTB-3 distribution?](FAQ#virus)
 -   [What's the difference between a texture, a window, and a screen?](FAQ#textures-windows-screens)
 -   [What do the timestamps returned by Screen('Flip') mean?](FAQ#explanation-of-screenflip-timestamps)
--   [How do I close a screen window and return to the command line?](FAQ#close-stalled-full-screen-windows)
 -   [How can I skip the verbose checks that Screen performs](FAQ#verbosity-and-debug-level)
 -   [Psychtoolbox shows a blank screen and then nothing happens?!?](FAQ#blue-or-blank-screen)
 -   [How do I make the initial screen black instead of white?](FAQ#black-ptb-window)
--   [How can I take a screenshot of or record my stimuli?](FAQ#screen-captures-of-stimuli)
 -   [How to display images with transparent backgrounds?](FAQ#image-transparency)
 -   [How can I update Matlab figures during the experiment?](FAQ#frozen-matlab-figure-windows)
 -   [Which function should I use for collecting keyboard (and mouse) input?](FAQ#keyboard-and-mouse-input-functions)
@@ -179,6 +177,10 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [Mac 10.10 VBL Sync Issues?](FAQ#mac-1010-vbl-sync-issues)
 -   [How do I add a FAQ & answer to this list?](FAQ#add-to-the-faq)
 
+Mathworks sponsored the following FAQ entries, as well as the FAQ's about the new business model, in addition to sponsoring some refinements to the FAQ's above.
+
+-   [How can I take a screenshot of or record my stimuli?](FAQ#screen-captures-of-stimuli)
+-   [How do I close a screen window and return to the command line?](FAQ#close-stalled-full-screen-windows)
 -   [What is the status of macOS support on Apple Silicon Macs?](FAQ#apple-silicon-support)
 -   [Are touchscreens supported? How do I use them?](FAQ#touchscreen-support)
 -   [Can I somehow display stimuli with more than 10 bit precision per color channel?](FAQ#deep-color-framebuffers)
@@ -379,16 +381,6 @@ beginning of your main experiment code:
 ```matlab
 Screen('Preference', 'VisualDebugLevel', 1);
 ```
-
-
----
-
-##### Screen captures of stimuli
-
-**Q:** How do I take a screen shot of my stimuli?
-
-See the article [[FAQ: Screenshots or Recordings]]
-
 
 ---
 
@@ -632,6 +624,14 @@ Use of Apple macOS is therefore strongly discouraged for actual research data co
 **Q:** Why did the chicken cross the street?
 
 **A:** Nobody knows.
+
+---
+
+##### Screen captures of stimuli
+
+**Q:** How do I take a screen shot of my stimuli or record a movie file of them?
+
+See the article [[FAQ: Screenshots or Recordings]]
 
 ---
 
