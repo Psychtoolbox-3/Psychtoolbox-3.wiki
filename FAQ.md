@@ -692,7 +692,7 @@ We have multiple demos showing use of HDR display, e.g., SimpleHDRDemo.m for a s
 
 **Q:** How can I play back high resolution movies, e.g., 4k HDR-10, or high-speed video in general?
 
-**A:** See the updated article [[FAQ: HD Video Playback]]
+**A:** See the updated article [[FAQ: HD UHD 4k HDR Video Playback]]
 
 ---
 
