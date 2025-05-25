@@ -163,7 +163,6 @@ However, the periodic online license server sync is also a way for us to offer s
 -   [How do I make the initial screen black instead of white?](FAQ#black-ptb-window)
 -   [How to display images with transparent backgrounds?](FAQ#image-transparency)
 -   [How can I update Matlab figures during the experiment?](FAQ#frozen-matlab-figure-windows)
--   [Which function should I use for collecting keyboard (and mouse) input?](FAQ#keyboard-and-mouse-input-functions)
 -   [How do I duplicate an offscreen window?](FAQ#duplicate-offscreen-window)
 -   [Can offscreen windows have multiple buffers?](FAQ#multiple-offscreen-buffers)
 -   [Can I set TextSize (and other parameters) for all windows/screens?](FAQ#global-setting-of-textsize)
@@ -187,7 +186,7 @@ Mathworks sponsored the following FAQ entries, as well as the FAQ's about the ne
 -   [Is it possible to display High Dynamic Range stimuli?](FAQ#high-dynamic-range-displays)
 -   [How can I play back high resolution movies, e.g., 4k HDR-10?](FAQ#4k-HDR-movie-playback)
 -   [How can I present multiple visual stimuli in parallel?](FAQ#async-flips-and-linux-timestamps)
--   [How can I collect responses in the background or from multiple input devices?](FAQ#multiple-input-devices)
+-   [Which function should I use for collecting keyboard (and mouse) input?](FAQ#keyboard-and-mouse-input-functions)
 -   [How can I use Virtual Reality Head mounted displays (VR-HMDs)?](FAQ#vr-hmd-support-via-openxr)
 -   [Is it possible to present visual stimuli with very fine-grained timing?](FAQ#variable-refresh-rate-support)
 
@@ -419,17 +418,6 @@ it’s figure windows. This forces Matlab to redraw the handle graphics.
 
 It is NOT recommended to use `drawnow` inside time critical loops (e.g., where
 stimulus presentation is performed).
-
-
----
-
-##### Keyboard (and mouse) input functions
-
-**Q:** Which function should I use for collecting keyboard (and mouse) input?
-
-**A:** PTB offers quite a zoo of keyboard input functions, but which one to use best depends on the application scenario. 
-
-See the article [[FAQ: Processing keyboard input]]
 
 
 ---
@@ -722,11 +710,13 @@ Note that if your goal is not so much to present to multiple display windows at 
 
 ---
 
-##### Multiple Input Devices
+##### Keyboard (and mouse) input functions
 
-**Q:** How can I collect responses in the background or from multiple input devices?
+**Q:** Which function should I use for collecting keyboard (and mouse) input?
 
-**A:** TBD
+**A:** PTB offers quite a zoo of keyboard and mouse input functions, but which one to use best depends on the application scenario. 
+
+See the article [[FAQ: Processing keyboard input]]
 
 ---
 
