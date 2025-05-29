@@ -538,7 +538,7 @@ If only one or two trigger lines are needed, one can get away with a serial port
 
 **Q:** Are there known issues with Windows Vista / 7 and how to resolve them?
 
-See the article [[FAQ: Vista and Windows 7]]
+**A:** See the article [[FAQ: Vista and Windows 7]]
 
 ---
 
@@ -547,16 +547,20 @@ See the article [[FAQ: Vista and Windows 7]]
 **Q:** Psychtoolbox and `GetSecsTest` tell me my clock and timers are broken,
 What gives?
 
-See the article [[FAQ: GetSecs Test Fails]]
+**A:** See the article [[FAQ: GetSecs Test Fails]]
 
 ---
 
 ##### Mac 10.10 VBL Sync Issues?
 
-Problem:
+**Q:** Problem:
 
 WARNING: Couldn't compute a reliable estimate of monitor refresh interval! Trouble with VBL syncing?!?
 ! PTB - ERROR: SYNCHRONIZATION FAILURE ! ----
+
+**A:**
+
+This used to be a problem due to macOS bugs, the symptoms are described below for historical reference. In November 2019, Psychtoolbox 3.0.16 introduced fixes for various macOS visual timing and syncing problems. We keep the following text for reference:
 
 Try the following hack:
 
