@@ -3,7 +3,7 @@
 #### General questions:
 
 -   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
--   [Are there any free or discounted licenses for students available?][FAQ#free-student-licenses]
+-   [Are there any free or discounted licenses for students available?](FAQ#free-student-licenses)
 
 #### Subscription options and properties:
 
