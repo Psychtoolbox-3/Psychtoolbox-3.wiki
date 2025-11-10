@@ -38,9 +38,9 @@
 
 As alternative to buying our rather affordable and fully featured single seat license, there are two options:
 
-- The GNU/Octave version of Psychtoolbox for Linux X11 on 64-Bit Intel processors or on 32-Bit ARM processors, e.g. on the RaspberryPi, is still free of cost.
+- The GNU/Octave version of Psychtoolbox for Linux X11 on 64-Bit Intel processors or on 32-Bit ARM processors, e.g. on the RaspberryPi, is still free of cost. This is a way for financially limited organizations or individuals to experience the most modern Psychtoolbox on the most modern free and open-source operating system.
 
-- The old, now completely unsupported, untested and unmaintained Psychtoolbox version 3.0.19 is also downloadable for free use on Microsoft Windows and on macOS on older Apple Intel based Macs. But none of these will help you with a modern Apple Silicon Mac. The Linux/X11 variants for Matlab on 64-Bit Intel machines are freely usable up to and including Psychtoolbox version 3.0.21.
+- The old, now completely unsupported, untested and unmaintained Psychtoolbox version 3.0.19 is also downloadable for free use on Microsoft Windows and on macOS for older Apple Intel based Macs. But none of these will help you with a modern Apple Silicon Mac. The Linux X11 variants for Matlab on 64-Bit Intel machines are freely usable up to and including Psychtoolbox version 3.0.21, again without any further support, maintenance or testing.
 
 ---
 
