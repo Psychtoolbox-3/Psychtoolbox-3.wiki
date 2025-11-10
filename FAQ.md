@@ -3,6 +3,7 @@
 #### General questions:
 
 -   [Where can I find a discussion thread about the new software licensing model?](FAQ#licensing-discussion-thread)
+-   [Are there any free or discounted licenses for students available?][FAQ#free-student-licenses]
 
 #### Subscription options and properties:
 
@@ -26,6 +27,20 @@
 **Q:** Where can I find a discussion thread about the new software licensing model?
 
 **A:** Follow this [link to a discussion thread on our user forum](https://psychtoolbox.discourse.group/t/subscription-model-q-a/5678).
+
+---
+
+##### Free student licenses
+
+**Q:** Are there any free or discounted licenses for students available?
+
+**A:** Right now, we don't have free or discounted licenses for students. We are considering something like discounted "education and training only" licenses, which would be functionally substantially restricted to really be only usable for basic education and training as part of some teaching courses or similar, but not for actual research data collection in any meaningful way. Or other solutions. But this is unlikely to happen before some time in the year 2026.
+
+As alternative to buying our rather affordable and fully featured single seat license, there are two options:
+
+- The GNU/Octave version of Psychtoolbox for Linux X11 on 64-Bit Intel processors or on 32-Bit ARM processors, e.g. on the RaspberryPi, is still free of cost.
+
+- The old, now completely unsupported, untested and unmaintained Psychtoolbox version 3.0.19 is also downloadable for free use on Microsoft Windows and on macOS on older Apple Intel based Macs. But none of these will help you with a modern Apple Silicon Mac. The Linux/X11 variants for Matlab on 64-Bit Intel machines are freely usable up to and including Psychtoolbox version 3.0.21.
 
 ---
 
