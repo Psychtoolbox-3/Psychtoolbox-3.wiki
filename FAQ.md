@@ -16,7 +16,7 @@
 -   [How do I prevent software license subscriptions from automatically renewing and rebilling?](FAQ#subscription-manual-rebill)
 -   [How do I cancel a subscription after the end of its current subscription cycle?](FAQ#subscription-cancellation)
 -   [I changed my mind. Can I return my license key and get a refund?](FAQ#subscription-refund)
--   [How can I get an invoice for my purchase?](FAQ#subscription-invoice)
+-   [How can I get an invoice or customized invoice for my purchase?](FAQ#subscription-invoice)
 -   [How can I get a formal quote for my purchase?](FAQ#subscription-formal-quote)
 -   [Our institution is exempted from sales tax / VAT / GST. How can we avoid paying tax?](FAQ#subscription-tax-exemption)
 
@@ -88,9 +88,11 @@ As alternative to buying our rather affordable and fully featured single seat li
 
 ##### Subscription invoice
 
-**Q:** How can I get an invoice for my purchase?
+**Q:** How can I get an invoice or customized invoice for my purchase?
 
-**A:** The order receipt email that is sent to you has a link at the bottom, to get a downloadable invoice. In the customer self service portal (see questions and pictures above), as part of the description of your subscription, there is also a blue link "Billing history", which will show your subscriptions billing history, with links to a downloadable invoice for each billing.
+**A:** The order receipt email that is sent to you has a link at the bottom, to get a downloadable invoice. On a subscription renewal, you will also get a corresponding invoice emailed to you. Additionally, in the customer self service portal (see questions and pictures above), as part of the description of your subscription, there is also a blue link "Billing history", which will show your subscriptions billing history, with links to a downloadable invoice for each billing.
+
+[If you need a customized invoice for your institution, FastSpring's customer support can assist you with creation of such an invoice. You can contact them by clicking on this link.](https://fastspring.com/consumer-support/update-invoice)
 
 ---
 
