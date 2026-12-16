@@ -152,6 +152,8 @@ However, the periodic online license server sync is also a way for us to offer s
 
 **A:** Currently sold Psychtoolbox subscription licenses do not allow fully offline use by default. We may in the future consider offering dedicated offline licenses. That said, right now, **an already bought standard license can be manually reconfigured for full offline use on your request, and only at our discretion**. However, after reconfiguration, such licenses can no longer be managed by yourself, e.g., they can not be moved from one machine to another one anymore. After a request was made and granted, reconfiguration of a license for offline use can take multiple business days, or sometimes even multiple weeks, if the only person with the necessary knowledge is very busy, sick, or on vacation. So plan plenty time ahead of your potential need for this, if you really think you need it.
 
+The offline activation procedure is described in the help text of `help PsychLicenseHandling` in the section about air-gapped use. [It requires you to access the online license manager customer portal under https://medical-innovations.customer.eu.cryptlex.com by signing in under the email address you chose during initial purchase of a license, or an email address you changed to after purchase.](https://medical-innovations.customer.eu.cryptlex.com).
+
 ---
 
 ##### Subscription 
